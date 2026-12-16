@@ -1,0 +1,3936 @@
+{
+  "season": 2012,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2012_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar motorcycle Grand Prix",
+      "date": "2012-04-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Julián Simón",
+              "team": "FTR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Yuki Takahashi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Rodríguez",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ratthapark Wilairot",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Gino Rea",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Alexander Lundh",
+              "team": "MZ FTR",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex de Angelis",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Nasser Al Malki",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish motorcycle Grand Prix",
+      "date": "2012-04-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Gino Rea",
+              "team": "Moriwaki",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Rodríguez",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Yuki Takahashi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Alexander Lundh",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Ratthapark Wilairot",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Portuguese motorcycle Grand Prix",
+      "date": "2012-05-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "Suter",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ángel Rodríguez",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ratthapark Wilairot",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Alexander Lundh",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Gino Rea",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Yuki Takahashi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French motorcycle Grand Prix",
+      "date": "2012-05-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Yuki Takahashi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alexander Lundh",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex de Angelis",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ángel Rodríguez",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Catalan motorcycle Grand Prix",
+      "date": "2012-06-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex de Angelis",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jordi Torres",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Rodríguez",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Yuki Takahashi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Alexander Lundh",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "British motorcycle Grand Prix",
+      "date": "2012-06-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex de Angelis",
+              "team": "Suter",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Yuki Takahashi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Ángel Rodríguez",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Alexander Lundh",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Alessandro Andreozzi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "2012-06-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mike Di Meglio",
+              "team": "Speed Up",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alexander Lundh",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Damian Cudlin",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "German motorcycle Grand Prix",
+      "date": "2012-07-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Damian Cudlin",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Kevin Wahr",
+              "team": "IAMT",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Markus Reiterberger",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Italian motorcycle Grand Prix",
+      "date": "2012-07-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Di Meglio",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Toni Elías",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Massimo Roccoli",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "official moto2 report",
+              "driver": "OFFICIAL MOTO2 REPORT",
+              "team": "OFFICIAL MOTO2 REPORT",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Indianapolis motorcycle Grand Prix",
+      "date": "2012-08-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Mike Di Meglio",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Moriwaki",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic motorcycle Grand Prix",
+      "date": "2012-08-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mike Di Meglio",
+              "team": "MZ-RE Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Rolfo",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Max Neukirchner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
+      "date": "2012-09-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Mike Di Meglio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Steven Odendaal",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Aragon motorcycle Grand Prix",
+      "date": "2012-09-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Claudio Corti",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mike Di Meglio",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Álex Mariñelarena",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Steven Odendaal",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Jesko Raffin",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Japanese motorcycle Grand Prix",
+      "date": "2012-10-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Di Meglio",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Jesko Raffin",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Toni Elías",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Kohta Nozane",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Malaysian motorcycle Grand Prix",
+      "date": "2012-10-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alex de Angelis",
+              "team": "FTR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Hafizh Syahrin",
+              "team": "FTR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Toni Elías",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jesko Raffin",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mike Di Meglio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Australian motorcycle Grand Prix",
+      "date": "2012-10-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Toni Elías",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Mike Di Meglio",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Marco Colandrea",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Anthony West",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Alex De Angelis",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Valencian Community motorcycle Grand Prix",
+      "date": "2012-11-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": "Suter",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Julián Simón",
+              "team": "Suter",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Nicolás Terol",
+              "team": "Suter",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Lüthi",
+              "team": "Suter",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Dominique Aegerter",
+              "team": "Suter",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jordi Torres",
+              "team": "Suter",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pol Espargaró",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Toni Elías",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Esteve Rabat",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Andrea Iannone",
+              "team": "Speed Up",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Gino Rea",
+              "team": "Suter",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Dani Rivas",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Yuki Takahashi",
+              "team": "FTR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ricard Cardús",
+              "team": "AJR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Bradley Smith",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Simone Corsi",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Tomoyoshi Koyama",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Randy Krummenacher",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Axel Pons",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marcel Schrötter",
+              "team": "Bimota",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Scott Redding",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Alessandro Andreozzi",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Ratthapark Wilairot",
+              "team": "Suter",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Mattia Pasini",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Román Ramos",
+              "team": "FTR",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Xavier Siméon",
+              "team": "Tech 3",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Mike Di Meglio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 29,
+              "driver": "Eric Granado",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Rafid Topan Sucipto",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Elena Rosell",
+              "team": "Speed Up",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Takaaki Nakagami",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Johann Zarco",
+              "team": "Motobi",
+              "points": 0
+            },
+            {
+              "pos": "source:",
+              "driver": "Source:",
+              "team": "Source:",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Marc Márquez",
+              "team": null,
+              "points": 328
+            },
+            {
+              "pos": 2,
+              "driver": "Pol Espargaró",
+              "team": null,
+              "points": 269
+            },
+            {
+              "pos": 3,
+              "driver": "Andrea Iannone",
+              "team": null,
+              "points": 194
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Lüthi",
+              "team": null,
+              "points": 191
+            },
+            {
+              "pos": 5,
+              "driver": "Scott Redding",
+              "team": null,
+              "points": 165
+            },
+            {
+              "pos": 6,
+              "driver": "Mika Kallio",
+              "team": null,
+              "points": 130
+            },
+            {
+              "pos": 7,
+              "driver": "Esteve Rabat",
+              "team": null,
+              "points": 117
+            },
+            {
+              "pos": 8,
+              "driver": "Dominique Aegerter",
+              "team": null,
+              "points": 114
+            },
+            {
+              "pos": 9,
+              "driver": "Bradley Smith",
+              "team": null,
+              "points": 112
+            },
+            {
+              "pos": 10,
+              "driver": "Johann Zarco",
+              "team": null,
+              "points": 95
+            },
+            {
+              "pos": 11,
+              "driver": "Simone Corsi",
+              "team": null,
+              "points": 88
+            },
+            {
+              "pos": 12,
+              "driver": "Alex de Angelis",
+              "team": null,
+              "points": 86
+            },
+            {
+              "pos": 13,
+              "driver": "Julián Simón",
+              "team": null,
+              "points": 81
+            },
+            {
+              "pos": 14,
+              "driver": "Claudio Corti",
+              "team": null,
+              "points": 74
+            },
+            {
+              "pos": 15,
+              "driver": "Takaaki Nakagami",
+              "team": null,
+              "points": 57
+            },
+            {
+              "pos": 16,
+              "driver": "Toni Elías",
+              "team": null,
+              "points": 50
+            },
+            {
+              "pos": 17,
+              "driver": "Nicolás Terol",
+              "team": null,
+              "points": 37
+            },
+            {
+              "pos": 18,
+              "driver": "Randy Krummenacher",
+              "team": null,
+              "points": 32
+            },
+            {
+              "pos": 19,
+              "driver": "Jordi Torres",
+              "team": null,
+              "points": 31
+            },
+            {
+              "pos": 20,
+              "driver": "Gino Rea",
+              "team": null,
+              "points": 25
+            },
+            {
+              "pos": 21,
+              "driver": "Xavier Siméon",
+              "team": null,
+              "points": 23
+            },
+            {
+              "pos": 22,
+              "driver": "Mike Di Meglio",
+              "team": null,
+              "points": 17
+            },
+            {
+              "pos": 23,
+              "driver": "Hafizh Syahrin",
+              "team": null,
+              "points": 16
+            },
+            {
+              "pos": 24,
+              "driver": "Axel Pons",
+              "team": null,
+              "points": 11
+            },
+            {
+              "pos": 25,
+              "driver": "Ricard Cardús",
+              "team": null,
+              "points": 10
+            },
+            {
+              "pos": 26,
+              "driver": "Max Neukirchner",
+              "team": null,
+              "points": 9
+            },
+            {
+              "pos": 27,
+              "driver": "Ratthapark Wilairot",
+              "team": null,
+              "points": 9
+            },
+            {
+              "pos": 28,
+              "driver": "Yuki Takahashi",
+              "team": null,
+              "points": 5
+            },
+            {
+              "pos": 29,
+              "driver": "Dani Rivas",
+              "team": null,
+              "points": 3
+            },
+            {
+              "pos": 30,
+              "driver": "Roberto Rolfo",
+              "team": null,
+              "points": 1
+            },
+            {
+              "pos": 31,
+              "driver": "Tomoyoshi Koyama",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Anthony West",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Marcel Schrötter",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Álex Mariñelarena",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 35,
+              "driver": "Marco Colandrea",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 36,
+              "driver": "Jesko Raffin",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 37,
+              "driver": "Elena Rosell",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 38,
+              "driver": "Ángel Rodríguez",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 39,
+              "driver": "Steven Odendaal",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 40,
+              "driver": "Eric Granado",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 41,
+              "driver": "Damian Cudlin",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 42,
+              "driver": "Alessandro Andreozzi",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 43,
+              "driver": "Alexander Lundh",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 44,
+              "driver": "Kevin Wahr",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 45,
+              "driver": "Mattia Pasini",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 46,
+              "driver": "Markus Reiterberger",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 47,
+              "driver": "Román Ramos",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 48,
+              "driver": "Rafid Topan Sucipto",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 49,
+              "driver": "Massimo Roccoli",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 50,
+              "driver": "Nasser Al Malki",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 51,
+              "driver": "Kohta Nozane",
+              "team": null,
+              "points": 0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2355 @@
+{
+  "season": 1993,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1993_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Australian Grand Prix",
+      "date": "1993-03-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Carlos Cardús",
+              "team": "Team Carlos Cardús Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Paolo Casoli",
+              "team": "Gilera Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Nobuyuki Wakai",
+              "team": "Racing SupplyLucky Strike Keiyu Suzuki",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Rene Bongers",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gabriele Debbia",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "1993-04-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Carlos Cardús",
+              "team": "Team Carlos Cardús Honda",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Sharun Nizam",
+              "team": "Petronas Sprinta Yamaha",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1993-04-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Takuma Aoki",
+              "team": "Cup Noodle Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alessandro Gramigni",
+              "team": "Gilera Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Juan Borja",
+              "team": "Team Aspar",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Gabriele Debbia",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Nobuyuki Wakai",
+              "team": "Racing SupplyLucky Strike Keiyu Suzuki",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1993-05-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Juan Borja",
+              "team": "Team Aspar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gabriele Debbia",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Alex Sirera",
+              "team": null,
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "1993-05-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alessandro Gramigni",
+              "team": "Gilera Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gabriele Debbia",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "date": "1993-06-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Carlos Cardús",
+              "team": "Team Carlos Cardús Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Juan Borja",
+              "team": "Team Aspar",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Adi Stadler",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Paolo Casoli",
+              "team": "Gilera Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gabriele Debbia",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Alessandro Gramigni",
+              "team": "Gilera Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "1993-06-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Rudie Markink",
+              "team": null,
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "European Grand Prix",
+      "date": "1993-07-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Carlos Cardús",
+              "team": "Team Carlos Cardús Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simon Crafar",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Pere Riba",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Oscar Sainz",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Loek Bodelier",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "San Marino and Rimini Riviera Grand Prix",
+      "date": "1993-07-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Marcellino Lucchi",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Simon Crafar",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alessandro Gramigni",
+              "team": "Gilera Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Carlos Checa",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Claudio Tonnini",
+              "team": null,
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "date": "1993-08-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Paolo Casoli",
+              "team": "Gilera Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alessandro Gramigni",
+              "team": "Gilera Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Juan Borja",
+              "team": "Team Aspar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Nigel Bosworth",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Carlos Checa",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "1993-08-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Simon Crafar",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Pere Riba",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Italian Grand Prix",
+      "date": "1993-09-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Simon Crafar",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Paolo Casoli",
+              "team": "Gilera Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Pere Riba",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Giuseppe Fiorillo",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Carlos Checa",
+              "team": "Daytona Pit Lane Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Davide Bulega",
+              "team": null,
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "United States Grand Prix",
+      "date": "1993-09-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Kenny Roberts Jr.",
+              "team": "Team Roberts",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Juan Borja",
+              "team": "Team Aspar",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Carlos Checa",
+              "team": "Daytona Pit Lane Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Pere Riba",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "File:Fédération Internationale de Motocyclisme Flag.svg",
+      "date": "1993-09-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Carlos Checa",
+              "team": "Daytona Pit Lane Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luis Maurel",
+              "team": "PR2-Ducados Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Miguel Castilla",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Volker Bahr",
+              "team": "HB Honda Germany",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Massimo Pennacchioli",
+              "team": "P.M. Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Tetsuya Harada",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 197
+            },
+            {
+              "pos": 2,
+              "driver": "Loris Capirossi",
+              "team": "Marlboro Team Pileri",
+              "points": 193
+            },
+            {
+              "pos": 3,
+              "driver": "Loris Reggiani",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 158
+            },
+            {
+              "pos": 4,
+              "driver": "Max Biaggi",
+              "team": "Rothmans Kanemoto Honda",
+              "points": 142
+            },
+            {
+              "pos": 5,
+              "driver": "Doriano Romboni",
+              "team": "HB Racing Team Italy",
+              "points": 139
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 129
+            },
+            {
+              "pos": 7,
+              "driver": "Helmut Bradl",
+              "team": "HB Honda Germany",
+              "points": 126
+            },
+            {
+              "pos": 8,
+              "driver": "Tadayuki Okada",
+              "team": "HRC Rothmans Honda",
+              "points": 120
+            },
+            {
+              "pos": 9,
+              "driver": "Alberto Puig",
+              "team": "Ducados Honda Pons",
+              "points": 106
+            },
+            {
+              "pos": 10,
+              "driver": "Pierfrancesco Chili",
+              "team": "Telkor Yamaha Valesi Racing",
+              "points": 106
+            },
+            {
+              "pos": 11,
+              "driver": "Nobuatsu Aoki",
+              "team": "Kanemoto RacingCup Noodle Kanemoto",
+              "points": 100
+            },
+            {
+              "pos": 12,
+              "driver": "John Kocinski",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 80
+            },
+            {
+              "pos": 13,
+              "driver": "Wilco Zeelenberg",
+              "team": "Exact Software DC Sports",
+              "points": 50
+            },
+            {
+              "pos": 14,
+              "driver": "Jochen Schmid",
+              "team": "JTR Mitsui Yamaha Racing",
+              "points": 50
+            },
+            {
+              "pos": 15,
+              "driver": "Luis D'Antin",
+              "team": "S.S.P. Competicion",
+              "points": 43
+            },
+            {
+              "pos": 16,
+              "driver": "Patrick van den Goorbergh",
+              "team": "Exact Software DC Sports",
+              "points": 31
+            },
+            {
+              "pos": 17,
+              "driver": "Andy Preining",
+              "team": "Team Preining",
+              "points": 30
+            },
+            {
+              "pos": 18,
+              "driver": "Carlos Cardús",
+              "team": "Team Carlos Cardús Honda",
+              "points": 27
+            },
+            {
+              "pos": 19,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 24
+            },
+            {
+              "pos": 20,
+              "driver": "Adrian Bosshard",
+              "team": "Honda Suisse Mühlebach",
+              "points": 21
+            },
+            {
+              "pos": 21,
+              "driver": "Simon Crafar",
+              "team": "Team Lucky Strike Suzuki 250",
+              "points": 17
+            },
+            {
+              "pos": 22,
+              "driver": "Jean-Michel Bayle",
+              "team": "Chesterfield Team de Radiguès",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Carlos Checa",
+              "team": "Daytona Pit Lane Racing",
+              "points": 9
+            },
+            {
+              "pos": 24,
+              "driver": "Takuma Aoki",
+              "team": "Cup Noodle Honda",
+              "points": 8
+            },
+            {
+              "pos": 25,
+              "driver": "Frédéric Protat",
+              "team": "FP Racing",
+              "points": 8
+            },
+            {
+              "pos": 26,
+              "driver": "Paolo Casoli",
+              "team": "Gilera Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 27,
+              "driver": "Kenny Roberts Jr.",
+              "team": "Team Roberts",
+              "points": 6
+            },
+            {
+              "pos": 28,
+              "driver": "Marcellino Lucchi",
+              "team": "Aprilia Racing TeamAprilia Unlimited JeansChesterfield Aprilia Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 29,
+              "driver": "Juan Borja",
+              "team": "Team Aspar",
+              "points": 5
+            },
+            {
+              "pos": 30,
+              "driver": "Alessandro Gramigni",
+              "team": "Gilera Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 31,
+              "driver": "Bernd Kassner",
+              "team": "Rallye Sport Racing Team Munich",
+              "points": 2
+            },
+            {
+              "pos": 32,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Van den Goorbergh Racing",
+              "points": 1
+            },
+            {
+              "pos": 33,
+              "driver": "Jean-Pierre Jeandat",
+              "team": "FP Racing",
+              "points": 1
+            },
+            {
+              "pos": 34,
+              "driver": "Bernard Haenggeli",
+              "team": "Marlboro Aprilia Suisse",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

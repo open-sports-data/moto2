@@ -1,0 +1,2497 @@
+{
+  "season": 2000,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2000_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "date": "2000-03-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Mike Baldinger",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2000-04-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Mike Baldinger",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2000-04-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Osamu Miyazaki",
+              "team": "Motorex Daytona",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Shinichi Nakatomi",
+              "team": "Team Kotake",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Nobuyuki Ohsaki",
+              "team": "SP Tadao Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Taro Sekiguchi",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Tekkyu Kayoh",
+              "team": "FCC Castrol TSR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Daisaku Sakai",
+              "team": "Endurance",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2000-04-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Marcellino Lucchi",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "David García",
+              "team": "PR2 - Circuito de Almería",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jerónimo Vidal",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "David Ortega",
+              "team": "Team Costa Azahar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "date": "2000-05-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Julien da Costa",
+              "team": "Equipe de France",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Bruno Vecchioni",
+              "team": "Y.V.R.F.",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Éric Dubray",
+              "team": "Sport Moto Developpement",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2000-05-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 2
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2000-06-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jerónimo Vidal",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "date": "2000-06-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "David Tomás",
+              "team": "PR2 - Circuito de Almería",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Arnold Litjens",
+              "team": "MRTT Hugen Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Gert Pieper",
+              "team": "Megacon",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "2000-07-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Gary Haslam",
+              "team": "D&B Bradgate",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jason Davis",
+              "team": "TW2 e-commerce Systems",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "date": "2000-07-23",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Heidolf",
+              "team": "Team Freudenberg",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Dirk Reissmann",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Matthias Neukirchnen",
+              "team": null,
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Jerónimo Vidal",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Andreas Göbel",
+              "team": "Palatina Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2000-08-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 3
+            },
+            {
+              "pos": 15,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 1
+            },
+            {
+              "pos": 15,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Vladimír Častka",
+              "team": "Slovnaft Sport Moto Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Michael Witzeneder",
+              "team": "Remus Racing Austria",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Radomil Rous",
+              "team": "Klub Racing Team Znojmo",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2000-09-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Felisberto Teixeira",
+              "team": "Cose Da Mota/Moto Jornal",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Álvaro Molina",
+              "team": "Echo Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2000-09-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "2000-10-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jerónimo Vidal",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Pacific Grand Prix",
+      "date": "2000-10-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Hiroshi Aoyama",
+              "team": "Harc-Pro Honda",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "Team 2000 Penguin",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Yoshinori Korogi",
+              "team": "Sofukai Suzuka Racing/Meiw",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2000-10-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 279
+            },
+            {
+              "pos": 2,
+              "driver": "Shinya Nakano",
+              "team": "Chesterfield Yamaha Tech 3",
+              "points": 272
+            },
+            {
+              "pos": 3,
+              "driver": "Daijiro Kato",
+              "team": "AXO Honda Gresini",
+              "points": 259
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Shell Advance Honda Team",
+              "points": 239
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Melandri",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 159
+            },
+            {
+              "pos": 6,
+              "driver": "Anthony West",
+              "team": "Shell Advance Honda Team",
+              "points": 146
+            },
+            {
+              "pos": 7,
+              "driver": "Ralf Waldmann",
+              "team": "/Aprilia Germany",
+              "points": 143
+            },
+            {
+              "pos": 8,
+              "driver": "Franco Battaini",
+              "team": "Motoracing Battaini",
+              "points": 96
+            },
+            {
+              "pos": 9,
+              "driver": "Sebastián Porto",
+              "team": "Edo Racing",
+              "points": 83
+            },
+            {
+              "pos": 10,
+              "driver": "Naoki Matsudo",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 79
+            },
+            {
+              "pos": 11,
+              "driver": "Jason Vincent",
+              "team": "Padgetts M/C Sales",
+              "points": 64
+            },
+            {
+              "pos": 12,
+              "driver": "Klaus Nöhles",
+              "team": "/Aprilia Germany",
+              "points": 45
+            },
+            {
+              "pos": 13,
+              "driver": "Luca Boscoscuro",
+              "team": "Diesel Vasco Rossi Racing",
+              "points": 45
+            },
+            {
+              "pos": 14,
+              "driver": "Fonsi Nieto",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 35
+            },
+            {
+              "pos": 15,
+              "driver": "Álex Debón",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 32
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 26
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Rolfo",
+              "team": "Tino Villa Racing",
+              "points": 26
+            },
+            {
+              "pos": 17,
+              "driver": "Johan Stigefelt",
+              "team": "Dee Cee Jeans Racing Team",
+              "points": 26
+            },
+            {
+              "pos": 18,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Team TVK",
+              "points": 24
+            },
+            {
+              "pos": 19,
+              "driver": "David Checa",
+              "team": "Team Fomma",
+              "points": 23
+            },
+            {
+              "pos": 20,
+              "driver": "Jamie Robinson",
+              "team": "QUB Team Optimum",
+              "points": 23
+            },
+            {
+              "pos": 21,
+              "driver": "Ivan Clementi",
+              "team": "Campetella Racing",
+              "points": 17
+            },
+            {
+              "pos": 22,
+              "driver": "Sébastien Gimbert",
+              "team": "Tino Villa Racing",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Vincent Philippe",
+              "team": "AXO Honda Gresini",
+              "points": 14
+            },
+            {
+              "pos": 24,
+              "driver": "Julien Allemand",
+              "team": "Yamaha Kurz Aral",
+              "points": 13
+            },
+            {
+              "pos": 25,
+              "driver": "Alex Hofmann",
+              "team": "Racing Factory",
+              "points": 12
+            },
+            {
+              "pos": 26,
+              "driver": "Marcellino Lucchi",
+              "team": "Aprilia Grand Prix RacingBlu Aprilia Team",
+              "points": 9
+            },
+            {
+              "pos": 27,
+              "driver": "Osamu Miyazaki",
+              "team": "Motorex Daytona",
+              "points": 8
+            },
+            {
+              "pos": 28,
+              "driver": "Hiroshi Aoyama",
+              "team": "Harc-Pro Honda",
+              "points": 8
+            },
+            {
+              "pos": 29,
+              "driver": "Shinichi Nakatomi",
+              "team": "Team Kotake",
+              "points": 7
+            },
+            {
+              "pos": 30,
+              "driver": "Lucas Oliver Bultó",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 7
+            },
+            {
+              "pos": 31,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "Team 2000 Penguin",
+              "points": 6
+            },
+            {
+              "pos": 32,
+              "driver": "Nobuyuki Ohsaki",
+              "team": "SP Tadao Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 33,
+              "driver": "Jarno Janssen",
+              "team": "Rizla Honda",
+              "points": 4
+            },
+            {
+              "pos": 34,
+              "driver": "Gary Haslam",
+              "team": "D&B Bradgate",
+              "points": 3
+            },
+            {
+              "pos": 35,
+              "driver": "Taro Sekiguchi",
+              "team": "Antena 3 Yamaha d'Antin",
+              "points": 2
+            },
+            {
+              "pos": 36,
+              "driver": "Adrian Coates",
+              "team": "QUB Team Optimum",
+              "points": 2
+            },
+            {
+              "pos": 37,
+              "driver": "Jerónimo Vidal",
+              "team": "CC Valencia Airtel Aspar",
+              "points": 2
+            },
+            {
+              "pos": 38,
+              "driver": "David Tomás",
+              "team": "PR2 - Circuito de Almería",
+              "points": 2
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

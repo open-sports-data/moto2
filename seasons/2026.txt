@@ -1,0 +1,180 @@
+# 2026 Moto2 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Thailand Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: PT Grand Prix of Thailand | Class: Moto2
+2026-02-27 02:50 UTC | Free Practice 1
+2026-02-27 07:05 UTC | Practice
+2026-02-28 02:25 UTC | Free Practice 2
+2026-02-28 06:40 UTC | Qualifying 1
+2026-02-28 07:05 UTC | Qualifying 2
+2026-03-01 06:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 2 | Brazilian Grand Prix | Autódromo Internacional Ayrton Senna | Goiânia | Country: BR | Official: Estrella Galicia 0,0 Grand Prix of Brazil | Class: Moto2
+2026-03-20 14:00 UTC | Free Practice 1
+2026-03-20 18:05 UTC | Practice
+2026-03-21 12:25 UTC | Free Practice 2
+2026-03-22 12:40 UTC | Qualifying 1
+2026-03-22 13:05 UTC | Qualifying 2
+2026-03-22 16:25 UTC | Race | Winner: Daniel Holgado | Team: CFMoto Inde Aspar Team
+
+Round 3 | United States Grand Prix | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the United States | Class: Moto2
+2026-03-27 14:50 UTC | Free Practice 1
+2026-03-27 19:05 UTC | Practice
+2026-03-28 14:25 UTC | Free Practice 2
+2026-03-28 18:40 UTC | Qualifying 1
+2026-03-28 19:17 UTC | Qualifying 2
+2026-03-29 18:15 UTC | Race | Winner: Senna Agius | Team: Liqui Moly Dynavolt Intact GP
+
+Round 4 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Estrella Galicia 0,0 Grand Prix of Spain | Class: Moto2
+2026-04-24 07:50 UTC | Free Practice 1
+2026-04-24 12:05 UTC | Practice
+2026-04-25 07:25 UTC | Free Practice 2
+2026-04-25 11:40 UTC | Qualifying 1
+2026-04-25 12:05 UTC | Qualifying 2
+2026-04-26 10:15 UTC | Race | Winner: Senna Agius | Team: Liqui Moly Dynavolt Intact GP
+
+Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Michelin Grand Prix of France | Class: Moto2
+2026-05-08 07:50 UTC | Free Practice 1
+2026-05-08 12:05 UTC | Practice
+2026-05-09 07:25 UTC | Free Practice 2
+2026-05-09 11:40 UTC | Qualifying 1
+2026-05-09 12:05 UTC | Qualifying 2
+2026-05-10 10:20 UTC | Race | Winner: Izan Guevara | Team: Blu Cru Pramac Yamaha Moto2
+
+Round 6 | Catalan Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Monster Energy Grand Prix of Catalunya | Class: Moto2
+2026-05-15 07:50 UTC | Free Practice 1
+2026-05-15 12:05 UTC | Practice
+2026-05-16 07:25 UTC | Free Practice 2
+2026-05-16 11:40 UTC | Qualifying 1
+2026-05-16 12:05 UTC | Qualifying 2
+2026-05-17 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 7 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Brembo Grand Prix of Italy | Class: Moto2
+2026-05-29 07:50 UTC | Free Practice 1
+2026-05-29 12:05 UTC | Practice
+2026-05-30 07:25 UTC | Free Practice 2
+2026-05-30 11:40 UTC | Qualifying 1
+2026-05-30 12:05 UTC | Qualifying 2
+2026-05-31 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 8 | Hungarian Grand Prix | Balaton Park Circuit | Balatonfőkajár | Country: HU | Official: Grand Prix of Hungary | Class: Moto2
+2026-06-05 07:50 UTC | Free Practice 1
+2026-06-05 12:05 UTC | Practice
+2026-06-06 07:25 UTC | Free Practice 2
+2026-06-06 11:40 UTC | Qualifying 1
+2026-06-06 12:05 UTC | Qualifying 2
+2026-06-07 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 9 | Czech Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Monster Energy Grand Prix of Czechia | Class: Moto2
+2026-06-19 07:50 UTC | Free Practice 1
+2026-06-19 12:05 UTC | Practice
+2026-06-20 07:25 UTC | Free Practice 2
+2026-06-20 11:40 UTC | Qualifying 1
+2026-06-20 12:05 UTC | Qualifying 2
+2026-06-21 10:15 UTC | Race | Winner: Iván Ortolá | Team: QJMotor – Exocom – MSi
+
+Round 10 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Tissot Grand Prix of the Netherlands | Class: Moto2
+2026-06-26 07:50 UTC | Free Practice 1
+2026-06-26 12:05 UTC | Practice
+2026-06-27 07:25 UTC | Free Practice 2
+2026-06-27 11:40 UTC | Qualifying 1
+2026-06-27 12:08 UTC | Qualifying 2
+2026-06-28 10:15 UTC | Race | Winner: David Alonso | Team: CFMoto Azul Marino Aspar Team
+
+Round 11 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Grand Prix of Germany | Class: Moto2
+2026-07-10 07:50 UTC | Free Practice 1
+2026-07-10 12:05 UTC | Practice
+2026-07-11 07:25 UTC | Free Practice 2
+2026-07-11 11:40 UTC | Qualifying 1
+2026-07-11 12:05 UTC | Qualifying 2
+2026-07-12 10:15 UTC | Race | Winner: Iván Ortolá | Team: QJMotor – R.O.M.E.A. – MSi
+
+Round 12 | British Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Qatar Airways Grand Prix of Great Britain | Class: Moto2
+2026-08-07 09:50 UTC | Free Practice 1
+2026-08-07 14:05 UTC | Practice
+2026-08-08 09:25 UTC | Free Practice 2
+2026-08-08 13:40 UTC | Qualifying 1
+2026-08-08 14:05 UTC | Qualifying 2
+2026-08-09 10:15 UTC | Race | Winner: Filip Salač | Team: OnlyFans American Racing Team
+
+Round 13 | Aragon Grand Prix | MotorLand Aragón | Alcañiz | Country: None | Official: Michelin Grand Prix of Aragon | Class: Moto2
+2026-08-28 07:50 UTC | Free Practice 1
+2026-08-28 12:05 UTC | Practice
+2026-08-29 07:25 UTC | Free Practice 2
+2026-08-29 11:40 UTC | Qualifying 1
+2026-08-29 12:05 UTC | Qualifying 2
+2026-08-30 10:15 UTC | Race | Winner: Alonso López | Team: Italjet Gresini Moto2
+
+Round 14 | San Marino and Rimini Riviera Grand Prix | Misano World Circuit | Misano Adriatico | Country: SM | Official: Red Bull Grand Prix of San Marino and the Rimini Riviera | Class: Moto2
+2026-09-11 07:50 UTC | Free Practice 1
+2026-09-11 12:05 UTC | Practice
+2026-09-12 07:25 UTC | Free Practice 2
+2026-09-12 11:40 UTC | Qualifying 1
+2026-09-12 12:05 UTC | Qualifying 2
+2026-09-13 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 15 | Austrian Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Qatar Airways Grand Prix of Austria | Class: Moto2
+2026-09-18 07:50 UTC | Free Practice 1
+2026-09-18 12:05 UTC | Practice
+2026-09-19 07:25 UTC | Free Practice 2
+2026-09-19 11:40 UTC | Qualifying 1
+2026-09-19 12:05 UTC | Qualifying 2
+2026-09-20 10:15 UTC | Race | Winner: Izan Guevara | Team: Blu Cru Pramac Yamaha Moto2
+
+Round 16 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto2
+2026-10-02 00:50 UTC | Free Practice 1
+2026-10-02 05:05 UTC | Practice
+2026-10-03 00:25 UTC | Free Practice 2
+2026-10-03 04:40 UTC | Qualifying 1
+2026-10-03 05:05 UTC | Qualifying 2
+2026-10-04 03:15 UTC | Race | Winner: Izan Guevara | Team: Blu Cru Pramac Yamaha Moto2
+
+Round 17 | Indonesian Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Pertamina Grand Prix of Indonesia | Class: Moto2
+2026-10-09 01:50 UTC | Free Practice 1
+2026-10-09 06:05 UTC | Practice
+2026-10-10 01:25 UTC | Free Practice 2
+2026-10-10 05:40 UTC | Qualifying 1
+2026-10-10 06:05 UTC | Qualifying 2
+2026-10-11 05:15 UTC | Race | Winner: Izan Guevara | Team: Blu Cru Pramac Yamaha Moto2
+
+Round 18 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Phillip Island | Country: AU | Official: Red Bull Grand Prix of Australia | Class: Moto2
+2026-10-22 22:50 UTC | Free Practice 1
+2026-10-23 03:05 UTC | Practice
+2026-10-23 22:25 UTC | Free Practice 2
+2026-10-24 02:40 UTC | Qualifying 1
+2026-10-24 03:05 UTC | Qualifying 2
+2026-10-25 01:15 UTC | Race
+
+Round 19 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Petronas Grand Prix of Malaysia | Class: Moto2
+2026-10-30 01:50 UTC | Free Practice 1
+2026-10-30 06:05 UTC | Practice
+2026-10-31 01:25 UTC | Free Practice 2
+2026-10-31 05:40 UTC | Qualifying 1
+2026-10-31 06:05 UTC | Qualifying 2
+2026-11-01 05:15 UTC | Race | Winner: David Alonso | Team: CFMoto RCB Aspar Team
+
+Round 20 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Qatar Airways Grand Prix of Qatar | Class: Moto2
+2026-11-06 10:50 UTC | Free Practice 1
+2026-11-06 15:05 UTC | Practice
+2026-11-07 10:15 UTC | Free Practice 2
+2026-11-07 14:45 UTC | Qualifying 1
+2026-11-07 15:10 UTC | Qualifying 2
+2026-11-08 14:15 UTC | Race | Winner: Daniel Holgado | Team: CFMoto Power Electronics Aspar Team
+
+Round 21 | Portuguese Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Repsol Grand Prix of Portugal | Class: Moto2
+2026-11-20 09:50 UTC | Free Practice 1
+2026-11-20 14:05 UTC | Practice
+2026-11-21 09:25 UTC | Free Practice 2
+2026-11-21 13:10 UTC | Qualifying 1
+2026-11-21 13:35 UTC | Qualifying 2
+2026-11-22 11:51 UTC | Race | Winner: Daniel Muñoz | Team: Italtrans Racing Team
+
+Round 22 | Valencian Grand Prix | Circuit Ricardo Tormo | Valencia | Country: ES | Official: Motul Grand Prix of Valencia | Class: Moto2
+2026-11-27 08:50 UTC | Free Practice 1
+2026-11-27 13:05 UTC | Practice
+2026-11-28 08:25 UTC | Free Practice 2
+2026-11-28 12:40 UTC | Qualifying 1
+2026-11-28 13:05 UTC | Qualifying 2
+2026-11-29 11:15 UTC | Race | Winner: Senna Agius | Team: Liqui Moly Dynavolt Intact GP

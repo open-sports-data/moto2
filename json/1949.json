@@ -1,0 +1,159 @@
+{
+  "competition": "Moto2",
+  "season": 1949,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-06-17",
+          "time": null,
+          "result": {
+            "winner": "Manliff Barrington",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manliff Barrington",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Swiss Grand Prix",
+      "circuit": "Circuit Bremgarten",
+      "location": "Bern",
+      "country": "CH",
+      "official_name": "Swiss Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-07-03",
+          "time": null,
+          "result": {
+            "winner": "Bruno Ruffo",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bruno Ruffo",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Clady",
+      "location": "Clady",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-08-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-08-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-08-20",
+          "time": null,
+          "result": {
+            "winner": "Maurice Cann",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Maurice Cann",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1949-09-02",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1949-09-03",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1949-09-04",
+          "time": null,
+          "result": {
+            "winner": "Dario Ambrosini",
+            "team": "Benelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dario Ambrosini",
+        "team": "Benelli"
+      },
+      "sprint_result": null
+    }
+  ]
+}

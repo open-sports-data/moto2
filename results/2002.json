@@ -1,0 +1,2269 @@
+{
+  "season": 2002,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2002_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2002-04-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Osamu Miyazaki",
+              "team": "Motorex Daytona",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daisaku Sakai",
+              "team": "Endurance",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Chojun Kameya",
+              "team": "Burning Blood R.T.",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Hiroshi Aoyama",
+              "team": "Team Harc-Pro",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Hugo Marchand",
+              "team": "Equipe de France – Scrab GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "date": "2002-04-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jarno Janssen",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2002-05-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Eric Bataille",
+              "team": "Cibertel Honda BQR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Vincent Philippe",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jarno Janssen",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "2002-05-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Vincent Philippe",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jarno Janssen",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2002-06-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Vincent Philippe",
+              "team": "Equipe de France – Scrab GP",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2002-06-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Hugo Marchand",
+              "team": "Equipe de France – Scrab GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Vincent Philippe",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jarno Janssen",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "2002-06-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ralf Waldmann",
+              "team": "UGT 3000 – Abruzzo",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Vincent Philippe",
+              "team": "Equipe de France – Scrab GP",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jarno Janssen",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Peter Politiek",
+              "team": "MRTT – Hugen Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jarno Boesveld",
+              "team": "Jovink Raps",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Gert Pieper",
+              "team": "Sierhekwerk W v/d Pol",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "2002-07-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jarno Janssen",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Andrew Whittley",
+              "team": "Faster by Fuller Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "2002-07-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ralf Waldmann",
+              "team": "UGT 3000 – Abruzzo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Max Neukirchner",
+              "team": "Neukirchner Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2002-08-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "David García",
+              "team": "Fortuna Honda Gresini",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ralf Waldmann",
+              "team": "UGT 3000 – Abruzzo",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Henk van de Lagemaat",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Gábor Rizmayer",
+              "team": "Bird Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2002-09-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "2002-09-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jaroslav Huleš",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jakub Smrž",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pacific Grand Prix",
+      "date": "2002-10-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Yuki Takahashi",
+              "team": "Team HRC",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Hiroshi Aoyama",
+              "team": "Team Harc-Pro",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Katsuyuki Nakasuga",
+              "team": "Technospeed Nakasuga",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ryuji Yokoe",
+              "team": "Morinokumasan Miztec RT",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jakub Smrž",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2002-10-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jakub Smrž",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Hugo Marchand",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2002-10-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jaroslav Huleš",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jakub Smrž",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Russell Holland",
+              "team": "RGV Spares",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2002-11-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jaroslav Huleš",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ángel Rodríguez",
+              "team": "Racing Damas",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Chuck Sorensen",
+              "team": "Team Stargel Aprilia",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Marco Melandri",
+              "team": "MS Aprilia Racing",
+              "points": 298
+            },
+            {
+              "pos": 2,
+              "driver": "Fonsi Nieto",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 241
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda Gresini",
+              "points": 219
+            },
+            {
+              "pos": 4,
+              "driver": "Toni Elías",
+              "team": "Telefónica Movistar – Repsol YPF",
+              "points": 178
+            },
+            {
+              "pos": 5,
+              "driver": "Sebastián Porto",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 172
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Imola Circuit Exalt Cycle Race",
+              "points": 142
+            },
+            {
+              "pos": 7,
+              "driver": "Emilio Alzamora",
+              "team": "Fortuna Honda Gresini",
+              "points": 120
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Motoracing / TU Racing Team",
+              "points": 119
+            },
+            {
+              "pos": 9,
+              "driver": "Randy de Puniet",
+              "team": "Campetella Racing",
+              "points": 119
+            },
+            {
+              "pos": 10,
+              "driver": "Naoki Matsudo",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 92
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Campetella Racing",
+              "points": 72
+            },
+            {
+              "pos": 12,
+              "driver": "Casey Stoner",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 68
+            },
+            {
+              "pos": 13,
+              "driver": "David Checa",
+              "team": "Safilo Oxydo Race LCR",
+              "points": 60
+            },
+            {
+              "pos": 14,
+              "driver": "Haruchika Aoki",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 58
+            },
+            {
+              "pos": 15,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Yamaha TVK",
+              "points": 58
+            },
+            {
+              "pos": 16,
+              "driver": "Osamu Miyazaki",
+              "team": "Motorex Daytona",
+              "points": 25
+            },
+            {
+              "pos": 17,
+              "driver": "Daisaku Sakai",
+              "team": "Endurance",
+              "points": 20
+            },
+            {
+              "pos": 18,
+              "driver": "Leon Haslam",
+              "team": "Cibertel Honda BQR",
+              "points": 19
+            },
+            {
+              "pos": 19,
+              "driver": "Ralf Waldmann",
+              "team": "UGT 3000 – Abruzzo",
+              "points": 17
+            },
+            {
+              "pos": 20,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 17
+            },
+            {
+              "pos": 21,
+              "driver": "Yuki Takahashi",
+              "team": "Team HRC",
+              "points": 16
+            },
+            {
+              "pos": 22,
+              "driver": "Jay Vincent",
+              "team": "Cibertel Honda BQR",
+              "points": 16
+            },
+            {
+              "pos": 23,
+              "driver": "Héctor Faubel",
+              "team": "RFME Equipo Nacional",
+              "points": 14
+            },
+            {
+              "pos": 24,
+              "driver": "Jaroslav Huleš",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 11
+            },
+            {
+              "pos": 25,
+              "driver": "Raúl Jara",
+              "team": "RFME Equipo Nacional",
+              "points": 11
+            },
+            {
+              "pos": 26,
+              "driver": "Chojun Kameya",
+              "team": "Burning Blood R.T.",
+              "points": 9
+            },
+            {
+              "pos": 27,
+              "driver": "Hiroshi Aoyama",
+              "team": "Team Harc-Pro",
+              "points": 9
+            },
+            {
+              "pos": 28,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 7
+            },
+            {
+              "pos": 28,
+              "driver": "Erwan Nigon",
+              "team": "Equipe de France – Scrab GP",
+              "points": 7
+            },
+            {
+              "pos": 29,
+              "driver": "Taro Sekiguchi",
+              "team": "Dark Dog Yamaha Kurz",
+              "points": 7
+            },
+            {
+              "pos": 30,
+              "driver": "David García",
+              "team": "Fortuna Honda Gresini",
+              "points": 6
+            },
+            {
+              "pos": 31,
+              "driver": "Katsuyuki Nakasuga",
+              "team": "Technospeed Nakasuga",
+              "points": 4
+            },
+            {
+              "pos": 32,
+              "driver": "Vincent Philippe",
+              "team": "Equipe de France – Scrab GP",
+              "points": 4
+            },
+            {
+              "pos": 33,
+              "driver": "Hugo Marchand",
+              "team": "Equipe de France – Scrab GP",
+              "points": 4
+            },
+            {
+              "pos": 34,
+              "driver": "Eric Bataille",
+              "team": "Cibertel Honda BQR",
+              "points": 2
+            },
+            {
+              "pos": 35,
+              "driver": "Ryuji Yokoe",
+              "team": "Morinokumasan Miztec RT",
+              "points": 2
+            },
+            {
+              "pos": 36,
+              "driver": "Jakub Smrž",
+              "team": "DeGraaf Grand Prix Team",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

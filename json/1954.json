@@ -1,0 +1,273 @@
+{
+  "competition": "Moto2",
+  "season": 1954,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Reims-Gueux",
+      "location": "Gueux",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-05-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-05-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-05-30",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-06-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-06-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-06-18",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Dundrod Circuit",
+      "location": "Lisburn",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-06-24",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-06-25",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-06-26",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-07-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-07-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-07-10",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Solitude",
+      "location": "Stuttgart",
+      "country": "DE",
+      "official_name": "German Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-07-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-07-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-07-25",
+          "time": null,
+          "result": {
+            "winner": "Werner Haas",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Werner Haas",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "Swiss Grand Prix",
+      "circuit": "Circuit Bremgarten",
+      "location": "Bern",
+      "country": "CH",
+      "official_name": "Swiss Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-08-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-08-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-08-22",
+          "time": null,
+          "result": {
+            "winner": "Rupert Hollaus",
+            "team": "NSU"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Rupert Hollaus",
+        "team": "NSU"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1954-09-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1954-09-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1954-09-12",
+          "time": null,
+          "result": {
+            "winner": "Arthur Wheeler",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Arthur Wheeler",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    }
+  ]
+}

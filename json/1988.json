@@ -1,0 +1,577 @@
+{
+  "competition": "Moto2",
+  "season": 1988,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "circuit": "Suzuka International Racing Course",
+      "location": "Suzuka",
+      "country": "JP",
+      "official_name": "Grand Prix of Japan",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-03-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-03-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-03-27",
+          "time": null,
+          "result": {
+            "winner": "Anton Mang",
+            "team": "Rothmans-Honda Germany"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Anton Mang",
+        "team": "Rothmans-Honda Germany"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "United States Grand Prix",
+      "circuit": "Laguna Seca Raceway",
+      "location": "Monterey",
+      "country": "US",
+      "official_name": "United States International Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-04-08",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-04-09",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-04-10",
+          "time": null,
+          "result": {
+            "winner": "Jim Filice",
+            "team": ""
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jim Filice",
+        "team": ""
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Gran Premio Marlboro de España",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-04-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-04-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-04-24",
+          "time": null,
+          "result": {
+            "winner": "Sito Pons",
+            "team": "Campsa-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sito Pons",
+        "team": "Campsa-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Expo 92 Grand Prix",
+      "circuit": "Circuito de Jerez",
+      "location": "Jerez de la Frontera",
+      "country": "ES",
+      "official_name": "Gran Premio Campsa",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-04-29",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-04-30",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-05-01",
+          "time": null,
+          "result": {
+            "winner": "Juan Garriga",
+            "team": "Ducados-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Juan Garriga",
+        "team": "Ducados-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Imola",
+      "location": "Imola",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-05-20",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-05-21",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-05-22",
+          "time": null,
+          "result": {
+            "winner": "Dominique Sarron",
+            "team": "Rothmans-Honda France"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dominique Sarron",
+        "team": "Rothmans-Honda France"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "Grosser Preis von Deutschland",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-05-27",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-05-28",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-05-29",
+          "time": null,
+          "result": {
+            "winner": "Luca Cadalora",
+            "team": "Marlboro-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Luca Cadalora",
+        "team": "Marlboro-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-06-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-06-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-06-12",
+          "time": null,
+          "result": {
+            "winner": "Jacques Cornu",
+            "team": "Parisienne Elf-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jacques Cornu",
+        "team": "Parisienne Elf-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch-TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-06-23",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-06-24",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-06-25",
+          "time": null,
+          "result": {
+            "winner": "Juan Garriga",
+            "team": "Ducados-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Juan Garriga",
+        "team": "Ducados-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "G.P. of Belgium Gauloises Blondes",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-07-01",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-07-02",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-07-03",
+          "time": null,
+          "result": {
+            "winner": "Sito Pons",
+            "team": "Campsa-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sito Pons",
+        "team": "Campsa-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Automotodrom Rijeka",
+      "location": "Rijeka",
+      "country": "YU",
+      "official_name": "Yu Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-07-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-07-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-07-17",
+          "time": null,
+          "result": {
+            "winner": "Sito Pons",
+            "team": "Campsa-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sito Pons",
+        "team": "Campsa-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "Grand Prix de France",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-07-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-07-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-07-24",
+          "time": null,
+          "result": {
+            "winner": "Jacques Cornu",
+            "team": "Parisienne Elf-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Jacques Cornu",
+        "team": "Parisienne Elf-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Donington Park",
+      "location": "Castle Donington",
+      "country": "GB",
+      "official_name": "Shell Oils British Motorcycle Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-08-05",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-08-06",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-08-07",
+          "time": null,
+          "result": {
+            "winner": "Luca Cadalora",
+            "team": "Marlboro-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Luca Cadalora",
+        "team": "Marlboro-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 13,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-08-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-08-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-08-14",
+          "time": null,
+          "result": {
+            "winner": "Sito Pons",
+            "team": "Campsa-Honda"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sito Pons",
+        "team": "Campsa-Honda"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 14,
+      "grand_prix": "Czechoslovak Grand Prix",
+      "circuit": "Brno Circuit",
+      "location": "Brno",
+      "country": "CS",
+      "official_name": "Grand Prix CSSR-Brno",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-08-26",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-08-27",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-08-28",
+          "time": null,
+          "result": {
+            "winner": "Juan Garriga",
+            "team": "Ducados-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Juan Garriga",
+        "team": "Ducados-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 15,
+      "grand_prix": "Brazilian Grand Prix",
+      "circuit": "Autódromo Internacional Ayrton Senna",
+      "location": "Goiânia",
+      "country": "BR",
+      "official_name": "Brazilian Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1988-09-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1988-09-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1988-09-17",
+          "time": null,
+          "result": {
+            "winner": "Dominique Sarron",
+            "team": "Rothmans-Honda France"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dominique Sarron",
+        "team": "Rothmans-Honda France"
+      },
+      "sprint_result": null
+    }
+  ]
+}

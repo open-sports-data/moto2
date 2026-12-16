@@ -1,0 +1,2549 @@
+{
+  "season": 1983,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1983_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "date": "1983-03-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 2,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 3,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 4,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": 7,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 12,
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": 13,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 14,
+              "driver": "Jimmy Rodger",
+              "team": null
+            },
+            {
+              "pos": 15,
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 17,
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 18,
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": 19,
+              "driver": "Robbie Petersen",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Kevin Hellyer",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Warren Bristol",
+              "team": null
+            },
+            {
+              "pos": 22,
+              "driver": "Massimo Broccoli",
+              "team": null
+            },
+            {
+              "pos": 23,
+              "driver": "Leonard Dibon",
+              "team": null
+            },
+            {
+              "pos": 24,
+              "driver": "Danny Bristol",
+              "team": null
+            },
+            {
+              "pos": 25,
+              "driver": "Mike Crawford",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan North",
+              "team": null
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Angel Nieto",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Dave Petersen",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Mario Rademeyer",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Richard Porter",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Robert Larney",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "French Grand Prix",
+      "date": "1983-04-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 6,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 9,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 10,
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": 11,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 12,
+              "driver": "Pierre Bolle",
+              "team": null
+            },
+            {
+              "pos": 13,
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": 14,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 15,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 16,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 17,
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 18,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 19,
+              "driver": "Tadasu Ikeda",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": "retired",
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Donnie Robinson",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Chatelet",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Philippe Robles",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Foray",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Igoa",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1983-04-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 3,
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": 4,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 7,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 10,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 11,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 12,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 13,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 14,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 15,
+              "driver": "Maurizio Vitali",
+              "team": null
+            },
+            {
+              "pos": 16,
+              "driver": "Graham Young",
+              "team": "EMC"
+            },
+            {
+              "pos": 17,
+              "driver": "Karl-Thomas Grassel",
+              "team": null
+            },
+            {
+              "pos": 18,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": "retired",
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Donnie Robinson",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever"
+            },
+            {
+              "pos": "retired",
+              "driver": "Graeme McGregoer",
+              "team": "EMC"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Siegfried Minich",
+              "team": null
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Massimo Broccoli",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Eric Saul",
+              "team": null
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Angel Nieto",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcellino Lucchi",
+              "team": "SWM"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "German Grand Prix",
+      "date": "1983-05-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 4,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 5,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 6,
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": 7,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 9,
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": 10,
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 11,
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": 12,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 13,
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 14,
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 15,
+              "driver": "Jürgen Schmid",
+              "team": null
+            },
+            {
+              "pos": 16,
+              "driver": "Karl-Thomas Grassel",
+              "team": null
+            },
+            {
+              "pos": 17,
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever"
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 19,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 22,
+              "driver": "Kiyotaka Sakai",
+              "team": null
+            },
+            {
+              "pos": 23,
+              "driver": "Stefan Förtsch",
+              "team": null
+            },
+            {
+              "pos": 24,
+              "driver": "Tadasu Ikeda",
+              "team": null
+            },
+            {
+              "pos": 25,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": 26,
+              "driver": "Mar Schouten",
+              "team": null
+            },
+            {
+              "pos": 27,
+              "driver": "Peter Looijesteijn",
+              "team": null
+            },
+            {
+              "pos": 28,
+              "driver": "Gabriel Gabria",
+              "team": null
+            },
+            {
+              "pos": 29,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": "retired",
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": "retired",
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Donnie Robinson",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Alan North",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Graham Young",
+              "team": "EMC"
+            },
+            {
+              "pos": "retired",
+              "driver": "Michel Simeon",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Massimo Broccoli",
+              "team": null
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Toni Garcia",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Rene Delaby",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Bengt Elgh",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Constant Pittet",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Klabacher",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Roger Sibille",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1983-05-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": 5,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 7,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Donnie Robinson",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": 10,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": 13,
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": 14,
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever"
+            },
+            {
+              "pos": 15,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 16,
+              "driver": "Michel Simeon",
+              "team": null
+            },
+            {
+              "pos": 17,
+              "driver": "Luis Miguel Reyes",
+              "team": "Kobas"
+            },
+            {
+              "pos": 18,
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Domingo Gil",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 21,
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": 22,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 23,
+              "driver": "Alan North",
+              "team": null
+            },
+            {
+              "pos": 24,
+              "driver": "Toni Garcia",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Maurizio Vitali",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Graham Young",
+              "team": "EMC"
+            },
+            {
+              "pos": "retired",
+              "driver": "Gabriel Gabria",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Mar Schouten",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "1983-05-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": 2,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 3,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 4,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 7,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": 11,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 13,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 14,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 15,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": 16,
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 18,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Gabriel Gabria",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Manfred Obinger",
+              "team": null
+            },
+            {
+              "pos": 22,
+              "driver": "Herbert Hauf",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Donnie Robinson",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Siegfried Minich",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Graham Young",
+              "team": "EMC"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Tadasu Ikeda",
+              "team": null
+            },
+            {
+              "pos": "did not start",
+              "driver": "Mar Schouten",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Bacher",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "date": "1983-06-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": 4,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": 5,
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": 6,
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 8,
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": 9,
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever"
+            },
+            {
+              "pos": 10,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Teruo Fukuda",
+              "team": null
+            },
+            {
+              "pos": 12,
+              "driver": "Siegfried Minich",
+              "team": null
+            },
+            {
+              "pos": 13,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 14,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 15,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 16,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 17,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 18,
+              "driver": "Kiyotaka Sakai",
+              "team": null
+            },
+            {
+              "pos": 19,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 20,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Manfred Obinger",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herbert Bessendorfer",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Luis Miguel Reyes",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Gabriel Gabria",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Toni Garcia",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Leif Nielsen",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Bozo Janezic",
+              "team": "Armstrong-Rotax"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "date": "1983-06-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 4,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 5,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 7,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 8,
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": 11,
+              "driver": "Alan North",
+              "team": null
+            },
+            {
+              "pos": 12,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 13,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": 14,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 15,
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": 16,
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": 17,
+              "driver": "Herbert Bessendorfer",
+              "team": null
+            },
+            {
+              "pos": 18,
+              "driver": "Peter Looijesteijn",
+              "team": null
+            },
+            {
+              "pos": 19,
+              "driver": "Graeme McGregoer",
+              "team": "EMC"
+            },
+            {
+              "pos": 20,
+              "driver": "Con Law",
+              "team": "EMC"
+            },
+            {
+              "pos": 21,
+              "driver": "Teruo Fukuda",
+              "team": null
+            },
+            {
+              "pos": 22,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": "retired",
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Siegfried Minich",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Mar Schouten",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1983-07-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 2,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 5,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 6,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 10,
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": 11,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 13,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 14,
+              "driver": "Peter Looijesteijn",
+              "team": null
+            },
+            {
+              "pos": 15,
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever"
+            },
+            {
+              "pos": 16,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 17,
+              "driver": "Teruo Fukuda",
+              "team": null
+            },
+            {
+              "pos": 18,
+              "driver": "Herbert Bessendorfer",
+              "team": null
+            },
+            {
+              "pos": 19,
+              "driver": "Stephane Mertens",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Alan North",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": 22,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 23,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 24,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": 25,
+              "driver": "Paolo Ferretti",
+              "team": null
+            },
+            {
+              "pos": 26,
+              "driver": "Graeme McGregoer",
+              "team": "EMC"
+            },
+            {
+              "pos": 27,
+              "driver": "Rene Delaby",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Siegfried Minich",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Michel Simeon",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Eric Saul",
+              "team": null
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Steve Williams",
+              "team": null
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Paul Ramon",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "date": "1983-07-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 3,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 7,
+              "driver": "Teruo Fukuda",
+              "team": null
+            },
+            {
+              "pos": 8,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 10,
+              "driver": "Graeme McGregoer",
+              "team": "EMC"
+            },
+            {
+              "pos": 11,
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": 12,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 13,
+              "driver": "Herbert Bessendorfer",
+              "team": null
+            },
+            {
+              "pos": 14,
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 15,
+              "driver": "Alan North",
+              "team": null
+            },
+            {
+              "pos": 16,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Paul Tinker",
+              "team": null
+            },
+            {
+              "pos": 18,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 19,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": 20,
+              "driver": "Graham Young",
+              "team": "EMC"
+            },
+            {
+              "pos": 21,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 22,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 23,
+              "driver": "Chris Oldfield",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 24,
+              "driver": "Andy Watts",
+              "team": "EMC"
+            },
+            {
+              "pos": 25,
+              "driver": "Kiyotaka Sakai",
+              "team": null
+            },
+            {
+              "pos": 26,
+              "driver": "Con Law",
+              "team": "EMC"
+            },
+            {
+              "pos": 27,
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": 28,
+              "driver": "Peter Looijesteijn",
+              "team": null
+            },
+            {
+              "pos": 29,
+              "driver": "Eric Saul",
+              "team": null
+            },
+            {
+              "pos": 30,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Sito Pons",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "RK"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eilert Lundstedt",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Siegfried Minich",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Michel Simeon",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Luis Miguel Reyes",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Tadasu Ikeda",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan Labrosse",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Mar Schouten",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Rene Delaby",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Svend Andersson",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Steve Williams",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Jeffrey Sayle",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Steve Tonkin",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Steve Wright",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Pete Wild",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefano Caracchi",
+              "team": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Swedish Grand Prix",
+      "date": "1983-08-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": 5,
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean Michel Mattioli",
+              "team": null
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green"
+            },
+            {
+              "pos": 8,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf"
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Eilert Lundstedt",
+              "team": null
+            },
+            {
+              "pos": 12,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing"
+            },
+            {
+              "pos": 13,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf"
+            },
+            {
+              "pos": 14,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": 15,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha"
+            },
+            {
+              "pos": 16,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team"
+            },
+            {
+              "pos": 17,
+              "driver": "Harald Eckl",
+              "team": null
+            },
+            {
+              "pos": 18,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Stephane Mertens",
+              "team": null
+            },
+            {
+              "pos": 20,
+              "driver": "Micke Melander",
+              "team": null
+            },
+            {
+              "pos": 21,
+              "driver": "Alan Labrosse",
+              "team": null
+            },
+            {
+              "pos": 22,
+              "driver": "Edwin Weibel",
+              "team": null
+            },
+            {
+              "pos": 23,
+              "driver": "Anders Skov",
+              "team": null
+            },
+            {
+              "pos": 24,
+              "driver": "Jarmo Liitia",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bruno Luscher",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Guy Bertin",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team"
+            },
+            {
+              "pos": "retired",
+              "driver": "Teruo Fukuda",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Cardus",
+              "team": "Kobas"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Sonauto Gauloises-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Rene Delaby",
+              "team": "Armstrong-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eric Saul",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Bengt Elgh",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Leif Nielsen",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Svend Andersson",
+              "team": null
+            },
+            {
+              "pos": "retired",
+              "driver": "Per Jansson",
+              "team": null
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Carlos Lavado",
+              "team": "Venemotos-Yamaha",
+              "points": 100
+            },
+            {
+              "pos": 2,
+              "driver": "Christian Sarron",
+              "team": "Sonauto Gauloises-Yamaha",
+              "points": 73
+            },
+            {
+              "pos": 3,
+              "driver": "Didier de Radiguès",
+              "team": "Team Johnson Elf",
+              "points": 68
+            },
+            {
+              "pos": 4,
+              "driver": "Hervé Guilleux",
+              "team": "Kawasaki",
+              "points": 63
+            },
+            {
+              "pos": 5,
+              "driver": "Thierry Espié",
+              "team": "Chevallier-Elf",
+              "points": 55
+            },
+            {
+              "pos": 6,
+              "driver": "Martin Wimmer",
+              "team": "Mitsui-Yamaha",
+              "points": 45
+            },
+            {
+              "pos": 7,
+              "driver": "Manfred Herweh",
+              "team": "Massa Real Racing Team",
+              "points": 40
+            },
+            {
+              "pos": 8,
+              "driver": "Jean-François Baldé",
+              "team": "TopCard Krauser",
+              "points": 32
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Cornu",
+              "team": "Höstettler-Yamaha",
+              "points": 32
+            },
+            {
+              "pos": 10,
+              "driver": "Jacques Bolle",
+              "team": "Pernod-Yamaha",
+              "points": 26
+            },
+            {
+              "pos": 11,
+              "driver": "Patrick Fernandez",
+              "team": "Bartol-Yamaha",
+              "points": 26
+            },
+            {
+              "pos": 12,
+              "driver": "Alan Carter",
+              "team": "Mitsui-Yamaha",
+              "points": 21
+            },
+            {
+              "pos": 13,
+              "driver": "Ivan Palazzese",
+              "team": "Venemotos-Yamaha",
+              "points": 20
+            },
+            {
+              "pos": 14,
+              "driver": "Thierry Rapicault",
+              "team": "Sonauto Gauloises-Yamaha",
+              "points": 19
+            },
+            {
+              "pos": 15,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Team Green",
+              "points": 18
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Head",
+              "team": "Armstrong-Rotax",
+              "points": 14
+            },
+            {
+              "pos": 17,
+              "driver": "Reinhold Roth",
+              "team": "Römer Racing Team",
+              "points": 14
+            },
+            {
+              "pos": 18,
+              "driver": "Sito Pons",
+              "team": "Kobas",
+              "points": 10
+            },
+            {
+              "pos": 19,
+              "driver": "Bruno Luscher",
+              "team": null,
+              "points": 8
+            },
+            {
+              "pos": 20,
+              "driver": "Guy Bertin",
+              "team": null,
+              "points": 7
+            },
+            {
+              "pos": 21,
+              "driver": "Jean Michel Mattioli",
+              "team": null,
+              "points": 5
+            },
+            {
+              "pos": 21,
+              "driver": "Roland Freymond",
+              "team": "Elf Moto Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 23,
+              "driver": "Jean Marc Toffolo",
+              "team": "RK",
+              "points": 5
+            },
+            {
+              "pos": 24,
+              "driver": "Teruo Fukuda",
+              "team": null,
+              "points": 4
+            },
+            {
+              "pos": 25,
+              "driver": "Christian Estrosi",
+              "team": "Pernod-Yamaha",
+              "points": 3
+            },
+            {
+              "pos": 25,
+              "driver": "Donnie Robinson",
+              "team": "Mitsui-Yamaha",
+              "points": 3
+            },
+            {
+              "pos": 25,
+              "driver": "Harald Eckl",
+              "team": null,
+              "points": 3
+            },
+            {
+              "pos": 28,
+              "driver": "Carlos Cardus",
+              "team": "Kobas",
+              "points": 2
+            },
+            {
+              "pos": 28,
+              "driver": "Massimo Matteoni",
+              "team": "Team Forever",
+              "points": 2
+            },
+            {
+              "pos": 30,
+              "driver": "Donnie McLeod",
+              "team": "Dalmac Racing",
+              "points": 1
+            },
+            {
+              "pos": 30,
+              "driver": "Bernard Fau",
+              "team": "TopCard Krauser",
+              "points": 1
+            },
+            {
+              "pos": 30,
+              "driver": "Graeme McGregoer",
+              "team": "EMC",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

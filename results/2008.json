@@ -1,0 +1,2131 @@
+{
+  "season": 2008,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2008_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar Grand Prix",
+      "date": "2008-03-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Poggiali",
+              "team": "Campetella Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2008-03-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Hernández",
+              "team": "Blusens Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2008-04-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Federico Sandi",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Manuel Poggiali",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Chinese Grand Prix",
+      "date": "2008-05-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Russell Gómez",
+              "team": "Blusens Aprilia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "date": "2008-05-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel Poggiali",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Federico Sandi",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Russell Gómez",
+              "team": "Blusens Aprilia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2008-06-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Russell Gómez",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2008-06-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Poggiali",
+              "team": "Campetella Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Russell Gómez",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "2008-06-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel Poggiali",
+              "team": "Campetella Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Russell Gómez",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Dutch TT",
+      "date": "2008-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Frederik Watz",
+              "team": "Jaap Kingma Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "German Grand Prix",
+      "date": "2008-07-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alen Győrfi",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Toni Wirsing",
+              "team": "Racing Team Germany",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2008-08-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Federico Sandi",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Toni Wirsing",
+              "team": "Racing Team Germany",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Russell Gómez",
+              "team": "Blusens Aprilia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "San Marino and Rimini Riviera Grand Prix",
+      "date": "2008-08-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Federico Sandi",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Manuel Hernández",
+              "team": "Blusens Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Toni Wirsing",
+              "team": "Racing Team Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Grotzkyj",
+              "team": "Campetella Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2008-09-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Shoya Tomizawa",
+              "team": "Project U FRS",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Takumi Takahashi",
+              "team": "Burning Blood Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Manuel Hernández",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Daniel Arcas",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Takumi Endoh",
+              "team": "Ser.Spruce/Pro-Tec",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Yuuki Ito",
+              "team": "Dog Fight Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2008-10-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Grotzkyj",
+              "team": "Campetella Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Daniel Arcas",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2008-10-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Simone Grotzkyj",
+              "team": "Campetella Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Manuel Hernández",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Daniel Arcas",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2008-10-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Daniel Arcas",
+              "team": "Blusens Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Simone Grotzkyj",
+              "team": "Campetella Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Manuel Hernández",
+              "team": "Blusens Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Federico Sandi",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Marco Simoncelli",
+              "team": "Metis Gilera",
+              "points": 281
+            },
+            {
+              "pos": 2,
+              "driver": "Álvaro Bautista",
+              "team": "Mapfre Aspar Team",
+              "points": 244
+            },
+            {
+              "pos": 3,
+              "driver": "Mika Kallio",
+              "team": "Red Bull KTM 250",
+              "points": 196
+            },
+            {
+              "pos": 4,
+              "driver": "Alex Debón",
+              "team": "Lotus Aprilia",
+              "points": 176
+            },
+            {
+              "pos": 5,
+              "driver": "Yuki Takahashi",
+              "team": "JiR Team Scot 250",
+              "points": 167
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Barberá",
+              "team": "Team Toth Aprilia",
+              "points": 142
+            },
+            {
+              "pos": 7,
+              "driver": "Hiroshi Aoyama",
+              "team": "Red Bull KTM 250",
+              "points": 139
+            },
+            {
+              "pos": 8,
+              "driver": "Mattia Pasini",
+              "team": "Polaris World",
+              "points": 132
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Locatelli",
+              "team": "Metis Gilera",
+              "points": 110
+            },
+            {
+              "pos": 10,
+              "driver": "Julián Simón",
+              "team": "Repsol KTM 250cc",
+              "points": 109
+            },
+            {
+              "pos": 11,
+              "driver": "Thomas Lüthi",
+              "team": "Emmi - Caffe Latte",
+              "points": 108
+            },
+            {
+              "pos": 12,
+              "driver": "Aleix Espargaró",
+              "team": "Lotus Aprilia",
+              "points": 92
+            },
+            {
+              "pos": 13,
+              "driver": "Ratthapark Wilairot",
+              "team": "Thai Honda PTT-SAG",
+              "points": 73
+            },
+            {
+              "pos": 14,
+              "driver": "Héctor Faubel",
+              "team": "Mapfre Aspar Team",
+              "points": 64
+            },
+            {
+              "pos": 15,
+              "driver": "Lukáš Pešek",
+              "team": "Auto Kelly CP",
+              "points": 43
+            },
+            {
+              "pos": 16,
+              "driver": "Karel Abraham",
+              "team": "Cardion AB Motoracing",
+              "points": 40
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 35
+            },
+            {
+              "pos": 18,
+              "driver": "Fabrizio Lai",
+              "team": "Campetella Racing",
+              "points": 33
+            },
+            {
+              "pos": 19,
+              "driver": "Manuel Poggiali",
+              "team": "Campetella Racing",
+              "points": 16
+            },
+            {
+              "pos": 20,
+              "driver": "Imre Tóth",
+              "team": "Team Toth Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 21,
+              "driver": "Eugene Laverty",
+              "team": "Blusens Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 22,
+              "driver": "Federico Sandi",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 23,
+              "driver": "Manuel Hernández",
+              "team": "Blusens Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 24,
+              "driver": "Simone Grotzkyj",
+              "team": "Campetella Racing",
+              "points": 4
+            },
+            {
+              "pos": 25,
+              "driver": "Daniel Arcas",
+              "team": "Blusens Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 25,
+              "driver": "Daniel Arcas",
+              "team": "Blusens Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 26,
+              "driver": "Shoya Tomizawa",
+              "team": "Project U FRS",
+              "points": 2
+            },
+            {
+              "pos": 27,
+              "driver": "Toni Wirsing",
+              "team": "Racing Team Germany",
+              "points": 2
+            },
+            {
+              "pos": 28,
+              "driver": "Doni Tata Pradita",
+              "team": "Yamaha Pertamina Indonesia",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

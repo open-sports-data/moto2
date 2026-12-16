@@ -1,0 +1,2264 @@
+{
+  "season": 1996,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1996_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "1996-03-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Shahrol Yuzy",
+              "team": "Petronas Sprinta Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Shahrun Nizam",
+              "team": "Hong Leong Yamaha",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Indonesian Grand Prix",
+      "date": "1996-04-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "1996-04-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Noriyasu Numata",
+              "team": "Suzuki Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daijiro Kato",
+              "team": "Team Koutake",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Kensuke Haga",
+              "team": "Yamaha Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Kyōji Nanba",
+              "team": "Yamaha Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "José Luis Cardoso",
+              "team": "Sherry Repsol Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1996-05-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Massimo Ottobre",
+              "team": "FGF Guidotti",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "1996-05-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marcellino Lucchi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Massimo Ottobre",
+              "team": "FGF Guidotti",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Franco Battaini",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Christian Boudinot",
+              "team": "Promoto Sport",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "José Barresi",
+              "team": "Marlboro Venemotos Racing",
+              "points": 0
+            },
+            {
+              "pos": 27,
+              "driver": "Roberto Rolfo",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 28,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "date": "1996-06-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Massimo Ottobre",
+              "team": "FGF Guidotti",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sébastien Gimbert",
+              "team": "Equipe de France",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gilles Ferstler",
+              "team": "Team AJP",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "1996-06-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Massimo Ottobre",
+              "team": "FGF Guidotti",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Andre Romein",
+              "team": "Duramix Team Twello",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jaap Hoogeveen",
+              "team": "Team JHR",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "German Grand Prix",
+      "date": "1996-07-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Christian Boudinot",
+              "team": "Promoto Sport",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "British Grand Prix",
+      "date": "1996-07-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Scott Smart",
+              "team": "Scott Smart Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Steve Sawford",
+              "team": "Total Aprilia SS Engineer",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Christian Boudinot",
+              "team": "Promoto Sport",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "José Barresi",
+              "team": "Marlboro Venemotos Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "1996-08-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Christian Boudinot",
+              "team": "Promoto Sport",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Richard Haidegger",
+              "team": "Team Richard Haidegger",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Uwe Bolterhauer",
+              "team": "RCT-Novak",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Thomas Stadler",
+              "team": "Team Thomas Stadler",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "1996-08-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Vladimír Částka",
+              "team": "Team Matador Slovakia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "José Barresi",
+              "team": "Marlboro Venemotos Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "City of Imola Grand Prix",
+      "date": "1996-09-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marcellino Lucchi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "José Luis Cardoso",
+              "team": "Sherry Repsol Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Franco Battaini",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Giuseppe Fiorillo",
+              "team": "Nuovo Racing Team M3",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Roberto Rolfo",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "José Barresi",
+              "team": "Marlboro Venemotos Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "1996-09-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marcellino Lucchi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Francisco Riquelme",
+              "team": "Gaby & Tey",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Ismael Bonilla",
+              "team": "Almafot",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Vicente Esparragoso",
+              "team": "Esparragoso Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "1996-10-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Marcus Payten",
+              "team": "Axo San Patrignano",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Federico Gartner",
+              "team": "Team Gregorio",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "date": "1996-10-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Marcus Payten",
+              "team": "Axo San Patrignano",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Alan Watts",
+              "team": "Allect Racing",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Max Biaggi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 274
+            },
+            {
+              "pos": 2,
+              "driver": "Ralf Waldmann",
+              "team": "HB Honda Germany",
+              "points": 268
+            },
+            {
+              "pos": 3,
+              "driver": "Olivier Jacque",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 193
+            },
+            {
+              "pos": 4,
+              "driver": "Jürgen Fuchs",
+              "team": "HB Honda Germany",
+              "points": 174
+            },
+            {
+              "pos": 5,
+              "driver": "Tohru Ukawa",
+              "team": "Team Benetton Honda",
+              "points": 142
+            },
+            {
+              "pos": 6,
+              "driver": "Luis d'Antin",
+              "team": "MX Onda-S.S.P. Competicion",
+              "points": 138
+            },
+            {
+              "pos": 7,
+              "driver": "Nobuatsu Aoki",
+              "team": "Rheos Molenaar Racing",
+              "points": 105
+            },
+            {
+              "pos": 8,
+              "driver": "Tetsuya Harada",
+              "team": "Marlboro Yamaha Rainey",
+              "points": 104
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-Philippe Ruggia",
+              "team": "Chesterfield Elf Tech 3",
+              "points": 91
+            },
+            {
+              "pos": 10,
+              "driver": "Luca Boscoscuro",
+              "team": "Scuderia AGV",
+              "points": 62
+            },
+            {
+              "pos": 11,
+              "driver": "Jurgen van den Goorbergh",
+              "team": "Team M.Q.P. Racing",
+              "points": 56
+            },
+            {
+              "pos": 12,
+              "driver": "Takeshi Tsujimura",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 56
+            },
+            {
+              "pos": 13,
+              "driver": "Eskil Suter",
+              "team": "Mohag Aprilia",
+              "points": 55
+            },
+            {
+              "pos": 14,
+              "driver": "Cristiano Migliorati",
+              "team": "Axo San Patrignano",
+              "points": 50
+            },
+            {
+              "pos": 15,
+              "driver": "Régis Laconi",
+              "team": "Tecmas Grand Prix",
+              "points": 43
+            },
+            {
+              "pos": 16,
+              "driver": "Marcellino Lucchi",
+              "team": "Chesterfield Aprilia Aprilia Racing Team",
+              "points": 41
+            },
+            {
+              "pos": 17,
+              "driver": "Roberto Locatelli",
+              "team": "Nastro Azzurro Aprilia",
+              "points": 41
+            },
+            {
+              "pos": 18,
+              "driver": "Jamie Robinson",
+              "team": "Docshop Racing",
+              "points": 26
+            },
+            {
+              "pos": 19,
+              "driver": "Sebastián Porto",
+              "team": "PR2 Aprilia YPF-Esco",
+              "points": 25
+            },
+            {
+              "pos": 20,
+              "driver": "Osamu Miyazaki",
+              "team": "Edo Racing",
+              "points": 22
+            },
+            {
+              "pos": 21,
+              "driver": "Noriyasu Numata",
+              "team": "Suzuki Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 22,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 20
+            },
+            {
+              "pos": 22,
+              "driver": "Sete Gibernau",
+              "team": "Axo San Patrignano",
+              "points": 20
+            },
+            {
+              "pos": 23,
+              "driver": "Daijiro Kato",
+              "team": "Team Koutake",
+              "points": 16
+            },
+            {
+              "pos": 24,
+              "driver": "Davide Bulega",
+              "team": "Team Italia",
+              "points": 14
+            },
+            {
+              "pos": 25,
+              "driver": "Oliver Petrucciani",
+              "team": "Mohag Aprilia",
+              "points": 13
+            },
+            {
+              "pos": 26,
+              "driver": "Gianluigi Scalvini",
+              "team": "Team Pileri",
+              "points": 10
+            },
+            {
+              "pos": 27,
+              "driver": "Kensuke Haga",
+              "team": "Yamaha Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 28,
+              "driver": "Yasumasa Hatakeyama",
+              "team": "F.C.C. Technical Sports Penguin",
+              "points": 9
+            },
+            {
+              "pos": 29,
+              "driver": "Alessandro Antonello",
+              "team": "FGF Guidotti",
+              "points": 8
+            },
+            {
+              "pos": 30,
+              "driver": "Massimo Ottobre",
+              "team": "FGF Guidotti",
+              "points": 6
+            },
+            {
+              "pos": 31,
+              "driver": "José Luis Cardoso",
+              "team": "Sherry Repsol Aprilia",
+              "points": 3
+            },
+            {
+              "pos": 32,
+              "driver": "Christophe Cogan",
+              "team": "Team AJP",
+              "points": 2
+            },
+            {
+              "pos": 33,
+              "driver": "Christian Boudinot",
+              "team": "Promoto Sport",
+              "points": 2
+            },
+            {
+              "pos": 34,
+              "driver": "Marcus Payten",
+              "team": "Axo San Patrignano",
+              "points": 2
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

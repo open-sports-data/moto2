@@ -1,0 +1,1557 @@
+{
+  "season": 1981,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1981_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Argentine Grand Prix",
+      "date": "1981-03-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Graeme Geddes",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": 5,
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 6,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Eric Saul",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Loris Reggiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Roger Sibille",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 13,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 14,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 15,
+              "driver": "Eduardo Aleman",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 16,
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 17,
+              "driver": "Jacques Cornu",
+              "team": "Egli"
+            },
+            {
+              "pos": 18,
+              "driver": "Lauro Assakawa",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jeffrey Sayle",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Karl-Thomas Grassel",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Gianpaolo Marchetti",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Looijestein",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Michel Rougerie",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Klaas Hernamdt",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Ivan Palazzese",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "German Grand Prix",
+      "date": "1981-05-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 4,
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": 6,
+              "driver": "Richard Schlachter",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Edi Stoellinger",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 8,
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax"
+            },
+            {
+              "pos": 9,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 10,
+              "driver": "Graeme McGregor",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Graeme Geddes",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Christian Estrosi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 13,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 14,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 15,
+              "driver": "Andre Gouin",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 16,
+              "driver": "Karl-Thomas Grassel",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 18,
+              "driver": "Roger Sibille",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Gianpaolo Marchetti",
+              "team": "MBA"
+            },
+            {
+              "pos": 20,
+              "driver": "Franco Marchegiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 21,
+              "driver": "Massimo Matteoni",
+              "team": "Tre Stelle"
+            },
+            {
+              "pos": 22,
+              "driver": "Walter Hoffmann",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 23,
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 24,
+              "driver": "Jurgen Schmit",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 25,
+              "driver": "Clive Horton",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 26,
+              "driver": "Etienne Geeraerd",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 27,
+              "driver": "Bernd Schappacher",
+              "team": "Rotax"
+            },
+            {
+              "pos": 28,
+              "driver": "Johnny Scott",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 29,
+              "driver": "Franz Schwarz",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 30,
+              "driver": "Gerhard Vogt",
+              "team": "Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Loris Reggiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pierre Tocco",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Tony Head",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Looijestein",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eddie Lawson",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Klaas Hernamdt",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pekka Nurmi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herbert Hauf",
+              "team": "FKN"
+            },
+            {
+              "pos": "retired",
+              "driver": "Michael Lederer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Sadao Asami",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefan Jannsen",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Nations Grand Prix",
+      "date": "1981-05-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Eric Saul",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 2,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 3,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 4,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 7,
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Edi Stoellinger",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 9,
+              "driver": "Christian Estrosi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 11,
+              "driver": "Franco Marchegiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Germano Conti",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 14,
+              "driver": "Jeffrey Sayle",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 15,
+              "driver": "Karl-Thomas Grassel",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 16,
+              "driver": "Alan North",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": "retired",
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Richard Schlachter",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Graeme Geddes",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Graeme McGregor",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pier Luigi Conforti",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Loris Reggiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Sauro Pazzaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Gianpaolo Marchetti",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Clive Horton",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Massimo Matteoni",
+              "team": "Tre Stelle"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Looijestein",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eddie Lawson",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "1981-05-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 5,
+              "driver": "Pierre Bolle",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Roger Sibille",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 8,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 9,
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": 10,
+              "driver": "Christian Estrosi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Alain Beraud",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Tony Rogers",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 13,
+              "driver": "Andre Gouin",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 14,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 15,
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax"
+            },
+            {
+              "pos": 16,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Alan North",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 18,
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 19,
+              "driver": "Antoine Longo",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 20,
+              "driver": "Pierre Tocco",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 21,
+              "driver": "Loris Reggiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 22,
+              "driver": "Graeme Geddes",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 23,
+              "driver": "Karl-Thomas Grassel",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 24,
+              "driver": "Jean-Louis Albera",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Louis Tournadre",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Richard Schlachter",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eric Saul",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Graeme McGregor",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Jeffrey Sayle",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Sito Pons",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Sauro Pazzaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Jacques Cornu",
+              "team": "Egli"
+            },
+            {
+              "pos": "retired",
+              "driver": "Eddie Lawson",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": "retired",
+              "driver": "Michel Rougerie",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pekka Nurmi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Jacques Peyre",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "1981-05-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 3,
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Richard Schlachter",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 5,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 6,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 8,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Graeme Geddes",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Alan North",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Sauro Pazzaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": 13,
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 14,
+              "driver": "Loris Reggiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 15,
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 16,
+              "driver": "Jean-Louis Tournadre",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Karl-Thomas Grassel",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 18,
+              "driver": "Franco Marchegiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 20,
+              "driver": "Eric Saul",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": 21,
+              "driver": "Tony Head",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 22,
+              "driver": "Carlos Morante",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Roger Sibille",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Sito Pons",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Clive Horton",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Michel Rougerie",
+              "team": "Yamaha"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Dutch TT",
+      "date": "1981-06-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 4,
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 5,
+              "driver": "Jeffrey Sayle",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 8,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 9,
+              "driver": "Richard Schlachter",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Graeme McGregor",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 12,
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": 13,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 14,
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax"
+            },
+            {
+              "pos": 15,
+              "driver": "Mar Schouten",
+              "team": "MBA"
+            },
+            {
+              "pos": 16,
+              "driver": "Franco Marchegiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "August Auinger",
+              "team": "Rotax"
+            },
+            {
+              "pos": 18,
+              "driver": "Christian Estrosi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 20,
+              "driver": "Rinus van Kasteren",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 21,
+              "driver": "Clive Horton",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Siegfried Minich",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Sauro Pazzaglia",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Peter Looijestein",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Klaas Hernamdt",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Hans Müller",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herbert Hauf",
+              "team": "FKN"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Belgian Grand Prix",
+      "date": "1981-07-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Anton Mang",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 2,
+              "driver": "Carlos Lavado",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 3,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 4,
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong"
+            },
+            {
+              "pos": 5,
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Louis Tournadre",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 7,
+              "driver": "Sito Pons",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": 8,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 9,
+              "driver": "Jacques Bolle",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 10,
+              "driver": "Andre Gouin",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 11,
+              "driver": "Roland Freymond",
+              "team": "Ad Majora"
+            },
+            {
+              "pos": 12,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 13,
+              "driver": "Graeme Geddes",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 14,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki"
+            },
+            {
+              "pos": 15,
+              "driver": "Pierre Tocco",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 16,
+              "driver": "Roger Sibille",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 17,
+              "driver": "Eero Hyvärinen",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 18,
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 19,
+              "driver": "Gerhard Waibel",
+              "team": "Yamaha"
+            },
+            {
+              "pos": 20,
+              "driver": "Olivier Liegeois",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Martin Wimmer",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Richard Schlachter",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Christian Estrosi",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Graeme McGregor",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jeffrey Sayle",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "retired",
+              "driver": "Pierre Bolle",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Steve Tonkin",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Siegfried Minich",
+              "team": "Bartol-Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alan North",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Franco Marchegiani",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Alain Beraud",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Tony Rogers",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Mar Schouten",
+              "team": "MBA"
+            },
+            {
+              "pos": "retired",
+              "driver": "August Auinger",
+              "team": "Rotax"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Clive Horton",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Tony Head",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Etienne Geeraerd",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "did not qualify",
+              "driver": "Peter Looijestein",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Jean-Jacques Peyre",
+              "team": "Yamaha"
+            },
+            {
+              "pos": "retired",
+              "driver": "Mick Grant",
+              "team": "Armstrong"
+            },
+            {
+              "pos": "did not start",
+              "driver": "Michel Simeon",
+              "team": "Yamaha"
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Anton Mang",
+              "team": "Kawasaki",
+              "points": 160
+            },
+            {
+              "pos": 2,
+              "driver": "Jean-François Baldé",
+              "team": "Kawasaki",
+              "points": 95
+            },
+            {
+              "pos": 3,
+              "driver": "Roland Freymond",
+              "team": "Ad Majora",
+              "points": 72
+            },
+            {
+              "pos": 4,
+              "driver": "Carlos Lavado",
+              "team": "Yamaha",
+              "points": 56
+            },
+            {
+              "pos": 5,
+              "driver": "Patrick Fernandez",
+              "team": "Yamaha",
+              "points": 43
+            },
+            {
+              "pos": 6,
+              "driver": "Jean-Louis Guignabodet",
+              "team": "Kawasaki",
+              "points": 36
+            },
+            {
+              "pos": 7,
+              "driver": "Jean-Louis Tournadre",
+              "team": "Yamaha",
+              "points": 34
+            },
+            {
+              "pos": 8,
+              "driver": "Martin Wimmer",
+              "team": "Yamaha",
+              "points": 33
+            },
+            {
+              "pos": 9,
+              "driver": "Didier de Radiguès",
+              "team": "Yamaha",
+              "points": 26
+            },
+            {
+              "pos": 10,
+              "driver": "Richard Schlachter",
+              "team": "Yamaha",
+              "points": 25
+            },
+            {
+              "pos": 11,
+              "driver": "Thierry Espie",
+              "team": "Chevallier-Yamaha",
+              "points": 24
+            },
+            {
+              "pos": 12,
+              "driver": "Maurizio Massimiani",
+              "team": "Ad Majora",
+              "points": 22
+            },
+            {
+              "pos": 13,
+              "driver": "Eric Saul",
+              "team": "Chevallier-Yamaha",
+              "points": 19
+            },
+            {
+              "pos": 14,
+              "driver": "Paolo Ferretti",
+              "team": "Yamaha",
+              "points": 16
+            },
+            {
+              "pos": 15,
+              "driver": "Graeme Geddes",
+              "team": "Yamaha",
+              "points": 14
+            },
+            {
+              "pos": 16,
+              "driver": "Jean Marc Toffolo",
+              "team": "Armstrong",
+              "points": 12
+            },
+            {
+              "pos": 17,
+              "driver": "Christian Estrosi",
+              "team": "Yamaha",
+              "points": 12
+            },
+            {
+              "pos": 18,
+              "driver": "Graeme McGregor",
+              "team": "Yamaha",
+              "points": 11
+            },
+            {
+              "pos": 19,
+              "driver": "Roger Sibille",
+              "team": "Yamaha",
+              "points": 11
+            },
+            {
+              "pos": 20,
+              "driver": "Herve Guilleux",
+              "team": "Siroko-Rotax",
+              "points": 10
+            },
+            {
+              "pos": 21,
+              "driver": "Pier Luigi Conforti",
+              "team": "Kawasaki",
+              "points": 8
+            },
+            {
+              "pos": 22,
+              "driver": "Edi Stoellinger",
+              "team": "Kawasaki",
+              "points": 7
+            },
+            {
+              "pos": 23,
+              "driver": "Eero Hyvärinen",
+              "team": "Yamaha",
+              "points": 6
+            },
+            {
+              "pos": 24,
+              "driver": "Jeffrey Sayle",
+              "team": "Armstrong",
+              "points": 6
+            },
+            {
+              "pos": 25,
+              "driver": "Angel Nieto",
+              "team": "Siroko-Rotax",
+              "points": 6
+            },
+            {
+              "pos": 26,
+              "driver": "Pierre Bolle",
+              "team": "Yamaha",
+              "points": 6
+            },
+            {
+              "pos": 27,
+              "driver": "Bruno Kneubühler",
+              "team": "Rotax",
+              "points": 5
+            },
+            {
+              "pos": 28,
+              "driver": "Sito Pons",
+              "team": "Siroko-Rotax",
+              "points": 4
+            },
+            {
+              "pos": 29,
+              "driver": "Jacques Bolle",
+              "team": "Yamaha",
+              "points": 4
+            },
+            {
+              "pos": 30,
+              "driver": "Loris Reggiani",
+              "team": "Yamaha",
+              "points": 3
+            },
+            {
+              "pos": 31,
+              "driver": "Andre Gouin",
+              "team": "Yamaha",
+              "points": 3
+            },
+            {
+              "pos": 32,
+              "driver": "Steve Tonkin",
+              "team": "Armstrong",
+              "points": 1
+            },
+            {
+              "pos": 33,
+              "driver": "Bengt Elgh",
+              "team": "Yamaha",
+              "points": 1
+            },
+            {
+              "pos": 34,
+              "driver": "Siegfried Minich",
+              "team": "Bartol-Yamaha",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

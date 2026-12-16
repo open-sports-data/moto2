@@ -1,0 +1,197 @@
+{
+  "competition": "Moto2",
+  "season": 1951,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Swiss Grand Prix",
+      "circuit": "Circuit Bremgarten",
+      "location": "Bern",
+      "country": "CH",
+      "official_name": "Swiss Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1951-05-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1951-05-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-05-27",
+          "time": null,
+          "result": {
+            "winner": "Dario Ambrosini",
+            "team": "Benelli"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Dario Ambrosini",
+        "team": "Benelli"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Isle of Man TT",
+      "circuit": "Snaefell Mountain Course",
+      "location": "Douglas",
+      "country": "IM",
+      "official_name": "Isle of Man TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1951-06-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1951-06-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-06-08",
+          "time": null,
+          "result": {
+            "winner": "Tommy Wood",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Tommy Wood",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Albi",
+      "location": "Albi",
+      "country": "FR",
+      "official_name": "French Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1951-07-12",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1951-07-13",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-07-14",
+          "time": null,
+          "result": {
+            "winner": "Bruno Ruffo",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bruno Ruffo",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Ulster Grand Prix",
+      "circuit": "Clady",
+      "location": "Clady",
+      "country": "GB",
+      "official_name": "Ulster Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1951-08-16",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1951-08-17",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-08-18",
+          "time": null,
+          "result": {
+            "winner": "Bruno Ruffo",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Bruno Ruffo",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "Nations Grand Prix",
+      "circuit": "Autodromo Nazionale di Monza",
+      "location": "Monza",
+      "country": "IT",
+      "official_name": "Nations Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1951-09-07",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1951-09-08",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1951-09-09",
+          "time": null,
+          "result": {
+            "winner": "Enrico Lorenzetti",
+            "team": "Moto Guzzi"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Enrico Lorenzetti",
+        "team": "Moto Guzzi"
+      },
+      "sprint_result": null
+    }
+  ]
+}

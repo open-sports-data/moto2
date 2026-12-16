@@ -1,0 +1,463 @@
+{
+  "competition": "Moto2",
+  "season": 1984,
+  "license": "CC0-1.0",
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "South African Grand Prix",
+      "circuit": "Kyalami Grand Prix Circuit",
+      "location": "Midrand",
+      "country": "ZA",
+      "official_name": "Technics Motorcycle Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-03-22",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-03-23",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-03-24",
+          "time": null,
+          "result": {
+            "winner": "Patrick Fernandez",
+            "team": "???"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Patrick Fernandez",
+        "team": "???"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 2,
+      "grand_prix": "Italian Grand Prix",
+      "circuit": "Misano World Circuit",
+      "location": "Misano Adriatico",
+      "country": "IT",
+      "official_name": "Gran Premio delle Nazioni",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-04-13",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-04-14",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-04-15",
+          "time": null,
+          "result": {
+            "winner": "Fausto Ricci",
+            "team": "???"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Fausto Ricci",
+        "team": "???"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "circuit": "Circuito Permanente del Jarama",
+      "location": "San Sebastián de los Reyes",
+      "country": "ES",
+      "official_name": "Marlboro Gran Premio de España",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-05-04",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-05-05",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-05-06",
+          "time": null,
+          "result": {
+            "winner": "Sito Pons",
+            "team": "Kobas"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Sito Pons",
+        "team": "Kobas"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 4,
+      "grand_prix": "Austrian Grand Prix",
+      "circuit": "Salzburgring",
+      "location": "Koppl",
+      "country": "AT",
+      "official_name": "Großer Preis von Österreich",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-05-18",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-05-19",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-05-20",
+          "time": null,
+          "result": {
+            "winner": "Christian Sarron",
+            "team": "Sonauto Gauloises-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Christian Sarron",
+        "team": "Sonauto Gauloises-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 5,
+      "grand_prix": "German Grand Prix",
+      "circuit": "Nürburgring",
+      "location": "Nürburg",
+      "country": "DE",
+      "official_name": "Großer Preis von Deutschland",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-05-25",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-05-26",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-05-27",
+          "time": null,
+          "result": {
+            "winner": "Christian Sarron",
+            "team": "Sonauto Gauloises-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Christian Sarron",
+        "team": "Sonauto Gauloises-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 6,
+      "grand_prix": "French Grand Prix",
+      "circuit": "Circuit Paul Ricard",
+      "location": "Le Castellet",
+      "country": "FR",
+      "official_name": "Grand Prix de France Moto",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-06-09",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-06-10",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-11",
+          "time": null,
+          "result": {
+            "winner": "Anton Mang",
+            "team": "HB-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Anton Mang",
+        "team": "HB-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 7,
+      "grand_prix": "Yugoslavian Grand Prix",
+      "circuit": "Automotodrom Rijeka",
+      "location": "Rijeka",
+      "country": "YU",
+      "official_name": "Yu Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-06-15",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-06-16",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-17",
+          "time": null,
+          "result": {
+            "winner": "Manfred Herweh",
+            "team": "Massa Real Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manfred Herweh",
+        "team": "Massa Real Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 8,
+      "grand_prix": "Dutch TT",
+      "circuit": "TT Circuit Assen",
+      "location": "Assen",
+      "country": "NL",
+      "official_name": "Dutch TT Assen",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-06-28",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-06-29",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-06-30",
+          "time": null,
+          "result": {
+            "winner": "Carlos Lavado",
+            "team": "Venemotos-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Carlos Lavado",
+        "team": "Venemotos-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 9,
+      "grand_prix": "Belgian Grand Prix",
+      "circuit": "Circuit de Spa-Francorchamps",
+      "location": "Spa",
+      "country": "BE",
+      "official_name": "Johnson GP of Belgium",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-07-06",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-07-07",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-07-08",
+          "time": null,
+          "result": {
+            "winner": "Manfred Herweh",
+            "team": "Massa Real Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manfred Herweh",
+        "team": "Massa Real Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 10,
+      "grand_prix": "British Grand Prix",
+      "circuit": "Silverstone Circuit",
+      "location": "Silverstone",
+      "country": "GB",
+      "official_name": "Marlboro British Grand Prix",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-08-03",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-08-04",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-05",
+          "time": null,
+          "result": {
+            "winner": "Christian Sarron",
+            "team": "Sonauto Gauloises-Yamaha"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Christian Sarron",
+        "team": "Sonauto Gauloises-Yamaha"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 11,
+      "grand_prix": "Swedish Grand Prix",
+      "circuit": "Anderstorp",
+      "location": "Anderstorp",
+      "country": "SE",
+      "official_name": "Swedish TT",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-08-10",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-08-11",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-08-12",
+          "time": null,
+          "result": {
+            "winner": "Manfred Herweh",
+            "team": "Massa Real Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manfred Herweh",
+        "team": "Massa Real Racing Team"
+      },
+      "sprint_result": null
+    },
+    {
+      "round": 12,
+      "grand_prix": "San Marino Grand Prix",
+      "circuit": "Mugello Circuit",
+      "location": "Scarperia",
+      "country": "SM",
+      "official_name": "Grand Prix San Marino",
+      "class_label": "250cc",
+      "sessions": [
+        {
+          "session": "P",
+          "display": "Practice",
+          "date": "1984-08-31",
+          "time": null
+        },
+        {
+          "session": "Q",
+          "display": "Qualifying",
+          "date": "1984-09-01",
+          "time": null
+        },
+        {
+          "session": "RACE",
+          "display": "Race",
+          "date": "1984-09-02",
+          "time": null,
+          "result": {
+            "winner": "Manfred Herweh",
+            "team": "Massa Real Racing Team"
+          }
+        }
+      ],
+      "result": {
+        "winner": "Manfred Herweh",
+        "team": "Massa Real Racing Team"
+      },
+      "sprint_result": null
+    }
+  ]
+}

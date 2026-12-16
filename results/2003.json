@@ -1,0 +1,2311 @@
+{
+  "season": 2003,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2003_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2003-04-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Hiroshi Aoyama",
+              "team": "Team Harc-Pro",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Yuki Takahashi",
+              "team": "Dy Do Miu Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tekkyu Kayo",
+              "team": "Hitman RC Koshien Yamaha",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "South African Grand Prix",
+      "date": "2003-04-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2003-05-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Álvaro Molina",
+              "team": "Equipo Andalucía AMF",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Luis Castro",
+              "team": "Córdoba Patrimonio de la Humanidad",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "French Grand Prix",
+      "date": "2003-05-25",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2003-06-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Christian Pistoni",
+              "team": "Yamaha Kurz",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2003-06-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Klaus Nöhles",
+              "team": "Aprilia Germany",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Dutch TT",
+      "date": "2003-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Klaus Nöhles",
+              "team": "Aprilia Germany",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jan Blok",
+              "team": "MRTT",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Christian Pistoni",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Arie Vos",
+              "team": "J&E Sport Kunstgras",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Hans Smees",
+              "team": "Performance Racing",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "British Grand Prix",
+      "date": "2003-07-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jay Vincent",
+              "team": null,
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "German Grand Prix",
+      "date": "2003-07-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Max Neukirchner",
+              "team": "Neukirchner R.T. ADAC Sachse",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Vesa Kallio",
+              "team": "Raistila Racing",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Czech Republic Grand Prix",
+      "date": "2003-08-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Vesa Kallio",
+              "team": "Raistila Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Michal Filla",
+              "team": "TKB AMK Brno Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Arie Vos",
+              "team": "J&E Sport Kunstgras",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Gábor Rizmayer",
+              "team": "Biro Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2003-09-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Vesa Kallio",
+              "team": "Raistila Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Álvaro Molina",
+              "team": "Equipo Andalucía AMF",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Frederik Watz",
+              "team": "Watz Racing",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Miguel Praia",
+              "team": "Marina Park Mavi Sport Kurz",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "Rio de Janeiro Grand Prix",
+      "date": "2003-09-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Pacific Grand Prix",
+      "date": "2003-10-05",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Yuki Takahashi",
+              "team": "Dy Do Miu Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Hiroshi Aoyama",
+              "team": "Team Harc-Pro",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Choujun Kameya",
+              "team": "Burning Blood RT",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Masaki Tokudome",
+              "team": "J Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2003-10-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 5
+            },
+            {
+              "pos": 13,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Katja Poensgen",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Shi Zhao Huang",
+              "team": "Madifchina d'Antin Yamaha",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Australian Grand Prix",
+      "date": "2003-10-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Valencian Community Grand Prix",
+      "date": "2003-11-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Radomil Rous",
+              "team": "Campetella Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Álvaro Molina",
+              "team": "Equipo Andalucía AMF",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Henk van de Lagemaat",
+              "team": "Dark Dog Molenaar",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Patrick Lakerveld",
+              "team": "Team Holland",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Manuel Poggiali",
+              "team": "MS Aprilia Team",
+              "points": 249
+            },
+            {
+              "pos": 2,
+              "driver": "Roberto Rolfo",
+              "team": "Fortuna Honda",
+              "points": 235
+            },
+            {
+              "pos": 3,
+              "driver": "Toni Elías",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 226
+            },
+            {
+              "pos": 4,
+              "driver": "Randy de Puniet",
+              "team": "Safilo Oxydo - LCR",
+              "points": 208
+            },
+            {
+              "pos": 5,
+              "driver": "Fonsi Nieto",
+              "team": "Team Repsol Telefónica Movistar",
+              "points": 194
+            },
+            {
+              "pos": 6,
+              "driver": "Franco Battaini",
+              "team": "Campetella Racing",
+              "points": 148
+            },
+            {
+              "pos": 7,
+              "driver": "Anthony West",
+              "team": "Team Zoppini Abruzzo",
+              "points": 145
+            },
+            {
+              "pos": 8,
+              "driver": "Sebastián Porto",
+              "team": "Telefónica Movistar Junior Team",
+              "points": 127
+            },
+            {
+              "pos": 9,
+              "driver": "Naoki Matsudo",
+              "team": "Yamaha Kurz",
+              "points": 119
+            },
+            {
+              "pos": 10,
+              "driver": "Sylvain Guintoli",
+              "team": "Campetella Racing",
+              "points": 101
+            },
+            {
+              "pos": 11,
+              "driver": "Alex Debón",
+              "team": "Troll Honda BQR",
+              "points": 81
+            },
+            {
+              "pos": 12,
+              "driver": "Joan Olivé",
+              "team": "Aspar Junior Team",
+              "points": 38
+            },
+            {
+              "pos": 13,
+              "driver": "Héctor Faubel",
+              "team": "Aspar Junior Team",
+              "points": 34
+            },
+            {
+              "pos": 14,
+              "driver": "Chaz Davies",
+              "team": "Aprilia Germany",
+              "points": 33
+            },
+            {
+              "pos": 15,
+              "driver": "Hiroshi Aoyama",
+              "team": "Team Harc-Pro",
+              "points": 31
+            },
+            {
+              "pos": 16,
+              "driver": "Erwan Nigon",
+              "team": "Équipe de France - Scrab GP",
+              "points": 30
+            },
+            {
+              "pos": 17,
+              "driver": "Alex Baldolini",
+              "team": "Matteoni Racing",
+              "points": 30
+            },
+            {
+              "pos": 18,
+              "driver": "Yuki Takahashi",
+              "team": "Dy Do Miu Racing Team",
+              "points": 29
+            },
+            {
+              "pos": 19,
+              "driver": "Eric Bataille",
+              "team": "Troll Honda BQR",
+              "points": 28
+            },
+            {
+              "pos": 20,
+              "driver": "Johan Stigefelt",
+              "team": "Team Zoppini Abruzzo",
+              "points": 26
+            },
+            {
+              "pos": 21,
+              "driver": "Dirk Heidolf",
+              "team": "Aprilia Germany",
+              "points": 26
+            },
+            {
+              "pos": 22,
+              "driver": "Christian Gemmel",
+              "team": "Kiefer Castrol-Honda Racing",
+              "points": 24
+            },
+            {
+              "pos": 23,
+              "driver": "Hugo Marchand",
+              "team": "Équipe de France - Scrab GP",
+              "points": 24
+            },
+            {
+              "pos": 24,
+              "driver": "Jakub Smrž",
+              "team": "Elit Grand Prix",
+              "points": 14
+            },
+            {
+              "pos": 25,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 10
+            },
+            {
+              "pos": 25,
+              "driver": "Jaroslav Huleš",
+              "team": "Yamaha Kurz",
+              "points": 10
+            },
+            {
+              "pos": 26,
+              "driver": "Tekkyu Kayo",
+              "team": "Hitman RC Koshien Yamaha",
+              "points": 7
+            },
+            {
+              "pos": 27,
+              "driver": "Choujun Kameya",
+              "team": "Burning Blood RT",
+              "points": 6
+            },
+            {
+              "pos": 28,
+              "driver": "Jay Vincent",
+              "team": null,
+              "points": 5
+            },
+            {
+              "pos": 29,
+              "driver": "Klaus Nöhles",
+              "team": "Aprilia Germany",
+              "points": 5
+            },
+            {
+              "pos": 30,
+              "driver": "Lukáš Pešek",
+              "team": "Yamaha Kurz",
+              "points": 4
+            },
+            {
+              "pos": 31,
+              "driver": "Max Neukirchner",
+              "team": "Neukirchner R.T. ADAC Sachse",
+              "points": 1
+            },
+            {
+              "pos": 32,
+              "driver": "Masaki Tokudome",
+              "team": "J Racing",
+              "points": 1
+            },
+            {
+              "pos": 33,
+              "driver": "Radomil Rous",
+              "team": "Campetella Racing",
+              "points": 1
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

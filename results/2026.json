@@ -1,0 +1,3974 @@
+{
+  "season": 2026,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2026_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Thailand Grand Prix",
+      "date": "2026-03-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 12.5
+            },
+            {
+              "pos": 2,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 10.0
+            },
+            {
+              "pos": 3,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 8.0
+            },
+            {
+              "pos": 4,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 6.5
+            },
+            {
+              "pos": 5,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 5.5
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 5.0
+            },
+            {
+              "pos": 7,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 4.5
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 4.0
+            },
+            {
+              "pos": 9,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 3.5
+            },
+            {
+              "pos": 10,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 3.0
+            },
+            {
+              "pos": 11,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 2.5
+            },
+            {
+              "pos": 12,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 2.0
+            },
+            {
+              "pos": 13,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 1.5
+            },
+            {
+              "pos": 14,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 1.0
+            },
+            {
+              "pos": 15,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0.5
+            },
+            {
+              "pos": 16,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0.0
+            },
+            {
+              "pos": 17,
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0.0
+            },
+            {
+              "pos": 18,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0.0
+            },
+            {
+              "pos": 19,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 0.0
+            },
+            {
+              "pos": "Ret",
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Brazilian Grand Prix",
+      "date": "2026-03-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Dennis Foggia",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "United States Grand Prix",
+      "date": "2026-03-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 16,
+              "driver": "Marcos Ramírez",
+              "team": "QJMotor – MSi / Forward",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Dennis Foggia",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish Grand Prix",
+      "date": "2026-04-26",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 17,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Marcos Ramírez",
+              "team": "QJMotor – MSi / Forward",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French Grand Prix",
+      "date": "2026-05-10",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "DSQ",
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Catalan Grand Prix",
+      "date": "2026-05-17",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Unai Orradre",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Italian Grand Prix",
+      "date": "2026-05-31",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Unai Orradre",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jacob Roulstone",
+              "team": "Idemitsu Honda Team Asia / Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "Hungarian Grand Prix",
+      "date": "2026-06-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Jacob Roulstone",
+              "team": "Idemitsu Honda Team Asia / Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Czech Grand Prix",
+      "date": "2026-06-21",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jacob Roulstone",
+              "team": "Idemitsu Honda Team Asia / Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Milan Pawelec",
+              "team": "Italjet Gresini Moto2 / Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "WD",
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Dutch TT",
+      "date": "2026-06-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Milan Pawelec",
+              "team": "Italjet Gresini Moto2 / Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "German Grand Prix",
+      "date": "2026-07-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Milan Pawelec",
+              "team": "Italjet Gresini Moto2 / Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "NC",
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "British Grand Prix",
+      "date": "2026-08-09",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Aragon Grand Prix",
+      "date": "2026-08-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marcos Ramírez",
+              "team": "QJMotor – MSi / Forward",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "San Marino and Rimini Riviera Grand Prix",
+      "date": "2026-09-13",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Marcos Ramírez",
+              "team": "QJMotor – MSi / Forward",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Austrian Grand Prix",
+      "date": "2026-09-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Marcos Ramírez",
+              "team": "QJMotor – MSi / Forward",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Japanese Grand Prix",
+      "date": "2026-10-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Unai Orradre",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Milan Pawelec",
+              "team": "Italjet Gresini Moto2 / Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Indonesian Grand Prix",
+      "date": "2026-10-11",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "DNS",
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 19,
+      "grand_prix": "Malaysian Grand Prix",
+      "date": "2026-11-01",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Matteo Ferrari",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Jacob Roulstone",
+              "team": "Idemitsu Honda Team Asia / Boscoscuro",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 20,
+      "grand_prix": "Qatar Grand Prix",
+      "date": "2026-11-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Matteo Ferrari",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 21,
+      "grand_prix": "Portuguese Grand Prix",
+      "date": "2026-11-22",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Matteo Ferrari",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 22,
+      "grand_prix": "Valencian Grand Prix",
+      "date": "2026-11-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Matteo Ferrari",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": "DSQ",
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 0
+            },
+            {
+              "pos": "Ret",
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Manuel González",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 302.5
+            },
+            {
+              "pos": 2,
+              "driver": "Izan Guevara",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 302
+            },
+            {
+              "pos": 3,
+              "driver": "Iván Ortolá",
+              "team": "QJMotor – MSi",
+              "points": 230.5
+            },
+            {
+              "pos": 4,
+              "driver": "Daniel Holgado",
+              "team": "CFMoto Aspar Team",
+              "points": 225
+            },
+            {
+              "pos": 5,
+              "driver": "David Alonso",
+              "team": "CFMoto Aspar Team",
+              "points": 217
+            },
+            {
+              "pos": 6,
+              "driver": "Senna Agius",
+              "team": "Liqui Moly Dynavolt Intact GP",
+              "points": 216
+            },
+            {
+              "pos": 7,
+              "driver": "Filip Salač",
+              "team": "OnlyFans American Racing Team",
+              "points": 170
+            },
+            {
+              "pos": 8,
+              "driver": "Celestino Vietti",
+              "team": "SpeedRS Team",
+              "points": 156
+            },
+            {
+              "pos": 9,
+              "driver": "Alonso López",
+              "team": "Italjet Gresini Moto2",
+              "points": 154.5
+            },
+            {
+              "pos": 10,
+              "driver": "Daniel Muñoz",
+              "team": "Italtrans Racing Team",
+              "points": 131
+            },
+            {
+              "pos": 11,
+              "driver": "Collin Veijer",
+              "team": "Red Bull KTM Ajo",
+              "points": 98.5
+            },
+            {
+              "pos": 12,
+              "driver": "Álex Escrig",
+              "team": "Klint Racing Team",
+              "points": 95
+            },
+            {
+              "pos": 13,
+              "driver": "Tony Arbolino",
+              "team": "Reds Fantic Racing",
+              "points": 88.5
+            },
+            {
+              "pos": 14,
+              "driver": "Adrián Huertas",
+              "team": "Italtrans Racing Team",
+              "points": 75
+            },
+            {
+              "pos": 15,
+              "driver": "Barry Baltus",
+              "team": "Reds Fantic Racing",
+              "points": 68
+            },
+            {
+              "pos": 16,
+              "driver": "José Antonio Rueda",
+              "team": "Red Bull KTM Ajo",
+              "points": 56
+            },
+            {
+              "pos": 17,
+              "driver": "Deniz Öncü",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 51.5
+            },
+            {
+              "pos": 18,
+              "driver": "Joe Roberts",
+              "team": "OnlyFans American Racing Team",
+              "points": 47
+            },
+            {
+              "pos": 19,
+              "driver": "Luca Lunetta",
+              "team": "SpeedRS Team",
+              "points": 40
+            },
+            {
+              "pos": 20,
+              "driver": "Ángel Piqueras",
+              "team": "QJMotor – MSi",
+              "points": 27
+            },
+            {
+              "pos": 21,
+              "driver": "Ayumu Sasaki",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 26
+            },
+            {
+              "pos": 22,
+              "driver": "Alberto Ferrández",
+              "team": "Blu Cru Pramac Yamaha Moto2",
+              "points": 20.5
+            },
+            {
+              "pos": 23,
+              "driver": "Arón Canet",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 20.5
+            },
+            {
+              "pos": 24,
+              "driver": "Zonta van den Goorbergh",
+              "team": "Momoven Idrofoglia RW Racing Team",
+              "points": 20
+            },
+            {
+              "pos": 25,
+              "driver": "Taiyo Furusato",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 17
+            },
+            {
+              "pos": 26,
+              "driver": "Sergio García",
+              "team": "Italjet Gresini Moto2",
+              "points": 11
+            },
+            {
+              "pos": 27,
+              "driver": "Mario Aji",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 3
+            },
+            {
+              "pos": 28,
+              "driver": "Xabi Zurutuza",
+              "team": "Klint Racing Team",
+              "points": 1
+            },
+            {
+              "pos": 29,
+              "driver": "Marcos Ramírez",
+              "team": "QJMotor – MSi / Forward",
+              "points": 0
+            },
+            {
+              "pos": 30,
+              "driver": "Unai Orradre",
+              "team": "QJMotor – MSi",
+              "points": 0
+            },
+            {
+              "pos": 31,
+              "driver": "Jorge Navarro",
+              "team": "Klint Racing Team / Kalex",
+              "points": 0
+            },
+            {
+              "pos": 32,
+              "driver": "Matteo Ferrari",
+              "team": "Italjet Gresini Moto2",
+              "points": 0
+            },
+            {
+              "pos": 33,
+              "driver": "Dennis Foggia",
+              "team": "SpeedRS Team",
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Jacob Roulstone",
+              "team": "Idemitsu Honda Team Asia / Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 35,
+              "driver": "Milan Pawelec",
+              "team": "Italjet Gresini Moto2 / Red Bull KTM Ajo",
+              "points": 0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
