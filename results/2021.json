@@ -1,0 +1,3749 @@
+{
+  "season": 2021,
+  "license": "CC0-1.0",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2021_Grand_Prix_motorcycle_racing_season"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "grand_prix": "Qatar motorcycle Grand Prix",
+      "date": "2021-03-28",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 2,
+      "grand_prix": "Doha motorcycle Grand Prix",
+      "date": "2021-04-04",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tommaso Marcon",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "wd",
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 3,
+      "grand_prix": "Portuguese motorcycle Grand Prix",
+      "date": "2021-04-18",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Miquel Pons",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Fraser Rogers",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 4,
+      "grand_prix": "Spanish motorcycle Grand Prix",
+      "date": "2021-05-02",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Taiga Hada",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Tommaso Marcon",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 5,
+      "grand_prix": "French motorcycle Grand Prix",
+      "date": "2021-05-16",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Tommaso Marcon",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Alonso López",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 6,
+      "grand_prix": "Italian motorcycle Grand Prix",
+      "date": "2021-05-30",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Tommaso Marcon",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 7,
+      "grand_prix": "Catalan motorcycle Grand Prix",
+      "date": "2021-06-06",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Alonso López",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Piotr Biesiekirski",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 26,
+              "driver": "Keminth Kubo",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 8,
+      "grand_prix": "German motorcycle Grand Prix",
+      "date": "2021-06-20",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Alonso López",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 9,
+      "grand_prix": "Dutch TT",
+      "date": "2021-06-27",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Alonso López",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Manuel González",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 10,
+      "grand_prix": "Styrian motorcycle Grand Prix",
+      "date": "2021-08-08",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 11,
+      "grand_prix": "Austrian motorcycle Grand Prix",
+      "date": "2021-08-15",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Taiga Hada",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 12,
+      "grand_prix": "British motorcycle Grand Prix",
+      "date": "2021-08-29",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Adam Norrodin",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 13,
+      "grand_prix": "Aragon motorcycle Grand Prix",
+      "date": "2021-09-12",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Manuel González",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "John McPhee",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Xavi Cardelús",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Piotr Biesiekirski",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 14,
+      "grand_prix": "San Marino and Rimini Riviera motorcycle Grand Prix",
+      "date": "2021-09-19",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Yari Montella",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 15,
+      "grand_prix": "Motorcycle Grand Prix of the Americas",
+      "date": "2021-10-03",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Tetsuta Nagashima",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 16,
+      "grand_prix": "Emilia Romagna motorcycle Grand Prix",
+      "date": "2021-10-24",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Mattia Casadei",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Tommaso Marcon",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 17,
+      "grand_prix": "Algarve motorcycle Grand Prix",
+      "date": "2021-11-07",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Tetsuta Nagashima",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Piotr Biesiekirski",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Ai Ogura",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": "dsq",
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "round": 18,
+      "grand_prix": "Valencian Community motorcycle Grand Prix",
+      "date": "2021-11-14",
+      "sessions": {
+        "RACE": {
+          "classification": [
+            {
+              "pos": 1,
+              "driver": "Raúl Fernández",
+              "team": "Kalex",
+              "points": 25
+            },
+            {
+              "pos": 2,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Kalex",
+              "points": 20
+            },
+            {
+              "pos": 3,
+              "driver": "Augusto Fernández",
+              "team": "Kalex",
+              "points": 16
+            },
+            {
+              "pos": 4,
+              "driver": "Celestino Vietti",
+              "team": "Kalex",
+              "points": 13
+            },
+            {
+              "pos": 5,
+              "driver": "Arón Canet",
+              "team": "Boscoscuro",
+              "points": 11
+            },
+            {
+              "pos": 6,
+              "driver": "Xavi Vierge",
+              "team": "Kalex",
+              "points": 10
+            },
+            {
+              "pos": 7,
+              "driver": "Sam Lowes",
+              "team": "Kalex",
+              "points": 9
+            },
+            {
+              "pos": 8,
+              "driver": "Jorge Navarro",
+              "team": "Boscoscuro",
+              "points": 8
+            },
+            {
+              "pos": 9,
+              "driver": "Marcel Schrötter",
+              "team": "Kalex",
+              "points": 7
+            },
+            {
+              "pos": 10,
+              "driver": "Remy Gardner",
+              "team": "Kalex",
+              "points": 6
+            },
+            {
+              "pos": 11,
+              "driver": "Tetsuta Nagashima",
+              "team": "Kalex",
+              "points": 5
+            },
+            {
+              "pos": 12,
+              "driver": "Thomas Lüthi",
+              "team": "Kalex",
+              "points": 4
+            },
+            {
+              "pos": 13,
+              "driver": "Stefano Manzi",
+              "team": "Kalex",
+              "points": 3
+            },
+            {
+              "pos": 14,
+              "driver": "Marcos Ramírez",
+              "team": "Kalex",
+              "points": 2
+            },
+            {
+              "pos": 15,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS",
+              "points": 1
+            },
+            {
+              "pos": 16,
+              "driver": "Jake Dixon",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 17,
+              "driver": "Fermín Aldeguer",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 18,
+              "driver": "Barry Baltus",
+              "team": "NTS",
+              "points": 0
+            },
+            {
+              "pos": 19,
+              "driver": "Somkiat Chantra",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 20,
+              "driver": "Marco Bezzecchi",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 21,
+              "driver": "Cameron Beaubier",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 22,
+              "driver": "Albert Arenas",
+              "team": "Boscoscuro",
+              "points": 0
+            },
+            {
+              "pos": 23,
+              "driver": "Tony Arbolino",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 24,
+              "driver": "Nicolò Bulega",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": 25,
+              "driver": "Bo Bendsneyder",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Héctor Garzó",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "retired",
+              "driver": "Dimas Ekky Pratama",
+              "team": "Kalex",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Simone Corsi",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta",
+              "points": 0
+            },
+            {
+              "pos": "dns",
+              "driver": "Joe Roberts",
+              "team": "Kalex",
+              "points": 0
+            }
+          ],
+          "standings_drivers": [
+            {
+              "pos": 1,
+              "driver": "Remy Gardner",
+              "team": "Red Bull KTM Ajo",
+              "points": 311
+            },
+            {
+              "pos": 2,
+              "driver": "Raúl Fernández",
+              "team": "Red Bull KTM Ajo",
+              "points": 307
+            },
+            {
+              "pos": 3,
+              "driver": "Marco Bezzecchi",
+              "team": "Sky Racing Team VR46",
+              "points": 214
+            },
+            {
+              "pos": 4,
+              "driver": "Sam Lowes",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 190
+            },
+            {
+              "pos": 5,
+              "driver": "Augusto Fernández",
+              "team": "Elf Marc VDS Racing Team",
+              "points": 174
+            },
+            {
+              "pos": 6,
+              "driver": "Arón Canet",
+              "team": "Aspar Team Moto2",
+              "points": 164
+            },
+            {
+              "pos": 7,
+              "driver": "Fabio Di Giannantonio",
+              "team": "Federal Oil Gresini Moto2",
+              "points": 161
+            },
+            {
+              "pos": 8,
+              "driver": "Ai Ogura",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 120
+            },
+            {
+              "pos": 9,
+              "driver": "Jorge Navarro",
+              "team": "Speed Up Racing",
+              "points": 106
+            },
+            {
+              "pos": 10,
+              "driver": "Marcel Schrötter",
+              "team": "Liqui Moly Intact GP",
+              "points": 98
+            },
+            {
+              "pos": 11,
+              "driver": "Xavi Vierge",
+              "team": "Petronas Sprinta Racing",
+              "points": 93
+            },
+            {
+              "pos": 12,
+              "driver": "Celestino Vietti",
+              "team": "Sky Racing Team VR46",
+              "points": 89
+            },
+            {
+              "pos": 13,
+              "driver": "Joe Roberts",
+              "team": "Italtrans Racing Team",
+              "points": 59
+            },
+            {
+              "pos": 14,
+              "driver": "Tony Arbolino",
+              "team": "Liqui Moly Intact GP",
+              "points": 51
+            },
+            {
+              "pos": 15,
+              "driver": "Cameron Beaubier",
+              "team": "American Racing",
+              "points": 50
+            },
+            {
+              "pos": 16,
+              "driver": "Bo Bendsneyder",
+              "team": "Pertamina Mandalika SAG Team",
+              "points": 46
+            },
+            {
+              "pos": 17,
+              "driver": "Marcos Ramírez",
+              "team": "American Racing",
+              "points": 39
+            },
+            {
+              "pos": 18,
+              "driver": "Somkiat Chantra",
+              "team": "Idemitsu Honda Team Asia",
+              "points": 37
+            },
+            {
+              "pos": 19,
+              "driver": "Stefano Manzi",
+              "team": "Flexbox HP40",
+              "points": 36
+            },
+            {
+              "pos": 20,
+              "driver": "Jake Dixon",
+              "team": "Petronas Sprinta Racing",
+              "points": 30
+            },
+            {
+              "pos": 21,
+              "driver": "Albert Arenas",
+              "team": "Aspar Team Moto2",
+              "points": 28
+            },
+            {
+              "pos": 22,
+              "driver": "Thomas Lüthi",
+              "team": "Pertamina Mandalika SAG Team",
+              "points": 27
+            },
+            {
+              "pos": 23,
+              "driver": "Héctor Garzó",
+              "team": "Flexbox HP40",
+              "points": 16
+            },
+            {
+              "pos": 24,
+              "driver": "Simone Corsi",
+              "team": "MV Agusta Forward Racing",
+              "points": 16
+            },
+            {
+              "pos": 25,
+              "driver": "Fermín Aldeguer",
+              "team": "Speed Up Racing",
+              "points": 13
+            },
+            {
+              "pos": 26,
+              "driver": "Nicolò Bulega",
+              "team": "Federal Oil Gresini Moto2",
+              "points": 12
+            },
+            {
+              "pos": 27,
+              "driver": "Lorenzo Dalla Porta",
+              "team": "Italtrans Racing Team",
+              "points": 10
+            },
+            {
+              "pos": 28,
+              "driver": "Hafizh Syahrin",
+              "team": "NTS RW Racing GP",
+              "points": 9
+            },
+            {
+              "pos": 29,
+              "driver": "Tetsuta Nagashima",
+              "team": "Italtrans Racing Team",
+              "points": 5
+            },
+            {
+              "pos": 30,
+              "driver": "Alonso López",
+              "team": "Speed Up Racing",
+              "points": 4
+            },
+            {
+              "pos": 31,
+              "driver": "Lorenzo Baldassarri",
+              "team": "MV Agusta Forward Racing",
+              "points": 3
+            },
+            {
+              "pos": 32,
+              "driver": "Barry Baltus",
+              "team": "NTS RW Racing GP",
+              "points": 2
+            },
+            {
+              "pos": 33,
+              "driver": "Manuel González",
+              "team": "MV Agusta Forward Racing",
+              "points": 0
+            },
+            {
+              "pos": 34,
+              "driver": "Yari Montella",
+              "team": "Speed Up Racing",
+              "points": 0
+            },
+            {
+              "pos": 35,
+              "driver": "Tommaso Marcon",
+              "team": "MV Agusta Forward Racing",
+              "points": 0
+            },
+            {
+              "pos": 36,
+              "driver": "Miquel Pons",
+              "team": "MV Agusta Forward Racing",
+              "points": 0
+            },
+            {
+              "pos": 37,
+              "driver": "John McPhee",
+              "team": "Petronas Sprinta Racing",
+              "points": 0
+            },
+            {
+              "pos": 38,
+              "driver": "Fraser Rogers",
+              "team": "NTS RW Racing GP",
+              "points": 0
+            },
+            {
+              "pos": 39,
+              "driver": "Taiga Hada",
+              "team": "NTS RW Racing GP",
+              "points": 0
+            },
+            {
+              "pos": 40,
+              "driver": "Xavier Cardelús",
+              "team": "Cerba Promoracing Team",
+              "points": 0
+            },
+            {
+              "pos": 41,
+              "driver": "Piotr Biesiekirski",
+              "team": "Pertamina Mandalika SAG Euvic",
+              "points": 0
+            },
+            {
+              "pos": 42,
+              "driver": "Keminth Kubo",
+              "team": "VR46 Master Camp Team",
+              "points": 0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

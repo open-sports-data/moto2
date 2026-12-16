@@ -1,0 +1,180 @@
+# 2025 Moto2 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Thailand motorcycle Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: PT Grand Prix of Thailand | Class: Moto2
+2025-02-28 02:50 UTC | Free Practice 1
+2025-02-28 07:05 UTC | Practice
+2025-03-01 02:25 UTC | Free Practice 2
+2025-03-01 06:45 UTC | Qualifying 1
+2025-03-01 07:10 UTC | Qualifying 2
+2025-03-02 06:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 2 | Argentine motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio YPF Energía de Argentina | Class: Moto2
+2025-03-14 12:50 UTC | Free Practice 1
+2025-03-14 17:05 UTC | Practice
+2025-03-15 12:25 UTC | Free Practice 2
+2025-03-15 16:45 UTC | Qualifying 1
+2025-03-15 17:10 UTC | Qualifying 2
+2025-03-16 16:15 UTC | Race | Winner: Jake Dixon | Team: Elf Marc VDS Racing Team
+
+Round 3 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto2
+2025-03-28 14:50 UTC | Free Practice 1
+2025-03-28 19:05 UTC | Practice
+2025-03-29 14:25 UTC | Free Practice 2
+2025-03-29 18:45 UTC | Qualifying 1
+2025-03-29 19:10 UTC | Qualifying 2
+2025-03-30 17:15 UTC | Race | Winner: Jake Dixon | Team: Elf Marc VDS Racing Team
+
+Round 4 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Qatar Airways Grand Prix of Qatar | Class: Moto2
+2025-04-11 11:50 UTC | Free Practice 1
+2025-04-11 16:05 UTC | Practice
+2025-04-12 11:15 UTC | Free Practice 2
+2025-04-12 15:45 UTC | Qualifying 1
+2025-04-12 16:10 UTC | Qualifying 2
+2025-04-13 15:15 UTC | Race | Winner: Arón Canet | Team: Fantic Racing Lino Sonego
+
+Round 5 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Estrella Galicia 0,0 Grand Prix of Spain | Class: Moto2
+2025-04-25 07:50 UTC | Free Practice 1
+2025-04-25 12:05 UTC | Practice
+2025-04-26 07:25 UTC | Free Practice 2
+2025-04-26 11:45 UTC | Qualifying 1
+2025-04-26 12:10 UTC | Qualifying 2
+2025-04-27 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 6 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Michelin Grand Prix of France | Class: Moto2
+2025-05-09 07:50 UTC | Free Practice 1
+2025-05-09 12:05 UTC | Practice
+2025-05-10 07:25 UTC | Free Practice 2
+2025-05-10 11:45 UTC | Qualifying 1
+2025-05-10 12:10 UTC | Qualifying 2
+2025-05-11 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 7 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Tissot Grand Prix of the United Kingdom | Class: Moto2
+2025-05-23 09:50 UTC | Free Practice 1
+2025-05-23 14:05 UTC | Practice
+2025-05-24 09:25 UTC | Free Practice 2
+2025-05-24 13:45 UTC | Qualifying 1
+2025-05-24 14:10 UTC | Qualifying 2
+2025-05-25 10:15 UTC | Race | Winner: Senna Agius | Team: Liqui Moly Dynavolt Intact GP
+
+Round 8 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: GoPro Grand Prix of Aragon | Class: Moto2
+2025-06-06 07:50 UTC | Free Practice 1
+2025-06-06 12:05 UTC | Practice
+2025-06-07 07:25 UTC | Free Practice 2
+2025-06-07 11:45 UTC | Qualifying 1
+2025-06-07 12:10 UTC | Qualifying 2
+2025-06-08 10:15 UTC | Race | Winner: Deniz Öncü | Team: Red Bull KTM Ajo
+
+Round 9 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Brembo Grand Prix of Italy | Class: Moto2
+2025-06-20 07:50 UTC | Free Practice 1
+2025-06-20 12:05 UTC | Practice
+2025-06-21 07:25 UTC | Free Practice 2
+2025-06-21 11:45 UTC | Qualifying 1
+2025-06-21 12:10 UTC | Qualifying 2
+2025-06-22 10:15 UTC | Race | Winner: Manuel González | Team: Liqui Moly Dynavolt Intact GP
+
+Round 10 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul Grand Prix of the Netherlands | Class: Moto2
+2025-06-27 07:50 UTC | Free Practice 1
+2025-06-27 12:05 UTC | Practice
+2025-06-28 07:25 UTC | Free Practice 2
+2025-06-28 11:45 UTC | Qualifying 1
+2025-06-28 12:10 UTC | Qualifying 2
+2025-06-29 10:15 UTC | Race | Winner: Diogo Moreira | Team: Italtrans Racing Team
+
+Round 11 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Grand Prix of Germany | Class: Moto2
+2025-07-11 07:50 UTC | Free Practice 1
+2025-07-11 12:05 UTC | Practice
+2025-07-12 07:25 UTC | Free Practice 2
+2025-07-12 11:45 UTC | Qualifying 1
+2025-07-12 12:10 UTC | Qualifying 2
+2025-07-13 10:15 UTC | Race | Winner: Deniz Öncü | Team: Red Bull KTM Ajo
+
+Round 12 | Czech motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Tissot Grand Prix of Czechia | Class: Moto2
+2025-07-18 07:50 UTC | Free Practice 1
+2025-07-18 12:05 UTC | Practice
+2025-07-19 07:25 UTC | Free Practice 2
+2025-07-19 11:45 UTC | Qualifying 1
+2025-07-19 12:10 UTC | Qualifying 2
+2025-07-20 10:15 UTC | Race | Winner: Joe Roberts | Team: OnlyFans American Racing Team
+
+Round 13 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: bwin Grand Prix of Austria | Class: Moto2
+2025-08-15 07:50 UTC | Free Practice 1
+2025-08-15 12:05 UTC | Practice
+2025-08-16 07:25 UTC | Free Practice 2
+2025-08-16 11:45 UTC | Qualifying 1
+2025-08-16 12:10 UTC | Qualifying 2
+2025-08-17 10:15 UTC | Race | Winner: Diogo Moreira | Team: Italtrans Racing Team
+
+Round 14 | Hungarian motorcycle Grand Prix | Balaton Park Circuit | Balatonfőkajár | Country: HU | Official: Michelin Grand Prix of Hungary | Class: Moto2
+2025-08-22 07:50 UTC | Free Practice 1
+2025-08-22 12:05 UTC | Practice
+2025-08-23 07:25 UTC | Free Practice 2
+2025-08-23 11:45 UTC | Qualifying 1
+2025-08-23 12:10 UTC | Qualifying 2
+2025-08-24 10:15 UTC | Race | Winner: David Alonso | Team: CFMoto Inde Aspar Team
+
+Round 15 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Monster Energy Grand Prix of Catalonia | Class: Moto2
+2025-09-05 07:50 UTC | Free Practice 1
+2025-09-05 12:05 UTC | Practice
+2025-09-06 07:25 UTC | Free Practice 2
+2025-09-06 11:45 UTC | Qualifying 1
+2025-09-06 12:10 UTC | Qualifying 2
+2025-09-07 10:15 UTC | Race | Winner: Daniel Holgado | Team: CFMoto Impulse Aspar Team
+
+Round 16 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Red Bull Grand Prix of San Marino and the Rimini Riviera | Class: Moto2
+2025-09-12 07:50 UTC | Free Practice 1
+2025-09-12 12:05 UTC | Practice
+2025-09-13 07:25 UTC | Free Practice 2
+2025-09-13 11:45 UTC | Qualifying 1
+2025-09-13 12:10 UTC | Qualifying 2
+2025-09-14 10:15 UTC | Race | Winner: Celestino Vietti | Team: Beta Tools SpeedRS Team
+
+Round 17 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto2
+2025-09-26 00:50 UTC | Free Practice 1
+2025-09-26 05:05 UTC | Practice
+2025-09-27 00:25 UTC | Free Practice 2
+2025-09-27 04:40 UTC | Qualifying 1
+2025-09-27 05:05 UTC | Qualifying 2
+2025-09-28 03:15 UTC | Race | Winner: Daniel Holgado | Team: CFMoto Power Electronics Aspar Team
+
+Round 18 | Indonesian motorcycle Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Pertamina Grand Prix of Indonesia | Class: Moto2
+2025-10-03 01:50 UTC | Free Practice 1
+2025-10-03 06:05 UTC | Practice
+2025-10-04 01:25 UTC | Free Practice 2
+2025-10-04 05:45 UTC | Qualifying 1
+2025-10-04 06:10 UTC | Qualifying 2
+2025-10-05 05:15 UTC | Race | Winner: Diogo Moreira | Team: Italtrans Racing Team
+
+Round 19 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Cowes | Country: AU | Official: Liqui Moly Australian Motorcycle Grand Prix | Class: Moto2
+2025-10-16 22:50 UTC | Free Practice 1
+2025-10-17 03:05 UTC | Practice
+2025-10-17 22:25 UTC | Free Practice 2
+2025-10-18 02:40 UTC | Qualifying 1
+2025-10-18 03:05 UTC | Qualifying 2
+2025-10-19 02:15 UTC | Race | Winner: Senna Agius | Team: Liqui Moly Dynavolt Intact GP
+
+Round 20 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Petronas Grand Prix of Malaysia | Class: Moto2
+2025-10-24 01:50 UTC | Free Practice 1
+2025-10-24 06:05 UTC | Practice
+2025-10-25 01:25 UTC | Free Practice 2
+2025-10-25 05:45 UTC | Qualifying 1
+2025-10-25 06:10 UTC | Qualifying 2
+2025-10-26 05:15 UTC | Race | Winner: Jake Dixon | Team: Elf Marc VDS Racing Team
+
+Round 21 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Qatar Airways Grand Prix of Portugal | Class: Moto2
+2025-11-07 09:50 UTC | Free Practice 1
+2025-11-07 14:05 UTC | Practice
+2025-11-08 09:25 UTC | Free Practice 2
+2025-11-08 13:45 UTC | Qualifying 1
+2025-11-08 14:10 UTC | Qualifying 2
+2025-11-09 11:15 UTC | Race | Winner: Diogo Moreira | Team: Italtrans Racing Team
+
+Round 22 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Motul Grand Prix of the Valencian Community | Class: Moto2
+2025-11-14 08:50 UTC | Free Practice 1
+2025-11-14 13:05 UTC | Practice
+2025-11-15 08:25 UTC | Free Practice 2
+2025-11-15 12:45 UTC | Qualifying 1
+2025-11-15 13:10 UTC | Qualifying 2
+2025-11-16 11:15 UTC | Race | Winner: Izan Guevara | Team: Blu Cru Pramac Yamaha Moto2

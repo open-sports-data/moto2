@@ -1,0 +1,164 @@
+# 2024 Moto2 World Championship
+# License: CC0 1.0 Universal (public domain). See LICENSE in the repository root.
+# Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
+# Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
+
+Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Qatar Airways Grand Prix of Qatar | Class: Moto2
+2024-03-08 11:50 UTC | Free Practice
+2024-03-08 16:05 UTC | Practice 1
+2024-03-09 10:15 UTC | Practice 2
+2024-03-09 14:45 UTC | Qualifying 1
+2024-03-09 15:10 UTC | Qualifying 2
+2024-03-10 15:15 UTC | Race | Winner: Alonso López | Team: Sync Speed Up
+
+Round 2 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio Tissot de Portugal | Class: Moto2
+2024-03-22 09:50 UTC | Free Practice
+2024-03-22 14:05 UTC | Practice 1
+2024-03-23 09:25 UTC | Practice 2
+2024-03-23 13:45 UTC | Qualifying 1
+2024-03-23 14:10 UTC | Qualifying 2
+2024-03-24 12:15 UTC | Race | Winner: Arón Canet | Team: Fantic Racing
+
+Round 3 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto2
+2024-04-12 14:50 UTC | Free Practice
+2024-04-12 19:05 UTC | Practice 1
+2024-04-13 14:25 UTC | Practice 2
+2024-04-13 18:45 UTC | Qualifying 1
+2024-04-13 19:10 UTC | Qualifying 2
+2024-04-14 17:15 UTC | Race | Winner: Sergio García | Team: MT Helmets – MSi
+
+Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Estrella Galicia 0,0 de España | Class: Moto2
+2024-04-26 07:50 UTC | Free Practice
+2024-04-26 12:05 UTC | Practice 1
+2024-04-27 07:25 UTC | Practice 2
+2024-04-27 11:45 UTC | Qualifying 1
+2024-04-27 12:10 UTC | Qualifying 2
+2024-04-28 10:15 UTC | Race | Winner: Fermín Aldeguer | Team: Beta Tools Speed Up
+
+Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Michelin Grand Prix de France | Class: Moto2
+2024-05-10 07:50 UTC | Free Practice
+2024-05-10 12:05 UTC | Practice 1
+2024-05-11 07:25 UTC | Practice 2
+2024-05-11 11:45 UTC | Qualifying 1
+2024-05-11 12:10 UTC | Qualifying 2
+2024-05-12 10:15 UTC | Race | Winner: Sergio García | Team: MT Helmets – MSi
+
+Round 6 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto2
+2024-05-24 07:50 UTC | Free Practice
+2024-05-24 12:05 UTC | Practice 1
+2024-05-25 07:25 UTC | Practice 2
+2024-05-25 11:45 UTC | Qualifying 1
+2024-05-25 12:10 UTC | Qualifying 2
+2024-05-26 10:15 UTC | Race | Winner: Ai Ogura | Team: MT Helmets – MSi
+
+Round 7 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Gran Premio d'Italia Brembo | Class: Moto2
+2024-05-31 07:50 UTC | Free Practice
+2024-05-31 12:05 UTC | Practice 1
+2024-06-01 07:25 UTC | Practice 2
+2024-06-01 11:45 UTC | Qualifying 1
+2024-06-01 12:10 UTC | Qualifying 2
+2024-06-02 10:15 UTC | Race | Winner: Joe Roberts | Team: OnlyFans American Racing Team
+
+Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto2
+2024-06-28 07:50 UTC | Free Practice
+2024-06-28 12:05 UTC | Practice 1
+2024-06-29 07:25 UTC | Practice 2
+2024-06-29 11:45 UTC | Qualifying 1
+2024-06-29 12:10 UTC | Qualifying 2
+2024-06-30 10:15 UTC | Race | Winner: Ai Ogura | Team: MT Helmets – MSi
+
+Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Motorrad Grand Prix Deutschland | Class: Moto2
+2024-07-05 07:50 UTC | Free Practice
+2024-07-05 12:05 UTC | Practice 1
+2024-07-06 07:25 UTC | Practice 2
+2024-07-06 11:45 UTC | Qualifying 1
+2024-07-06 12:10 UTC | Qualifying 2
+2024-07-07 10:15 UTC | Race | Winner: Fermín Aldeguer | Team: Beta Tools Speed Up
+
+Round 10 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Monster Energy British Grand Prix | Class: Moto2
+2024-08-02 08:50 UTC | Free Practice
+2024-08-02 13:05 UTC | Practice 1
+2024-08-03 08:25 UTC | Practice 2
+2024-08-03 12:45 UTC | Qualifying 1
+2024-08-03 13:10 UTC | Qualifying 2
+2024-08-04 13:30 UTC | Race | Winner: Jake Dixon | Team: CFMoto Inde Aspar Team
+
+Round 11 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Motorrad Grand Prix von Österreich | Class: Moto2
+2024-08-16 07:50 UTC | Free Practice
+2024-08-16 12:05 UTC | Practice 1
+2024-08-17 07:25 UTC | Practice 2
+2024-08-17 11:45 UTC | Qualifying 1
+2024-08-17 12:10 UTC | Qualifying 2
+2024-08-18 10:15 UTC | Race | Winner: Celestino Vietti | Team: Red Bull KTM Ajo
+
+Round 12 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio GoPro de Aragón | Class: Moto2
+2024-08-30 07:50 UTC | Free Practice
+2024-08-30 12:05 UTC | Practice 1
+2024-08-31 07:25 UTC | Practice 2
+2024-08-31 11:45 UTC | Qualifying 1
+2024-08-31 12:10 UTC | Qualifying 2
+2024-09-01 10:15 UTC | Race | Winner: Jake Dixon | Team: CFMoto Inde Aspar Team
+
+Round 13 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Red Bull di San Marino e della Riviera di Rimini | Class: Moto2
+2024-09-06 07:50 UTC | Free Practice
+2024-09-06 12:05 UTC | Practice 1
+2024-09-07 07:25 UTC | Practice 2
+2024-09-07 11:45 UTC | Qualifying 1
+2024-09-07 12:10 UTC | Qualifying 2
+2024-09-08 10:15 UTC | Race | Winner: Ai Ogura | Team: MT Helmets – MSi
+
+Round 14 | Emilia Romagna motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Pramac dell'Emilia-Romagna | Class: Moto2
+2024-09-20 08:05 UTC | Free Practice
+2024-09-20 12:20 UTC | Practice 1
+2024-09-21 07:25 UTC | Practice 2
+2024-09-21 11:45 UTC | Qualifying 1
+2024-09-21 12:10 UTC | Qualifying 2
+2024-09-22 09:15 UTC | Race | Winner: Celestino Vietti | Team: Red Bull KTM Ajo
+
+Round 15 | Indonesian motorcycle Grand Prix | Mandalika International Street Circuit | Mandalika | Country: ID | Official: Pertamina Grand Prix of Indonesia | Class: Moto2
+2024-09-27 01:50 UTC | Free Practice
+2024-09-27 06:05 UTC | Practice 1
+2024-09-28 01:25 UTC | Practice 2
+2024-09-28 05:45 UTC | Qualifying 1
+2024-09-28 06:10 UTC | Qualifying 2
+2024-09-29 05:15 UTC | Race | Winner: Arón Canet | Team: Fantic Racing
+
+Round 16 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto2
+2024-10-04 00:50 UTC | Free Practice
+2024-10-04 05:05 UTC | Practice 1
+2024-10-05 00:25 UTC | Practice 2
+2024-10-05 04:45 UTC | Qualifying 1
+2024-10-05 05:10 UTC | Qualifying 2
+2024-10-06 03:15 UTC | Race | Winner: Manuel González | Team: QJmotor Gresini Moto2
+
+Round 17 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Cowes | Country: AU | Official: Qatar Airways Australian Motorcycle Grand Prix | Class: Moto2
+2024-10-17 22:35 UTC | Free Practice
+2024-10-18 03:05 UTC | Practice 1
+2024-10-18 22:25 UTC | Practice 2
+2024-10-19 02:45 UTC | Qualifying 1
+2024-10-19 03:10 UTC | Qualifying 2
+2024-10-20 01:15 UTC | Race | Winner: Fermín Aldeguer | Team: Beta Tools Speed Up
+
+Round 18 | Thailand motorcycle Grand Prix | Buriram International Circuit | Buriram | Country: TH | Official: PT Grand Prix of Thailand | Class: Moto2
+2024-10-25 02:50 UTC | Free Practice
+2024-10-25 07:05 UTC | Practice 1
+2024-10-26 02:25 UTC | Practice 2
+2024-10-26 06:45 UTC | Qualifying 1
+2024-10-26 07:10 UTC | Qualifying 2
+2024-10-27 06:15 UTC | Race | Winner: Arón Canet | Team: Fantic Racing
+
+Round 19 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Petronas Grand Prix of Malaysia | Class: Moto2
+2024-11-01 01:50 UTC | Free Practice
+2024-11-01 06:05 UTC | Practice 1
+2024-11-02 01:25 UTC | Practice 2
+2024-11-02 05:45 UTC | Qualifying 1
+2024-11-02 06:10 UTC | Qualifying 2
+2024-11-03 05:15 UTC | Race | Winner: Celestino Vietti | Team: Red Bull KTM Ajo
+
+Round 20 | Solidarity motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Motul Solidarity Grand Prix of Barcelona | Class: Moto2
+2024-11-15 08:50 UTC | Free Practice
+2024-11-15 13:05 UTC | Practice 1
+2024-11-16 08:25 UTC | Practice 2
+2024-11-16 12:45 UTC | Qualifying 1
+2024-11-16 13:10 UTC | Qualifying 2
+2024-11-17 11:15 UTC | Race | Winner: Arón Canet | Team: Fantic Racing
