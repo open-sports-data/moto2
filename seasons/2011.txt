@@ -3,7 +3,7 @@
 # Sources: race dates, circuits, winners compiled from the Wikipedia season article (CC BY-SA 4.0); session times, where present, compiled from official Dorna timetables (facts) — see SOURCES.md.
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
-Round 1 | File:Flag of Qatar.svg | Lusail International Circuit | Lusail | Country: QA | Official: 23x15px|border |alt=Qatar|link=Qatar | Class: Moto2
+Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: 23x15px|border |alt=Qatar|link=Qatar | Class: Moto2
 2011-03-17 15:55 UTC | Free Practice 1
 2011-03-17 18:50 UTC | Free Practice 2
 2011-03-18 16:55 UTC | Free Practice 3
@@ -11,7 +11,7 @@ Round 1 | File:Flag of Qatar.svg | Lusail International Circuit | Lusail | Count
 2011-03-19 18:55 UTC | Warm Up
 2011-03-20 17:15 UTC | Race | Winner: Stefan Bradl | Team: Kalex
 
-Round 2 | File:Flag of Spain.svg | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: 23x15px|border |alt=Spain|link=Spain | Class: Moto2
+Round 2 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: 23x15px|border |alt=Spain|link=Spain | Class: Moto2
 2011-04-01 09:10 UTC | Free Practice 1
 2011-04-01 13:10 UTC | Free Practice 2
 2011-04-02 09:10 UTC | Free Practice 3
@@ -19,7 +19,7 @@ Round 2 | File:Flag of Spain.svg | Circuito de Jerez | Jerez de la Frontera | Co
 2011-04-03 07:10 UTC | Warm Up
 2011-04-03 10:15 UTC | Race | Winner: Andrea Iannone | Team: Suter
 
-Round 3 | File:Flag of Portugal.svg | Autódromo do Estoril | Alcabideche | Country: PT | Official: 23x15px|border |alt=Portugal|link=Portugal | Class: Moto2
+Round 3 | Portuguese motorcycle Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: 23x15px|border |alt=Portugal|link=Portugal | Class: Moto2
 2011-04-29 10:10 UTC | Free Practice 1
 2011-04-29 14:10 UTC | Free Practice 2
 2011-04-30 10:10 UTC | Free Practice 3
@@ -27,7 +27,7 @@ Round 3 | File:Flag of Portugal.svg | Autódromo do Estoril | Alcabideche | Coun
 2011-05-01 08:00 UTC | Warm Up
 2011-05-01 10:15 UTC | Race | Winner: Stefan Bradl | Team: Kalex
 
-Round 4 | File:Flag of France.svg | Bugatti Circuit | Le Mans | Country: FR | Official: 23x15px|border |alt=France|link=France | Class: Moto2
+Round 4 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: 23x15px|border |alt=France|link=France | Class: Moto2
 2011-05-13 09:10 UTC | Free Practice 1
 2011-05-13 13:10 UTC | Free Practice 2
 2011-05-14 09:10 UTC | Free Practice 3
@@ -35,7 +35,7 @@ Round 4 | File:Flag of France.svg | Bugatti Circuit | Le Mans | Country: FR | Of
 2011-05-15 07:10 UTC | Warm Up
 2011-05-15 11:00 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 5 | File:Flag of Catalonia.svg | Circuit de Catalunya | Montmeló | Country: ES | Official: 23x15px|border |alt=Catalonia|link=Catalonia | Class: Moto2
+Round 5 | Catalan motorcycle Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: 23x15px|border |alt=Catalonia|link=Catalonia | Class: Moto2
 2011-06-03 09:10 UTC | Free Practice 1
 2011-06-03 13:10 UTC | Free Practice 2
 2011-06-04 09:10 UTC | Free Practice 3
@@ -43,7 +43,7 @@ Round 5 | File:Flag of Catalonia.svg | Circuit de Catalunya | Montmeló | Countr
 2011-06-05 07:10 UTC | Warm Up
 2011-06-05 10:15 UTC | Race | Winner: Stefan Bradl | Team: Kalex
 
-Round 6 | File:Flag of the United Kingdom.svg | Silverstone Circuit | Silverstone | Country: GB | Official: 23x15px|border |alt=United Kingdom|link=United Kingdom | Class: Moto2
+Round 6 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: 23x15px|border |alt=United Kingdom|link=United Kingdom | Class: Moto2
 2011-06-10 10:10 UTC | Free Practice 1
 2011-06-10 14:10 UTC | Free Practice 2
 2011-06-11 10:10 UTC | Free Practice 3
@@ -51,7 +51,7 @@ Round 6 | File:Flag of the United Kingdom.svg | Silverstone Circuit | Silverston
 2011-06-12 08:00 UTC | Warm Up
 2011-06-12 10:15 UTC | Race | Winner: Stefan Bradl | Team: Kalex
 
-Round 7 | File:Flag of the Netherlands.svg | TT Circuit Assen | Assen | Country: NL | Official: 23x15px|border |alt=Netherlands|link=Netherlands | Class: Moto2
+Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: 23x15px|border |alt=Netherlands|link=Netherlands | Class: Moto2
 2011-06-23 09:10 UTC | Free Practice 1
 2011-06-23 13:10 UTC | Free Practice 2
 2011-06-24 09:10 UTC | Free Practice 3
@@ -59,7 +59,7 @@ Round 7 | File:Flag of the Netherlands.svg | TT Circuit Assen | Assen | Country:
 2011-06-25 07:10 UTC | Warm Up
 2011-06-25 11:15 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 8 | File:Flag of Italy.svg | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: 23x15px|border |alt=Italy|link=Italy | Class: Moto2
+Round 8 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: 23x15px|border |alt=Italy|link=Italy | Class: Moto2
 2011-07-01 09:10 UTC | Free Practice 1
 2011-07-01 13:10 UTC | Free Practice 2
 2011-07-02 09:10 UTC | Free Practice 3
@@ -67,7 +67,7 @@ Round 8 | File:Flag of Italy.svg | Mugello Circuit | Scarperia e San Piero | Cou
 2011-07-03 07:10 UTC | Warm Up
 2011-07-03 10:15 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 9 | File:Flag of Germany.svg | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: 23x15px|border |alt=Germany|link=Germany | Class: Moto2
+Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: 23x15px|border |alt=Germany|link=Germany | Class: Moto2
 2011-07-15 09:10 UTC | Free Practice 1
 2011-07-15 13:10 UTC | Free Practice 2
 2011-07-16 09:10 UTC | Free Practice 3
@@ -75,7 +75,7 @@ Round 9 | File:Flag of Germany.svg | Sachsenring | Hohenstein-Ernstthal | Countr
 2011-07-17 07:10 UTC | Warm Up
 2011-07-17 10:15 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 10 | File:Flag of the Czech Republic.svg | Brno Circuit | Brno | Country: CZ | Official: 23x15px|border |alt=Czech Republic|link=Czech Republic | Class: Moto2
+Round 10 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: 23x15px|border |alt=Czech Republic|link=Czech Republic | Class: Moto2
 2011-08-12 09:10 UTC | Free Practice 1
 2011-08-12 13:10 UTC | Free Practice 2
 2011-08-13 09:10 UTC | Free Practice 3
@@ -83,7 +83,7 @@ Round 10 | File:Flag of the Czech Republic.svg | Brno Circuit | Brno | Country: 
 2011-08-14 07:10 UTC | Warm Up
 2011-08-14 10:15 UTC | Race | Winner: Andrea Iannone | Team: Suter
 
-Round 11 | File:Flag of Indianapolis.svg | Indianapolis Motor Speedway | Speedway | Country: US | Official: 23x15px|border |alt=Indianapolis|link=Indianapolis | Class: Moto2
+Round 11 | Indianapolis motorcycle Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: 23x15px|border |alt=Indianapolis|link=Indianapolis | Class: Moto2
 2011-08-26 15:10 UTC | Free Practice 1
 2011-08-26 19:10 UTC | Free Practice 2
 2011-08-27 15:10 UTC | Free Practice 3
@@ -91,7 +91,7 @@ Round 11 | File:Flag of Indianapolis.svg | Indianapolis Motor Speedway | Speedwa
 2011-08-28 13:10 UTC | Warm Up
 2011-08-28 16:15 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 12 | File:Flag of San Marino.svg | Misano World Circuit | Misano Adriatico | Country: IT | Official: 23x15px|border |alt=San Marino|link=San Marino | Class: Moto2
+Round 12 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: 23x15px|border |alt=San Marino|link=San Marino | Class: Moto2
 2011-09-02 09:10 UTC | Free Practice 1
 2011-09-02 13:10 UTC | Free Practice 2
 2011-09-03 09:10 UTC | Free Practice 3
@@ -99,7 +99,7 @@ Round 12 | File:Flag of San Marino.svg | Misano World Circuit | Misano Adriatico
 2011-09-04 07:10 UTC | Warm Up
 2011-09-04 10:15 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 13 | File:Flag of Aragon.svg | MotorLand Aragón | Alcañiz | Country: ES | Official: 23x15px|border |alt=Aragon|link=Aragon | Class: Moto2
+Round 13 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: 23x15px|border |alt=Aragon|link=Aragon | Class: Moto2
 2011-09-16 09:10 UTC | Free Practice 1
 2011-09-16 13:10 UTC | Free Practice 2
 2011-09-17 09:10 UTC | Free Practice 3
@@ -107,7 +107,7 @@ Round 13 | File:Flag of Aragon.svg | MotorLand Aragón | Alcañiz | Country: ES 
 2011-09-18 07:10 UTC | Warm Up
 2011-09-18 10:15 UTC | Race | Winner: Marc Márquez | Team: Suter
 
-Round 14 | File:Flag of Japan.svg | Twin Ring Motegi | Motegi | Country: JP | Official: 23x15px|border |alt=Japan|link=Japan | Class: Moto2
+Round 14 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: 23x15px|border |alt=Japan|link=Japan | Class: Moto2
 2011-09-30 02:10 UTC | Free Practice 1
 2011-09-30 06:10 UTC | Free Practice 2
 2011-10-01 02:10 UTC | Free Practice 3
@@ -115,7 +115,7 @@ Round 14 | File:Flag of Japan.svg | Twin Ring Motegi | Motegi | Country: JP | Of
 2011-10-02 00:10 UTC | Warm Up
 2011-10-02 04:15 UTC | Race | Winner: Andrea Iannone | Team: Suter
 
-Round 15 | File:Flag of Australia (converted).svg | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: 23x15px|border |alt=Australia|link=Australia | Class: Moto2
+Round 15 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: 23x15px|border |alt=Australia|link=Australia | Class: Moto2
 2011-10-14 01:10 UTC | Free Practice 1
 2011-10-14 05:10 UTC | Free Practice 2
 2011-10-15 01:10 UTC | Free Practice 3
@@ -123,7 +123,7 @@ Round 15 | File:Flag of Australia (converted).svg | Phillip Island Grand Prix Ci
 2011-10-16 00:10 UTC | Warm Up
 2011-10-16 03:15 UTC | Race | Winner: Alex de Angelis | Team: Motobi
 
-Round 16 | File:Flag of Malaysia.svg | Sepang International Circuit | Sepang | Country: MY | Official: 23x15px|border |alt=Malaysia|link=Malaysia | Class: Moto2
+Round 16 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: 23x15px|border |alt=Malaysia|link=Malaysia | Class: Moto2
 2011-10-21 03:10 UTC | Free Practice 1
 2011-10-21 07:10 UTC | Free Practice 2
 2011-10-22 03:10 UTC | Free Practice 3
@@ -131,7 +131,7 @@ Round 16 | File:Flag of Malaysia.svg | Sepang International Circuit | Sepang | C
 2011-10-23 03:10 UTC | Warm Up
 2011-10-23 06:15 UTC | Race | Winner: Thomas Lüthi | Team: Suter
 
-Round 17 | File:Bandera de la Comunidad Valenciana (2x3).svg | Circuit Ricardo Tormo | Cheste | Country: ES | Official: 23x15px|border |alt=Valencian Community|link=Valencian Community | Class: Moto2
+Round 17 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: 23x15px|border |alt=Valencian Community|link=Valencian Community | Class: Moto2
 2011-11-04 10:10 UTC | Free Practice 1
 2011-11-04 14:10 UTC | Free Practice 2
 2011-11-05 10:10 UTC | Free Practice 3
