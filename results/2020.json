@@ -974,7 +974,7 @@
               "points": 25
             },
             {
-              "pos": "2{{refn|1-position penalty for exceeding track limits on the last lap.|group=\"n\"}}",
+              "pos": "2",
               "driver": "Jorge Martín",
               "team": "Kalex",
               "points": 20
@@ -1404,7 +1404,7 @@
               "points": 6
             },
             {
-              "pos": "11{{refn|name=1p|group=\"n\"}}",
+              "pos": "11",
               "driver": "Nicolò Bulega",
               "team": "Kalex",
               "points": 5
@@ -1476,7 +1476,7 @@
               "points": 0
             },
             {
-              "pos": "23{{refn|name=1p|group=\"n\"}}",
+              "pos": "23",
               "driver": "Tetsuta Nagashima",
               "team": "Kalex",
               "points": 0
