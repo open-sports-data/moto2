@@ -22,13 +22,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-04-09",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-04-10",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -60,13 +61,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-04-16",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-04-17",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Casey Stoner",
             "team": "Carrera Sunglasses – LCR"
@@ -98,13 +100,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-04-30",
-          "time": null
+          "time": "07:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-05-01",
-          "time": null,
+          "time": "05:45",
           "result": {
             "winner": "Casey Stoner",
             "team": "Carrera Sunglasses – LCR"
@@ -136,13 +139,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-05-14",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-05-15",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -174,13 +178,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-06-04",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-06-05",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -212,13 +217,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-06-11",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-06-12",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -250,13 +256,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-06-24",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-06-25",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Sebastián Porto",
             "team": "Aprilia Aspar 250cc"
@@ -288,13 +295,15 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-07-23",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-07-24",
-          "time": null,
+          "time": "10:15",
+          "approx": true,
           "result": {
             "winner": "Randy de Puniet",
             "team": "Aprilia Aspar 250cc"
@@ -326,13 +335,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-07-30",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-07-31",
-          "time": null,
+          "time": "12:15",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -364,13 +374,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-08-27",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-08-28",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -402,13 +413,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-09-17",
-          "time": null
+          "time": "06:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-09-18",
-          "time": null,
+          "time": "03:15",
           "result": {
             "winner": "Hiroshi Aoyama",
             "team": "Telefónica Movistar Honda 250cc"
@@ -440,13 +452,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-09-24",
-          "time": null
+          "time": "07:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-09-25",
-          "time": null,
+          "time": "05:15",
           "result": {
             "winner": "Casey Stoner",
             "team": "Carrera Sunglasses – LCR"
@@ -478,13 +491,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-09-30",
-          "time": null
+          "time": "12:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-10-01",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Casey Stoner",
             "team": "Carrera Sunglasses – LCR"
@@ -516,13 +530,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-10-15",
-          "time": null
+          "time": "05:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-10-16",
-          "time": null,
+          "time": "02:45",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -554,13 +569,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-10-22",
-          "time": null
+          "time": "12:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-10-23",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Casey Stoner",
             "team": "Carrera Sunglasses – LCR"
@@ -592,13 +608,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2005-11-05",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2005-11-06",
-          "time": null,
+          "time": "11:15",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"

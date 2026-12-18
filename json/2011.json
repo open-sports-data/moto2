@@ -15,38 +15,38 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2011-03-18",
-          "time": null
+          "date": "2011-03-17",
+          "time": "15:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2011-03-18",
-          "time": null
+          "date": "2011-03-17",
+          "time": "18:50"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2011-03-19",
-          "time": null
+          "date": "2011-03-18",
+          "time": "16:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-03-19",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2011-03-20",
-          "time": null
+          "date": "2011-03-19",
+          "time": "18:55"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-03-20",
-          "time": null,
+          "time": "17:15",
           "result": {
             "winner": "Stefan Bradl",
             "team": "Kalex"
@@ -72,37 +72,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-04-01",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-04-01",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-04-02",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-04-02",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-04-03",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-04-03",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Suter"
@@ -128,37 +128,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-04-29",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-04-29",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-04-30",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-04-30",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-05-01",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-05-01",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Stefan Bradl",
             "team": "Kalex"
@@ -184,37 +184,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-05-13",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-05-13",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-05-14",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-05-14",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-05-15",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-05-15",
-          "time": null,
+          "time": "11:00",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -240,37 +240,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-06-03",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-06-03",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-06-04",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-06-04",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-06-05",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-06-05",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Stefan Bradl",
             "team": "Kalex"
@@ -296,37 +296,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-06-10",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-06-10",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-06-11",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-06-11",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-06-12",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-06-12",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Stefan Bradl",
             "team": "Kalex"
@@ -352,37 +352,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-06-23",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-06-23",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-06-24",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-06-24",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-06-25",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-06-25",
-          "time": null,
+          "time": "11:15",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -408,37 +408,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-07-01",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-07-01",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-07-02",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-07-02",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-07-03",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-07-03",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -464,37 +464,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-07-15",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-07-15",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-07-16",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-07-16",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-07-17",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-07-17",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -520,37 +520,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-08-12",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-08-12",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-08-13",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-08-13",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-08-14",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-08-14",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Suter"
@@ -576,37 +576,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-08-26",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-08-26",
-          "time": null
+          "time": "19:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-08-27",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-08-27",
-          "time": null
+          "time": "19:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-08-28",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-08-28",
-          "time": null,
+          "time": "16:15",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -632,37 +632,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-09-02",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-09-02",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-09-03",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-09-03",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-09-04",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-09-04",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -688,37 +688,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-09-16",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-09-16",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-09-17",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-09-17",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-09-18",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-09-18",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marc Márquez",
             "team": "Suter"
@@ -744,37 +744,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-09-30",
-          "time": null
+          "time": "02:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-09-30",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-10-01",
-          "time": null
+          "time": "02:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-10-01",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-10-02",
-          "time": null
+          "time": "00:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-10-02",
-          "time": null,
+          "time": "04:15",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Suter"
@@ -800,37 +800,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-10-14",
-          "time": null
+          "time": "01:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-10-14",
-          "time": null
+          "time": "05:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-10-15",
-          "time": null
+          "time": "01:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-10-15",
-          "time": null
+          "time": "05:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-10-16",
-          "time": null
+          "time": "00:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-10-16",
-          "time": null,
+          "time": "03:15",
           "result": {
             "winner": "Alex de Angelis",
             "team": "Motobi"
@@ -856,37 +856,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-10-21",
-          "time": null
+          "time": "03:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-10-21",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-10-22",
-          "time": null
+          "time": "03:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-10-22",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-10-23",
-          "time": null
+          "time": "03:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-10-23",
-          "time": null,
+          "time": "06:15",
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Suter"
@@ -912,37 +912,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2011-11-04",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2011-11-04",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2011-11-05",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2011-11-05",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2011-11-06",
-          "time": null
+          "time": "08:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2011-11-06",
-          "time": null,
+          "time": "11:15",
           "result": {
             "winner": "Michele Pirro",
             "team": "Moriwaki"

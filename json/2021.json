@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-03-26",
-          "time": null
+          "time": "11:45"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-03-26",
-          "time": null
+          "time": "16:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-03-27",
-          "time": null
+          "time": "11:20"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-03-27",
-          "time": null
+          "time": "15:25"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-03-27",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-03-28",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-03-28",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Sam Lowes",
             "team": "Elf Marc VDS Racing Team"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-04-02",
-          "time": null
+          "time": "11:45"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-04-02",
-          "time": null
+          "time": "16:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-04-03",
-          "time": null
+          "time": "11:20"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-04-03",
-          "time": null
+          "time": "15:25"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-04-03",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-04-04",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-04-04",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Sam Lowes",
             "team": "Elf Marc VDS Racing Team"
@@ -140,43 +140,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-04-16",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-04-16",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-04-17",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-04-17",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-04-17",
-          "time": null
+          "time": "14:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-04-18",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-04-18",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-04-30",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-04-30",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-05-01",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-05-01",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-05-01",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-05-02",
-          "time": null
+          "time": "06:50"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-05-02",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Fabio Di Giannantonio",
             "team": "Federal Oil Gresini Moto2"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-05-14",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-05-14",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-05-15",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-05-15",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-05-15",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-05-16",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-05-16",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-05-28",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-05-28",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-05-29",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-05-29",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-05-29",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-05-30",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-05-30",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Remy Gardner",
             "team": "Red Bull KTM Ajo"
@@ -388,43 +388,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-06-04",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-06-04",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-06-05",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-06-05",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-06-05",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-06-06",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-06-06",
-          "time": null,
+          "time": "12:30",
           "result": {
             "winner": "Remy Gardner",
             "team": "Red Bull KTM Ajo"
@@ -450,43 +450,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-06-18",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-06-18",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-06-19",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-06-19",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-06-19",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-06-20",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-06-20",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Remy Gardner",
             "team": "Red Bull KTM Ajo"
@@ -512,43 +512,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-06-25",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-06-25",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-06-26",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-06-26",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-06-26",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-06-27",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-06-27",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -574,43 +574,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-08-06",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-08-06",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-08-07",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-08-07",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-08-07",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-08-08",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-08-08",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Marco Bezzecchi",
             "team": "Sky Racing Team VR46"
@@ -636,43 +636,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-08-13",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-08-13",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-08-14",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-08-14",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-08-14",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-08-15",
-          "time": null
+          "time": "06:50"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-08-15",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -698,43 +698,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-08-27",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-08-27",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-08-28",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-08-28",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-08-28",
-          "time": null
+          "time": "14:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-08-29",
-          "time": null
+          "time": "09:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-08-29",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Remy Gardner",
             "team": "Red Bull KTM Ajo"
@@ -760,43 +760,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-09-10",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-09-10",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-09-11",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-09-11",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-09-11",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-09-12",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-09-12",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -822,43 +822,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-09-17",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-09-17",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-09-18",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-09-18",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-09-18",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-09-19",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-09-19",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -884,43 +884,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-10-01",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-10-01",
-          "time": null
+          "time": "20:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-10-02",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-10-02",
-          "time": null
+          "time": "20:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-10-02",
-          "time": null
+          "time": "20:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-10-03",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-10-03",
-          "time": null,
+          "time": "17:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"
@@ -946,43 +946,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-10-22",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-10-22",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-10-23",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-10-23",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-10-23",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-10-24",
-          "time": null
+          "time": "07:30"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-10-24",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Sam Lowes",
             "team": "Elf Marc VDS Racing Team"
@@ -1008,43 +1008,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-11-05",
-          "time": null
+          "time": "10:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-11-05",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-11-06",
-          "time": null
+          "time": "10:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-11-06",
-          "time": null
+          "time": "15:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-11-06",
-          "time": null
+          "time": "15:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-11-07",
-          "time": null
+          "time": "10:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-11-07",
-          "time": null,
+          "time": "14:30",
           "result": {
             "winner": "Remy Gardner",
             "team": "Red Bull KTM Ajo"
@@ -1070,43 +1070,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2021-11-12",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2021-11-12",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2021-11-13",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2021-11-13",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2021-11-13",
-          "time": null
+          "time": "14:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2021-11-14",
-          "time": null
+          "time": "08:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2021-11-14",
-          "time": null,
+          "time": "11:20",
           "result": {
             "winner": "Raúl Fernández",
             "team": "Red Bull KTM Ajo"

@@ -5,80 +5,80 @@
 
 Round 1 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio betandwin.com de España | Class: 250cc
 2006-03-24 TBD | Practice
-2006-03-25 TBD | Qualifying
-2006-03-26 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-03-25 14:10 UTC | Qualifying | Approx
+2006-03-26 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 2 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: 250cc
 2006-04-06 TBD | Practice
-2006-04-07 TBD | Qualifying
-2006-04-08 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-04-07 12:10 UTC | Qualifying | Approx
+2006-04-08 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 3 | Turkish Grand Prix | Istanbul Park | Tuzla | Country: TR | Official: Grand Prix of Turkey | Class: 250cc
 2006-04-28 TBD | Practice
-2006-04-29 TBD | Qualifying
-2006-04-30 TBD | Race | Winner: Hiroshi Aoyama | Team: Red Bull KTM GP 250
+2006-04-29 12:10 UTC | Qualifying | Approx
+2006-04-30 10:15 UTC | Race | Winner: Hiroshi Aoyama | Team: Red Bull KTM GP 250
 
 Round 4 | Chinese Grand Prix | Shanghai International Circuit | Jiading | Country: CN | Official: Polini Grand Prix of China | Class: 250cc
 2006-05-12 TBD | Practice
-2006-05-13 TBD | Qualifying
-2006-05-14 TBD | Race | Winner: Héctor Barberá | Team: Fortuna Aprilia
+2006-05-13 07:10 UTC | Qualifying | Approx
+2006-05-14 05:15 UTC | Race | Winner: Héctor Barberá | Team: Fortuna Aprilia
 
 Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Alice Grand Prix de France | Class: 250cc
 2006-05-19 TBD | Practice
-2006-05-20 TBD | Qualifying
-2006-05-21 TBD | Race | Winner: Yuki Takahashi | Team: Humangest Racing Team
+2006-05-20 13:10 UTC | Qualifying | Approx
+2006-05-21 10:15 UTC | Race | Winner: Yuki Takahashi | Team: Humangest Racing Team
 
 Round 6 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia Alice | Class: 250cc
 2006-06-02 TBD | Practice
-2006-06-03 TBD | Qualifying
-2006-06-04 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-06-03 13:10 UTC | Qualifying | Approx
+2006-06-04 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 7 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Cinzano de Catalunya | Class: 250cc
 2006-06-16 TBD | Practice
-2006-06-17 TBD | Qualifying
-2006-06-18 TBD | Race | Winner: Andrea Dovizioso | Team: Humangest Racing Team
+2006-06-17 13:10 UTC | Qualifying | Approx
+2006-06-18 10:15 UTC | Race | Winner: Andrea Dovizioso | Team: Humangest Racing Team
 
 Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: A-Style TT Assen | Class: 250cc
 2006-06-22 TBD | Practice
-2006-06-23 TBD | Qualifying
-2006-06-24 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-06-23 13:05 UTC | Qualifying | Approx
+2006-06-24 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 9 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Gas British Grand Prix | Class: 250cc
 2006-06-30 TBD | Practice
-2006-07-01 TBD | Qualifying
-2006-07-02 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-07-01 14:10 UTC | Qualifying | Approx
+2006-07-02 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 10 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: betandwin.com Motorrad Grand Prix Deutschland | Class: 250cc
 2006-07-14 TBD | Practice
-2006-07-15 TBD | Qualifying
-2006-07-16 TBD | Race | Winner: Yuki Takahashi | Team: Humangest Racing Team
+2006-07-15 13:10 UTC | Qualifying | Approx
+2006-07-16 09:00 UTC | Race | Winner: Yuki Takahashi | Team: Humangest Racing Team
 
 Round 11 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Gauloises Grand Prix České republiky | Class: 250cc
 2006-08-18 TBD | Practice
-2006-08-19 TBD | Qualifying
-2006-08-20 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-08-19 13:10 UTC | Qualifying | Approx
+2006-08-20 10:15 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 12 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Marlboro Malaysian Motorcycle Grand Prix | Class: 250cc
 2006-09-08 TBD | Practice
-2006-09-09 TBD | Qualifying
-2006-09-10 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-09-09 07:10 UTC | Qualifying | Approx
+2006-09-10 05:30 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 13 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: GMC Australian Grand Prix | Class: 250cc
 2006-09-15 TBD | Practice
-2006-09-16 TBD | Qualifying
-2006-09-17 TBD | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
+2006-09-16 05:10 UTC | Qualifying | Approx
+2006-09-17 03:25 UTC | Race | Winner: Jorge Lorenzo | Team: Fortuna Aprilia
 
 Round 14 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: A-Style Grand Prix of Japan | Class: 250cc
 2006-09-22 TBD | Practice
-2006-09-23 TBD | Qualifying
-2006-09-24 TBD | Race | Winner: Hiroshi Aoyama | Team: Red Bull KTM GP 250
+2006-09-23 06:10 UTC | Qualifying | Approx
+2006-09-24 03:15 UTC | Race | Winner: Hiroshi Aoyama | Team: Red Bull KTM GP 250
 
 Round 15 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: bwin.com Grande Prémio de Portugal | Class: 250cc
 2006-10-13 TBD | Practice
-2006-10-14 TBD | Qualifying
-2006-10-15 TBD | Race | Winner: Andrea Dovizioso | Team: Humangest Racing Team
+2006-10-14 14:10 UTC | Qualifying | Approx
+2006-10-15 10:15 UTC | Race | Winner: Andrea Dovizioso | Team: Humangest Racing Team
 
 Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio bwin.com de la Comunitat Valenciana | Class: 250cc
 2006-10-27 TBD | Practice
-2006-10-28 TBD | Qualifying
-2006-10-29 TBD | Race | Winner: Alex de Angelis | Team: Master - MVA Aspar Team
+2006-10-28 13:10 UTC | Qualifying | Approx
+2006-10-29 11:15 UTC | Race | Winner: Alex de Angelis | Team: Master - MVA Aspar Team

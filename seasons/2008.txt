@@ -5,80 +5,80 @@
 
 Round 1 | Qatar Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: 250cc
 2008-03-07 TBD | Practice
-2008-03-08 TBD | Qualifying
-2008-03-09 TBD | Race | Winner: Mattia Pasini | Team: Polaris World
+2008-03-08 12:10 UTC | Qualifying | Approx
+2008-03-09 18:15 UTC | Race | Winner: Mattia Pasini | Team: Polaris World
 
 Round 2 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin.com de España | Class: 250cc
 2008-03-28 TBD | Practice
-2008-03-29 TBD | Qualifying
-2008-03-30 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM 250
+2008-03-29 14:10 UTC | Qualifying | Approx
+2008-03-30 10:15 UTC | Race | Winner: Mika Kallio | Team: Red Bull KTM 250
 
 Round 3 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: bwin.com Grande Prémio de Portugal | Class: 250cc
 2008-04-11 TBD | Practice
-2008-04-12 TBD | Qualifying
-2008-04-13 TBD | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
+2008-04-12 14:10 UTC | Qualifying | Approx
+2008-04-13 10:15 UTC | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
 
 Round 4 | Chinese Grand Prix | Shanghai International Circuit | Jiading | Country: CN | Official: Pramac Grand Prix of China | Class: 250cc
 2008-05-02 TBD | Practice
-2008-05-03 TBD | Qualifying
-2008-05-04 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM 250
+2008-05-03 07:10 UTC | Qualifying | Approx
+2008-05-04 05:15 UTC | Race | Winner: Mika Kallio | Team: Red Bull KTM 250
 
 Round 5 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Alice Grand Prix de France | Class: 250cc
 2008-05-16 TBD | Practice
-2008-05-17 TBD | Qualifying
-2008-05-18 TBD | Race | Winner: Alex Debón | Team: Lotus Aprilia
+2008-05-17 13:10 UTC | Qualifying | Approx
+2008-05-18 10:15 UTC | Race | Winner: Alex Debón | Team: Lotus Aprilia
 
 Round 6 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia Alice | Class: 250cc
 2008-05-30 TBD | Practice
-2008-05-31 TBD | Qualifying
-2008-06-01 TBD | Race | Winner: Marco Simoncelli | Team: Metis Gilera
+2008-05-31 13:10 UTC | Qualifying | Approx
+2008-06-01 10:15 UTC | Race | Winner: Marco Simoncelli | Team: Metis Gilera
 
 Round 7 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Cinzano de Catalunya | Class: 250cc
 2008-06-06 TBD | Practice
-2008-06-07 TBD | Qualifying
-2008-06-08 TBD | Race | Winner: Marco Simoncelli | Team: Metis Gilera
+2008-06-07 13:10 UTC | Qualifying | Approx
+2008-06-08 10:15 UTC | Race | Winner: Marco Simoncelli | Team: Metis Gilera
 
 Round 8 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: bwin.com British Grand Prix | Class: 250cc
 2008-06-20 TBD | Practice
-2008-06-21 TBD | Qualifying
-2008-06-22 TBD | Race | Winner: Mika Kallio | Team: Red Bull KTM 250
+2008-06-21 14:10 UTC | Qualifying | Approx
+2008-06-22 12:15 UTC | Race | Winner: Mika Kallio | Team: Red Bull KTM 250
 
 Round 9 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: A-Style TT Assen | Class: 250cc
 2008-06-26 TBD | Practice
-2008-06-27 TBD | Qualifying
-2008-06-28 TBD | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
+2008-06-27 13:05 UTC | Qualifying | Approx
+2008-06-28 10:29 UTC | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
 
 Round 10 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Alice Motorrad Grand Prix Deutschland | Class: 250cc
 2008-07-11 TBD | Practice
-2008-07-12 TBD | Qualifying
-2008-07-13 TBD | Race | Winner: Marco Simoncelli | Team: Metis Gilera
+2008-07-12 13:10 UTC | Qualifying | Approx
+2008-07-13 10:15 UTC | Race | Winner: Marco Simoncelli | Team: Metis Gilera
 
 Round 11 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Cardion ab Grand Prix České republiky | Class: 250cc
 2008-08-15 TBD | Practice
-2008-08-16 TBD | Qualifying
-2008-08-17 TBD | Race | Winner: Alex Debón | Team: Lotus Aprilia
+2008-08-16 13:10 UTC | Qualifying | Approx
+2008-08-17 10:15 UTC | Race | Winner: Alex Debón | Team: Lotus Aprilia
 
 Round 12 | San Marino and Rimini Riviera Grand Prix | Misano World Circuit | Misano Adriatico | Country: SM | Official: Gran Premio Cinzano di San Marino e Della Riviera di Rimini | Class: 250cc
 2008-08-29 TBD | Practice
-2008-08-30 TBD | Qualifying
-2008-08-31 TBD | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
+2008-08-30 13:10 UTC | Qualifying | Approx
+2008-08-31 10:15 UTC | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
 
 Round 13 | Japanese Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: A-Style Grand Prix of Japan | Class: 250cc
 2008-09-26 TBD | Practice
-2008-09-27 TBD | Qualifying
-2008-09-28 TBD | Race | Winner: Marco Simoncelli | Team: Metis Gilera
+2008-09-27 06:10 UTC | Qualifying | Approx
+2008-09-28 03:15 UTC | Race | Winner: Marco Simoncelli | Team: Metis Gilera
 
 Round 14 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Australian Grand Prix | Class: 250cc
 2008-10-03 TBD | Practice
-2008-10-04 TBD | Qualifying
-2008-10-05 TBD | Race | Winner: Marco Simoncelli | Team: Metis Gilera
+2008-10-04 05:10 UTC | Qualifying | Approx
+2008-10-05 03:15 UTC | Race | Winner: Marco Simoncelli | Team: Metis Gilera
 
 Round 15 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Polini Malaysian Motorcycle Grand Prix | Class: 250cc
 2008-10-17 TBD | Practice
-2008-10-18 TBD | Qualifying
-2008-10-19 TBD | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
+2008-10-18 07:10 UTC | Qualifying | Approx
+2008-10-19 05:30 UTC | Race | Winner: Álvaro Bautista | Team: Mapfre Aspar Team
 
 Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Parts Europe de la Comunitat Valenciana | Class: 250cc
 2008-10-24 TBD | Practice
-2008-10-25 TBD | Qualifying
-2008-10-26 TBD | Race | Winner: Marco Simoncelli | Team: Metis Gilera
+2008-10-25 13:10 UTC | Qualifying | Approx
+2008-10-26 11:15 UTC | Race | Winner: Marco Simoncelli | Team: Metis Gilera

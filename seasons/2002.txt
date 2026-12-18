@@ -5,80 +5,80 @@
 
 Round 1 | Japanese Grand Prix | Suzuka International Racing Course | Suzuka | Country: JP | Official: SKYY vodka Grand Prix of Japan | Class: 250cc
 2002-04-05 TBD | Practice
-2002-04-06 TBD | Qualifying
-2002-04-07 TBD | Race | Winner: Osamu Miyazaki | Team: Motorex Daytona
+2002-04-06 06:10 UTC | Qualifying | Approx
+2002-04-07 03:30 UTC | Race | Winner: Osamu Miyazaki | Team: Motorex Daytona
 
 Round 2 | South African Grand Prix | Phakisa Freeway | Odendaalsrus | Country: ZA | Official: Africa's Grand Prix | Class: 250cc
 2002-04-19 TBD | Practice
-2002-04-20 TBD | Qualifying
-2002-04-21 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-04-20 13:10 UTC | Qualifying | Approx
+2002-04-21 10:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 3 | Spanish Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Marlboro de España | Class: 250cc
 2002-05-03 TBD | Practice
-2002-05-04 TBD | Qualifying
-2002-05-05 TBD | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
+2002-05-04 13:10 UTC | Qualifying | Approx
+2002-05-05 10:30 UTC | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
 
 Round 4 | French Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Polini Grand Prix de France | Class: 250cc
 2002-05-17 TBD | Practice
-2002-05-18 TBD | Qualifying
-2002-05-19 TBD | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
+2002-05-18 13:10 UTC | Qualifying | Approx
+2002-05-19 10:15 UTC | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF | Approx
 
 Round 5 | Italian Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio Cinzano d'Italia | Class: 250cc
 2002-05-31 TBD | Practice
-2002-06-01 TBD | Qualifying
-2002-06-02 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-06-01 13:10 UTC | Qualifying | Approx
+2002-06-02 10:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 6 | Catalan Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Marlboro de Catalunya | Class: 250cc
 2002-06-14 TBD | Practice
-2002-06-15 TBD | Qualifying
-2002-06-16 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-06-15 13:10 UTC | Qualifying | Approx
+2002-06-16 10:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 7 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Gauloises Dutch TT | Class: 250cc
 2002-06-27 TBD | Practice
-2002-06-28 TBD | Qualifying
-2002-06-29 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-06-28 13:05 UTC | Qualifying | Approx
+2002-06-29 12:00 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 8 | British Grand Prix | Donington Park | Castle Donington | Country: GB | Official: Cinzano British Grand Prix | Class: 250cc
 2002-07-12 TBD | Practice
-2002-07-13 TBD | Qualifying
-2002-07-14 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-07-13 14:10 UTC | Qualifying | Approx
+2002-07-14 11:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 9 | German Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Cinzano Motorrad Grand Prix Deutschland | Class: 250cc
 2002-07-19 TBD | Practice
-2002-07-20 TBD | Qualifying
-2002-07-21 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-07-20 13:10 UTC | Qualifying | Approx
+2002-07-21 10:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 10 | Czech Republic Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Gauloises Grand Prix České republiky | Class: 250cc
 2002-08-23 TBD | Practice
-2002-08-24 TBD | Qualifying
-2002-08-25 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-08-24 13:10 UTC | Qualifying | Approx
+2002-08-25 10:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 11 | Portuguese Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: Grande Prémio Marlboro de Portugal | Class: 250cc
 2002-09-06 TBD | Practice
-2002-09-07 TBD | Qualifying
-2002-09-08 TBD | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
+2002-09-07 14:10 UTC | Qualifying | Approx
+2002-09-08 11:30 UTC | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
 
 Round 12 | Rio de Janeiro Grand Prix | Autódromo Internacional Nelson Piquet | Rio de Janeiro | Country: BR | Official: Cinzano Rio Grand Prix | Class: 250cc
 2002-09-19 TBD | Practice
-2002-09-20 TBD | Qualifying
-2002-09-21 TBD | Race | Winner: Sebastián Porto | Team: Petronas Sprinta Yamaha TVK
+2002-09-20 18:10 UTC | Qualifying | Approx
+2002-09-21 15:30 UTC | Race | Winner: Sebastián Porto | Team: Petronas Sprinta Yamaha TVK
 
 Round 13 | Pacific Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Gauloises Pacific Grand Prix of Motegi | Class: 250cc
 2002-10-04 TBD | Practice
-2002-10-05 TBD | Qualifying
-2002-10-06 TBD | Race | Winner: Toni Elías | Team: Telefónica Movistar – Repsol YPF
+2002-10-05 06:10 UTC | Qualifying | Approx
+2002-10-06 03:30 UTC | Race | Winner: Toni Elías | Team: Telefónica Movistar – Repsol YPF
 
 Round 14 | Malaysian Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Gauloises Malaysian Motorcycle Grand Prix | Class: 250cc
 2002-10-11 TBD | Practice
-2002-10-12 TBD | Qualifying
-2002-10-13 TBD | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
+2002-10-12 07:10 UTC | Qualifying | Approx
+2002-10-13 04:30 UTC | Race | Winner: Fonsi Nieto | Team: Telefónica Movistar – Repsol YPF
 
 Round 15 | Australian Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: SKYY vodka Australian Grand Prix | Class: 250cc
 2002-10-18 TBD | Practice
-2002-10-19 TBD | Qualifying
-2002-10-20 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-10-19 05:10 UTC | Qualifying | Approx
+2002-10-20 03:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
 
 Round 16 | Valencian Community Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Marlboro de la Comunitat Valenciana | Class: 250cc
 2002-11-01 TBD | Practice
-2002-11-02 TBD | Qualifying
-2002-11-03 TBD | Race | Winner: Marco Melandri | Team: MS Aprilia Racing
+2002-11-02 14:10 UTC | Qualifying | Approx
+2002-11-03 11:30 UTC | Race | Winner: Marco Melandri | Team: MS Aprilia Racing

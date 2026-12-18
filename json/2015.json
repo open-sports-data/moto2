@@ -34,7 +34,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-03-28",
-          "time": null
+          "time": "15:55"
         },
         {
           "session": "WUP",
@@ -46,7 +46,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-03-29",
-          "time": null,
+          "time": "16:20",
           "result": {
             "winner": "Jonas Folger",
             "team": "Kalex"
@@ -90,7 +90,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-04-11",
-          "time": null
+          "time": "20:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -102,7 +103,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-04-12",
-          "time": null,
+          "time": "17:20",
           "result": {
             "winner": "Sam Lowes",
             "team": "Speed Up"
@@ -128,37 +129,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-04-17",
-          "time": null
+          "time": "13:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-04-17",
-          "time": null
+          "time": "18:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-04-18",
-          "time": null
+          "time": "13:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-04-18",
-          "time": null
+          "time": "18:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-04-19",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-04-19",
-          "time": null,
+          "time": "17:20",
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -184,37 +185,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-05-01",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-05-01",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-05-02",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-02",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-05-03",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-05-03",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Jonas Folger",
             "team": "Kalex"
@@ -258,7 +259,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-16",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -270,7 +272,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-05-17",
-          "time": null,
+          "time": "10:20",
+          "approx": true,
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Kalex"
@@ -296,37 +299,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-05-29",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-05-29",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-05-30",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-05-30",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-05-31",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-05-31",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Tito Rabat",
             "team": "Kalex"
@@ -352,37 +355,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-06-12",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-06-12",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-06-13",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-06-13",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-06-14",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-06-14",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -426,7 +429,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-06-26",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -438,7 +442,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-06-27",
-          "time": null,
+          "time": "10:15",
+          "approx": true,
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -482,7 +487,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-07-11",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -494,7 +500,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-07-12",
-          "time": null,
+          "time": "10:20",
+          "approx": true,
           "result": {
             "winner": "Xavier Siméon",
             "team": "Kalex"
@@ -520,37 +527,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-08-07",
-          "time": null
+          "time": "14:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-08-07",
-          "time": null
+          "time": "19:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-08-08",
-          "time": null
+          "time": "14:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-08",
-          "time": null
+          "time": "19:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-08-09",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-08-09",
-          "time": null,
+          "time": "16:20",
           "result": {
             "winner": "Álex Rins",
             "team": "Kalex"
@@ -576,37 +583,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-08-14",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-08-14",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-08-15",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-15",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-08-16",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-08-16",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -632,37 +639,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-08-28",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-08-28",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-08-29",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-08-29",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-08-30",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-08-30",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -706,7 +713,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-09-12",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -718,7 +726,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-09-13",
-          "time": null,
+          "time": "10:20",
+          "approx": true,
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -744,37 +753,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-09-25",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-09-25",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-09-26",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-09-26",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-09-27",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-09-27",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Tito Rabat",
             "team": "Kalex"
@@ -818,7 +827,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-10",
-          "time": null
+          "time": "06:10",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -830,7 +840,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-10-11",
-          "time": null,
+          "time": "03:20",
+          "approx": true,
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -874,7 +885,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-17",
-          "time": null
+          "time": "05:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -886,7 +898,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-10-18",
-          "time": null,
+          "time": "03:20",
+          "approx": true,
           "result": {
             "winner": "Álex Rins",
             "team": "Kalex"
@@ -930,7 +943,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-10-24",
-          "time": null
+          "time": "07:05",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -942,7 +956,8 @@
           "session": "RACE",
           "display": "Race",
           "date": "2015-10-25",
-          "time": null,
+          "time": "05:20",
+          "approx": true,
           "result": {
             "winner": "Johann Zarco",
             "team": "Kalex"
@@ -968,37 +983,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2015-11-06",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2015-11-06",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2015-11-07",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2015-11-07",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2015-11-08",
-          "time": null
+          "time": "08:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2015-11-08",
-          "time": null,
+          "time": "11:20",
           "result": {
             "winner": "Tito Rabat",
             "team": "Kalex"

@@ -4,137 +4,137 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercialbank Grand Prix of Qatar | Class: Moto2
-2010-04-09 TBD | Free Practice 1
-2010-04-09 TBD | Free Practice 2
+2010-04-09 18:15 UTC | Free Practice 1
+2010-04-10 17:10 UTC | Free Practice 2
 2010-04-10 TBD | Free Practice 3
-2010-04-10 TBD | Qualifying
-2010-04-11 TBD | Warm Up
-2010-04-11 TBD | Race | Winner: Shoya Tomizawa | Team: Suter
+2010-04-10 21:10 UTC | Qualifying
+2010-04-11 15:30 UTC | Warm Up
+2010-04-11 18:15 UTC | Race | Winner: Shoya Tomizawa | Team: Suter
 
 Round 2 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin de España | Class: Moto2
-2010-04-30 TBD | Free Practice 1
-2010-04-30 TBD | Free Practice 2
+2010-04-30 13:10 UTC | Free Practice 1
+2010-05-01 09:10 UTC | Free Practice 2
 2010-05-01 TBD | Free Practice 3
-2010-05-01 TBD | Qualifying
-2010-05-02 TBD | Warm Up
-2010-05-02 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-05-01 13:10 UTC | Qualifying
+2010-05-02 07:10 UTC | Warm Up
+2010-05-02 10:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 3 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Monster Energy Grand Prix de France | Class: Moto2
-2010-05-21 TBD | Free Practice 1
-2010-05-21 TBD | Free Practice 2
+2010-05-21 13:10 UTC | Free Practice 1
+2010-05-22 09:10 UTC | Free Practice 2
 2010-05-22 TBD | Free Practice 3
-2010-05-22 TBD | Qualifying
-2010-05-23 TBD | Warm Up
-2010-05-23 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-05-22 13:10 UTC | Qualifying
+2010-05-23 07:10 UTC | Warm Up
+2010-05-23 10:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 4 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia TIM | Class: Moto2
-2010-06-04 TBD | Free Practice 1
-2010-06-04 TBD | Free Practice 2
+2010-06-04 13:10 UTC | Free Practice 1
+2010-06-05 09:10 UTC | Free Practice 2
 2010-06-05 TBD | Free Practice 3
-2010-06-05 TBD | Qualifying
-2010-06-06 TBD | Warm Up
-2010-06-06 TBD | Race | Winner: Andrea Iannone | Team: Speed Up
+2010-06-05 13:10 UTC | Qualifying
+2010-06-06 07:10 UTC | Warm Up
+2010-06-06 10:15 UTC | Race | Winner: Andrea Iannone | Team: Speed Up
 
 Round 5 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: AirAsia British Grand Prix | Class: Moto2
-2010-06-18 TBD | Free Practice 1
-2010-06-18 TBD | Free Practice 2
+2010-06-18 14:10 UTC | Free Practice 1
+2010-06-19 10:10 UTC | Free Practice 2
 2010-06-19 TBD | Free Practice 3
-2010-06-19 TBD | Qualifying
-2010-06-20 TBD | Warm Up
-2010-06-20 TBD | Race | Winner: Jules Cluzel | Team: Suter
+2010-06-19 14:10 UTC | Qualifying
+2010-06-20 08:00 UTC | Warm Up
+2010-06-20 10:15 UTC | Race | Winner: Jules Cluzel | Team: Suter
 
 Round 6 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: TIM TT Assen | Class: Moto2
 2010-06-24 TBD | Free Practice 1
 2010-06-24 TBD | Free Practice 2
 2010-06-25 TBD | Free Practice 3
-2010-06-25 TBD | Qualifying
+2010-06-25 13:10 UTC | Qualifying
 2010-06-26 TBD | Warm Up
-2010-06-26 TBD | Race | Winner: Andrea Iannone | Team: Speed Up
+2010-06-26 10:15 UTC | Race | Winner: Andrea Iannone | Team: Speed Up
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Catalunya | Montmeló | Country: ES | Official: Gran Premi Aperol de Catalunya | Class: Moto2
-2010-07-02 TBD | Free Practice 1
-2010-07-02 TBD | Free Practice 2
+2010-07-02 13:10 UTC | Free Practice 1
+2010-07-03 09:10 UTC | Free Practice 2
 2010-07-03 TBD | Free Practice 3
-2010-07-03 TBD | Qualifying
-2010-07-04 TBD | Warm Up
-2010-07-04 TBD | Race | Winner: Yuki Takahashi | Team: Tech 3
+2010-07-03 13:10 UTC | Qualifying
+2010-07-04 07:10 UTC | Warm Up
+2010-07-04 10:15 UTC | Race | Winner: Yuki Takahashi | Team: Tech 3
 
 Round 8 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: eni Motorrad Grand Prix Deutschland | Class: Moto2
 2010-07-16 TBD | Free Practice 1
 2010-07-16 TBD | Free Practice 2
 2010-07-17 TBD | Free Practice 3
-2010-07-17 TBD | Qualifying
+2010-07-17 13:10 UTC | Qualifying
 2010-07-18 TBD | Warm Up
-2010-07-18 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-07-18 10:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 9 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: Cardion ab Grand Prix České republiky | Class: Moto2
 2010-08-13 TBD | Free Practice 1
 2010-08-13 TBD | Free Practice 2
 2010-08-14 TBD | Free Practice 3
-2010-08-14 TBD | Qualifying
+2010-08-14 13:10 UTC | Qualifying
 2010-08-15 TBD | Warm Up
-2010-08-15 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-08-15 10:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 10 | Indianapolis motorcycle Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: Red Bull Indianapolis Grand Prix | Class: Moto2
-2010-08-27 TBD | Free Practice 1
-2010-08-27 TBD | Free Practice 2
+2010-08-27 19:10 UTC | Free Practice 1
+2010-08-28 15:10 UTC | Free Practice 2
 2010-08-28 TBD | Free Practice 3
-2010-08-28 TBD | Qualifying
-2010-08-29 TBD | Warm Up
-2010-08-29 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-08-28 19:10 UTC | Qualifying
+2010-08-29 13:10 UTC | Warm Up
+2010-08-29 17:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 11 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Aperol di San Marino e Della Riviera di Rimini | Class: Moto2
 2010-09-03 TBD | Free Practice 1
 2010-09-03 TBD | Free Practice 2
 2010-09-04 TBD | Free Practice 3
-2010-09-04 TBD | Qualifying
+2010-09-04 13:10 UTC | Qualifying
 2010-09-05 TBD | Warm Up
-2010-09-05 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-09-05 10:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 12 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio A-Style de Aragón | Class: Moto2
-2010-09-17 TBD | Free Practice 1
-2010-09-17 TBD | Free Practice 2
-2010-09-18 TBD | Free Practice 3
-2010-09-18 TBD | Qualifying
-2010-09-19 TBD | Warm Up
-2010-09-19 TBD | Race | Winner: Andrea Iannone | Team: Speed Up
+2010-09-17 07:05 UTC | Free Practice 1
+2010-09-17 11:05 UTC | Free Practice 2
+2010-09-18 07:05 UTC | Free Practice 3
+2010-09-18 11:00 UTC | Qualifying
+2010-09-19 07:10 UTC | Warm Up
+2010-09-19 10:15 UTC | Race | Winner: Andrea Iannone | Team: Speed Up
 
 Round 13 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Grand Prix of Japan | Class: Moto2
-2010-10-01 TBD | Free Practice 1
-2010-10-01 TBD | Free Practice 2
+2010-10-01 06:10 UTC | Free Practice 1
+2010-10-02 02:10 UTC | Free Practice 2
 2010-10-02 TBD | Free Practice 3
-2010-10-02 TBD | Qualifying
-2010-10-03 TBD | Warm Up
-2010-10-03 TBD | Race | Winner: Toni Elías | Team: Moriwaki
+2010-10-02 06:10 UTC | Qualifying
+2010-10-03 00:10 UTC | Warm Up
+2010-10-03 04:15 UTC | Race | Winner: Toni Elías | Team: Moriwaki
 
 Round 14 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Advance Malaysian Motorcycle Grand Prix | Class: Moto2
-2010-10-08 TBD | Free Practice 1
-2010-10-08 TBD | Free Practice 2
+2010-10-08 07:10 UTC | Free Practice 1
+2010-10-09 03:10 UTC | Free Practice 2
 2010-10-09 TBD | Free Practice 3
-2010-10-09 TBD | Qualifying
-2010-10-10 TBD | Warm Up
-2010-10-10 TBD | Race | Winner: Roberto Rolfo | Team: Suter
+2010-10-09 07:10 UTC | Qualifying
+2010-10-10 03:10 UTC | Warm Up
+2010-10-10 06:15 UTC | Race | Winner: Roberto Rolfo | Team: Suter
 
 Round 15 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Iveco Australian Grand Prix | Class: Moto2
-2010-10-15 TBD | Free Practice 1
-2010-10-15 TBD | Free Practice 2
+2010-10-15 04:10 UTC | Free Practice 1
+2010-10-16 00:10 UTC | Free Practice 2
 2010-10-16 TBD | Free Practice 3
-2010-10-16 TBD | Qualifying
-2010-10-17 TBD | Warm Up
-2010-10-17 TBD | Race | Winner: Alex de Angelis | Team: Motobi
+2010-10-16 04:10 UTC | Qualifying
+2010-10-16 23:10 UTC | Warm Up
+2010-10-17 03:15 UTC | Race | Winner: Alex de Angelis | Team: Motobi
 
 Round 16 | Portuguese motorcycle Grand Prix | Autódromo do Estoril | Alcabideche | Country: PT | Official: bwin Grande Prémio de Portugal | Class: Moto2
 2010-10-29 TBD | Free Practice 1
 2010-10-29 TBD | Free Practice 2
 2010-10-30 TBD | Free Practice 3
-2010-10-30 TBD | Qualifying
+2010-10-30 14:10 UTC | Qualifying | Approx
 2010-10-31 TBD | Warm Up
-2010-10-31 TBD | Race | Winner: Stefan Bradl | Team: Suter
+2010-10-31 11:15 UTC | Race | Winner: Stefan Bradl | Team: Suter
 
 Round 17 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Generali de la Comunitat Valenciana | Class: Moto2
-2010-11-05 TBD | Free Practice 1
-2010-11-05 TBD | Free Practice 2
-2010-11-06 TBD | Free Practice 3
-2010-11-06 TBD | Qualifying
-2010-11-07 TBD | Warm Up
-2010-11-07 TBD | Race | Winner: Karel Abraham | Team: FTR
+2010-11-05 10:10 UTC | Free Practice 1
+2010-11-05 14:10 UTC | Free Practice 2
+2010-11-06 10:10 UTC | Free Practice 3
+2010-11-06 14:10 UTC | Qualifying
+2010-11-07 08:10 UTC | Warm Up
+2010-11-07 11:15 UTC | Race | Winner: Karel Abraham | Team: FTR

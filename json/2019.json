@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-03-08",
-          "time": null
+          "time": "11:45"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-03-08",
-          "time": null
+          "time": "16:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-03-09",
-          "time": null
+          "time": "11:20"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-03-09",
-          "time": null
+          "time": "15:25"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-03-09",
-          "time": null
+          "time": "15:50"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-03-10",
-          "time": null
+          "time": "12:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-03-10",
-          "time": null,
+          "time": "15:20",
           "result": {
             "winner": "Lorenzo Baldassarri",
             "team": "Kalex"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-03-29",
-          "time": null
+          "time": "12:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-03-29",
-          "time": null
+          "time": "17:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-03-30",
-          "time": null
+          "time": "12:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-03-30",
-          "time": null
+          "time": "16:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-03-30",
-          "time": null
+          "time": "16:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-03-31",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-03-31",
-          "time": null,
+          "time": "16:20",
           "result": {
             "winner": "Lorenzo Baldassarri",
             "team": "Kalex"
@@ -158,13 +158,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-04-13",
-          "time": null
+          "time": "20:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-04-13",
-          "time": null
+          "time": "20:30"
         },
         {
           "session": "WUP",
@@ -176,7 +176,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-04-14",
-          "time": null,
+          "time": "17:20",
           "result": {
             "winner": "Thomas Lüthi",
             "team": "Kalex"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-05-03",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-05-03",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-05-04",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-05-04",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-05-04",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-05-05",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-05-05",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Lorenzo Baldassarri",
             "team": "Kalex"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-05-17",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-05-17",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-05-18",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-05-18",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-05-18",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-05-19",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-05-19",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Álex Márquez",
             "team": "Kalex"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-05-31",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-05-31",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-06-01",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-06-01",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-06-01",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-06-02",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-02",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Álex Márquez",
             "team": "Kalex"
@@ -406,13 +406,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-06-15",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-06-15",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -424,7 +424,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-16",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Álex Márquez",
             "team": "Kalex"
@@ -468,13 +468,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-06-29",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-06-29",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -486,7 +486,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-06-30",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Kalex"
@@ -530,13 +530,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-07-06",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-07-06",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -548,7 +548,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-07-07",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Álex Márquez",
             "team": "Kalex"
@@ -592,13 +592,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-08-03",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-08-03",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -610,7 +610,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-04",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Álex Márquez",
             "team": "Kalex"
@@ -654,13 +654,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-08-10",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-08-10",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -672,7 +672,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-11",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -716,13 +716,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-08-24",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-08-24",
-          "time": null
+          "time": "14:30"
         },
         {
           "session": "WUP",
@@ -734,7 +734,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-08-25",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Kalex"
@@ -778,13 +778,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-09-14",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-09-14",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -796,7 +796,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-15",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Kalex"
@@ -840,13 +840,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-09-21",
-          "time": null
+          "time": "13:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-09-21",
-          "time": null
+          "time": "13:30"
         },
         {
           "session": "WUP",
@@ -858,7 +858,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-09-22",
-          "time": null,
+          "time": "12:30",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -902,13 +902,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-10-05",
-          "time": null
+          "time": "08:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-10-05",
-          "time": null
+          "time": "08:30"
         },
         {
           "session": "WUP",
@@ -920,7 +920,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-06",
-          "time": null,
+          "time": "05:20",
           "result": {
             "winner": "Luca Marini",
             "team": "Kalex"
@@ -946,43 +946,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2019-10-18",
-          "time": null
+          "time": "00:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-10-18",
-          "time": null
+          "time": "05:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2019-10-19",
-          "time": null
+          "time": "00:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-10-19",
-          "time": null
+          "time": "04:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-10-19",
-          "time": null
+          "time": "04:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2019-10-20",
-          "time": null
+          "time": "00:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-20",
-          "time": null,
+          "time": "04:20",
           "result": {
             "winner": "Luca Marini",
             "team": "Kalex"
@@ -1007,44 +1007,44 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2019-10-25",
-          "time": null
+          "date": "2019-10-24",
+          "time": "22:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2019-10-25",
-          "time": null
+          "time": "03:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2019-10-26",
-          "time": null
+          "date": "2019-10-25",
+          "time": "22:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-10-26",
-          "time": null
+          "time": "02:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-10-26",
-          "time": null
+          "time": "02:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2019-10-27",
-          "time": null
+          "date": "2019-10-26",
+          "time": "22:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2019-10-27",
-          "time": null,
+          "time": "02:20",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -1088,13 +1088,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-11-02",
-          "time": null
+          "time": "05:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-11-02",
-          "time": null
+          "time": "05:55"
         },
         {
           "session": "WUP",
@@ -1106,7 +1106,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-11-03",
-          "time": null,
+          "time": "05:20",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"
@@ -1150,13 +1150,13 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2019-11-16",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2019-11-16",
-          "time": null
+          "time": "14:30"
         },
         {
           "session": "WUP",
@@ -1168,7 +1168,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2019-11-17",
-          "time": null,
+          "time": "11:20",
           "result": {
             "winner": "Brad Binder",
             "team": "KTM"

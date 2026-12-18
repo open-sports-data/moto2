@@ -16,43 +16,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-03-04",
-          "time": null
+          "time": "09:45"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-03-04",
-          "time": null
+          "time": "14:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-03-05",
-          "time": null
+          "time": "09:20"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-03-05",
-          "time": null
+          "time": "13:25"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-03-05",
-          "time": null
+          "time": "13:50"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-03-06",
-          "time": null
+          "time": "10:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-03-06",
-          "time": null,
+          "time": "13:20",
           "result": {
             "winner": "Celestino Vietti",
             "team": "Mooney VR46 Racing Team"
@@ -78,43 +78,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-03-18",
-          "time": null
+          "time": "01:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-03-18",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-03-19",
-          "time": null
+          "time": "01:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-03-19",
-          "time": null
+          "time": "05:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-03-19",
-          "time": null
+          "time": "05:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-03-20",
-          "time": null
+          "time": "02:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-03-20",
-          "time": null,
+          "time": "05:20",
           "result": {
             "winner": "Somkiat Chantra",
             "team": "Idemitsu Honda Team Asia"
@@ -139,14 +139,14 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2022-04-01",
-          "time": null
+          "date": "2022-04-02",
+          "time": "12:20"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2022-04-01",
-          "time": null
+          "date": "2022-04-02",
+          "time": "14:30"
         },
         {
           "session": "FP3",
@@ -158,25 +158,25 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-02",
-          "time": null
+          "time": "17:45"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-02",
-          "time": null
+          "time": "18:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-04-03",
-          "time": null
+          "time": "12:50"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-04-03",
-          "time": null,
+          "time": "16:20",
           "result": {
             "winner": "Celestino Vietti",
             "team": "Mooney VR46 Racing Team"
@@ -202,43 +202,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-04-08",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-04-08",
-          "time": null
+          "time": "18:15"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-04-09",
-          "time": null
+          "time": "14:00"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-09",
-          "time": null
+          "time": "17:35"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-09",
-          "time": null
+          "time": "18:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-04-10",
-          "time": null
+          "time": "14:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-04-10",
-          "time": null,
+          "time": "16:20",
           "result": {
             "winner": "Tony Arbolino",
             "team": "Elf Marc VDS Racing Team"
@@ -264,43 +264,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-04-22",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-04-22",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-04-23",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-23",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-23",
-          "time": null
+          "time": "14:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-04-24",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-04-24",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Joe Roberts",
             "team": "Italtrans Racing Team"
@@ -326,43 +326,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-04-29",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-04-29",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-04-30",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-04-30",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-04-30",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-05-01",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-05-01",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Ai Ogura",
             "team": "Idemitsu Honda Team Asia"
@@ -388,43 +388,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-05-13",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-05-13",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-05-14",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-05-14",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-05-14",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-05-15",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-05-15",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Red Bull KTM Ajo"
@@ -450,43 +450,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-05-27",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-05-27",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-05-28",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-05-28",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-05-28",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-05-29",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-05-29",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -512,43 +512,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-06-03",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-06-03",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-06-04",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-06-04",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-06-04",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-06-05",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-06-05",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Celestino Vietti",
             "team": "Mooney VR46 Racing Team"
@@ -574,43 +574,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-06-17",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-06-17",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-06-18",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-06-18",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-06-18",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-06-19",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-06-19",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Red Bull KTM Ajo"
@@ -636,43 +636,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-06-24",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-06-24",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-06-25",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-06-25",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-06-25",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-06-26",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-06-26",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Red Bull KTM Ajo"
@@ -698,43 +698,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-08-05",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-08-05",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-08-06",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-08-06",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-08-06",
-          "time": null
+          "time": "14:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-08-07",
-          "time": null
+          "time": "09:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-08-07",
-          "time": null,
+          "time": "13:30",
           "result": {
             "winner": "Augusto Fernández",
             "team": "Red Bull KTM Ajo"
@@ -760,43 +760,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-08-19",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-08-19",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-08-20",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-08-20",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-08-20",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-08-21",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-08-21",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Ai Ogura",
             "team": "Idemitsu Honda Team Asia"
@@ -822,43 +822,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-02",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-09-02",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-09-03",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-09-03",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-09-03",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-09-04",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-09-04",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Alonso López",
             "team": "+Ego Speed Up"
@@ -884,43 +884,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-16",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-09-16",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-09-17",
-          "time": null
+          "time": "08:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-09-17",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-09-17",
-          "time": null
+          "time": "13:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-09-18",
-          "time": null
+          "time": "07:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-09-18",
-          "time": null,
+          "time": "10:20",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"
@@ -946,13 +946,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-23",
-          "time": null
+          "time": "05:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2022-09-23",
-          "time": null
+          "date": "2022-09-24",
+          "time": "00:55"
         },
         {
           "session": "FP3",
@@ -964,25 +964,25 @@
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-09-24",
-          "time": null
+          "time": "04:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-09-24",
-          "time": null
+          "time": "04:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-09-25",
-          "time": null
+          "time": "01:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-09-25",
-          "time": null,
+          "time": "04:20",
           "result": {
             "winner": "Ai Ogura",
             "team": "Idemitsu Honda Team Asia"
@@ -1008,43 +1008,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-09-30",
-          "time": null
+          "time": "02:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-09-30",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-10-01",
-          "time": null
+          "time": "02:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-10-01",
-          "time": null
+          "time": "06:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-10-01",
-          "time": null
+          "time": "06:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-10-02",
-          "time": null
+          "time": "03:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-10-02",
-          "time": null,
+          "time": "06:20",
           "result": {
             "winner": "Tony Arbolino",
             "team": "Elf Marc VDS Racing Team"
@@ -1069,44 +1069,44 @@
         {
           "session": "FP1",
           "display": "Free Practice 1",
-          "date": "2022-10-14",
-          "time": null
+          "date": "2022-10-13",
+          "time": "23:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-10-14",
-          "time": null
+          "time": "04:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
-          "date": "2022-10-15",
-          "time": null
+          "date": "2022-10-14",
+          "time": "23:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-10-15",
-          "time": null
+          "time": "04:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-10-15",
-          "time": null
+          "time": "04:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2022-10-16",
-          "time": null
+          "date": "2022-10-15",
+          "time": "22:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-10-16",
-          "time": null,
+          "time": "01:20",
           "result": {
             "winner": "Alonso López",
             "team": "Beta Tools Speed Up"
@@ -1132,43 +1132,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-10-21",
-          "time": null
+          "time": "01:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-10-21",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-10-22",
-          "time": null
+          "time": "01:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-10-22",
-          "time": null
+          "time": "05:30"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-10-22",
-          "time": null
+          "time": "05:55"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-10-23",
-          "time": null
+          "time": "02:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-10-23",
-          "time": null,
+          "time": "05:20",
           "result": {
             "winner": "Tony Arbolino",
             "team": "Elf Marc VDS Racing Team"
@@ -1194,43 +1194,43 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2022-11-04",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2022-11-04",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2022-11-05",
-          "time": null
+          "time": "09:55"
         },
         {
           "session": "Q1",
           "display": "Qualifying 1",
           "date": "2022-11-05",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "Q2",
           "display": "Qualifying 2",
           "date": "2022-11-05",
-          "time": null
+          "time": "14:35"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2022-11-06",
-          "time": null
+          "time": "08:20"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2022-11-06",
-          "time": null,
+          "time": "11:20",
           "result": {
             "winner": "Pedro Acosta",
             "team": "Red Bull KTM Ajo"

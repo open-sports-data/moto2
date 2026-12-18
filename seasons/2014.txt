@@ -4,145 +4,145 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Commercial Bank Grand Prix of Qatar | Class: Moto2
-2014-03-21 TBD | Free Practice 1
-2014-03-21 TBD | Free Practice 2
-2014-03-22 TBD | Free Practice 3
-2014-03-22 TBD | Qualifying
-2014-03-23 TBD | Warm Up
-2014-03-23 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-03-20 15:55 UTC | Free Practice 1
+2014-03-20 18:50 UTC | Free Practice 2
+2014-03-21 16:55 UTC | Free Practice 3
+2014-03-22 15:55 UTC | Qualifying
+2014-03-23 14:25 UTC | Warm Up
+2014-03-23 17:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex
 
 Round 2 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto2
-2014-04-11 TBD | Free Practice 1
-2014-04-11 TBD | Free Practice 2
-2014-04-12 TBD | Free Practice 3
-2014-04-12 TBD | Qualifying
-2014-04-13 TBD | Warm Up
-2014-04-13 TBD | Race | Winner: Maverick Viñales | Team: Kalex
+2014-04-11 15:55 UTC | Free Practice 1
+2014-04-11 20:05 UTC | Free Practice 2
+2014-04-12 15:55 UTC | Free Practice 3
+2014-04-12 20:05 UTC | Qualifying
+2014-04-13 14:10 UTC | Warm Up
+2014-04-13 17:20 UTC | Race | Winner: Maverick Viñales | Team: Kalex
 
 Round 3 | Argentine Republic motorcycle Grand Prix | Autódromo Termas de Río Hondo | Termas de Río Hondo | Country: AR | Official: Gran Premio Red Bull de la República Argentina | Class: Moto2
 2014-04-25 TBD | Free Practice 1
 2014-04-25 TBD | Free Practice 2
 2014-04-26 TBD | Free Practice 3
-2014-04-26 TBD | Qualifying
+2014-04-26 18:05 UTC | Qualifying
 2014-04-27 TBD | Warm Up
-2014-04-27 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-04-27 15:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex
 
 Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio bwin de España | Class: Moto2
 2014-05-02 TBD | Free Practice 1
 2014-05-02 TBD | Free Practice 2
 2014-05-03 TBD | Free Practice 3
-2014-05-03 TBD | Qualifying
+2014-05-03 13:05 UTC | Qualifying | Approx
 2014-05-04 TBD | Warm Up
-2014-05-04 TBD | Race | Winner: Mika Kallio | Team: Kalex
+2014-05-04 10:20 UTC | Race | Winner: Mika Kallio | Team: Kalex | Approx
 
 Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Monster Energy Grand Prix de France | Class: Moto2
 2014-05-16 TBD | Free Practice 1
 2014-05-16 TBD | Free Practice 2
 2014-05-17 TBD | Free Practice 3
-2014-05-17 TBD | Qualifying
+2014-05-17 13:05 UTC | Qualifying | Approx
 2014-05-18 TBD | Warm Up
-2014-05-18 TBD | Race | Winner: Mika Kallio | Team: Kalex
+2014-05-18 10:20 UTC | Race | Winner: Mika Kallio | Team: Kalex | Approx
 
 Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia e San Piero | Country: IT | Official: Gran Premio d'Italia TIM | Class: Moto2
 2014-05-30 TBD | Free Practice 1
 2014-05-30 TBD | Free Practice 2
 2014-05-31 TBD | Free Practice 3
-2014-05-31 TBD | Qualifying
+2014-05-31 13:05 UTC | Qualifying | Approx
 2014-06-01 TBD | Warm Up
-2014-06-01 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-06-01 10:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex | Approx
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto2
 2014-06-13 TBD | Free Practice 1
 2014-06-13 TBD | Free Practice 2
 2014-06-14 TBD | Free Practice 3
-2014-06-14 TBD | Qualifying
+2014-06-14 13:05 UTC | Qualifying | Approx
 2014-06-15 TBD | Warm Up
-2014-06-15 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-06-15 10:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex | Approx
 
 Round 8 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Iveco Daily TT Assen | Class: Moto2
-2014-06-26 TBD | Free Practice 1
-2014-06-26 TBD | Free Practice 2
-2014-06-27 TBD | Free Practice 3
-2014-06-27 TBD | Qualifying
-2014-06-28 TBD | Warm Up
-2014-06-28 TBD | Race | Winner: Anthony West | Team: Speed Up
+2014-06-26 08:55 UTC | Free Practice 1
+2014-06-26 13:05 UTC | Free Practice 2
+2014-06-27 08:55 UTC | Free Practice 3
+2014-06-27 13:05 UTC | Qualifying
+2014-06-28 07:10 UTC | Warm Up
+2014-06-28 10:20 UTC | Race | Winner: Anthony West | Team: Speed Up
 
 Round 9 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: eni Motorrad Grand Prix Deutschland | Class: Moto2
 2014-07-11 TBD | Free Practice 1
 2014-07-11 TBD | Free Practice 2
 2014-07-12 TBD | Free Practice 3
-2014-07-12 TBD | Qualifying
+2014-07-12 13:05 UTC | Qualifying | Approx
 2014-07-13 TBD | Warm Up
-2014-07-13 TBD | Race | Winner: Dominique Aegerter | Team: Suter
+2014-07-13 10:20 UTC | Race | Winner: Dominique Aegerter | Team: Suter | Approx
 
 Round 10 | Indianapolis motorcycle Grand Prix | Indianapolis Motor Speedway | Speedway | Country: US | Official: Red Bull Indianapolis Grand Prix | Class: Moto2
-2014-08-08 TBD | Free Practice 1
-2014-08-08 TBD | Free Practice 2
-2014-08-09 TBD | Free Practice 3
-2014-08-09 TBD | Qualifying
-2014-08-10 TBD | Warm Up
-2014-08-10 TBD | Race | Winner: Mika Kallio | Team: Kalex
+2014-08-08 14:55 UTC | Free Practice 1
+2014-08-08 19:05 UTC | Free Practice 2
+2014-08-09 14:55 UTC | Free Practice 3
+2014-08-09 19:05 UTC | Qualifying
+2014-08-10 13:10 UTC | Warm Up
+2014-08-10 16:20 UTC | Race | Winner: Mika Kallio | Team: Kalex
 
 Round 11 | Czech Republic motorcycle Grand Prix | Brno Circuit | Brno | Country: CZ | Official: bwin Grand Prix České republiky | Class: Moto2
-2014-08-15 TBD | Free Practice 1
-2014-08-15 TBD | Free Practice 2
-2014-08-16 TBD | Free Practice 3
-2014-08-16 TBD | Qualifying
-2014-08-17 TBD | Warm Up
-2014-08-17 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-08-15 08:55 UTC | Free Practice 1
+2014-08-15 13:05 UTC | Free Practice 2
+2014-08-16 08:55 UTC | Free Practice 3
+2014-08-16 13:05 UTC | Qualifying
+2014-08-17 07:10 UTC | Warm Up
+2014-08-17 10:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Hertz British Grand Prix | Class: Moto2
-2014-08-29 TBD | Free Practice 1
-2014-08-29 TBD | Free Practice 2
-2014-08-30 TBD | Free Practice 3
-2014-08-30 TBD | Qualifying
-2014-08-31 TBD | Warm Up
-2014-08-31 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-08-29 09:55 UTC | Free Practice 1
+2014-08-29 14:05 UTC | Free Practice 2
+2014-08-30 09:55 UTC | Free Practice 3
+2014-08-30 14:05 UTC | Qualifying
+2014-08-31 08:00 UTC | Warm Up
+2014-08-31 10:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex
 
 Round 13 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio TIM di San Marino e Della Riviera di Rimini | Class: Moto2
-2014-09-12 TBD | Free Practice 1
-2014-09-12 TBD | Free Practice 2
-2014-09-13 TBD | Free Practice 3
-2014-09-13 TBD | Qualifying
-2014-09-14 TBD | Warm Up
-2014-09-14 TBD | Race | Winner: Esteve Rabat | Team: Kalex
+2014-09-12 08:55 UTC | Free Practice 1
+2014-09-12 13:05 UTC | Free Practice 2
+2014-09-13 08:55 UTC | Free Practice 3
+2014-09-13 13:05 UTC | Qualifying
+2014-09-14 07:10 UTC | Warm Up
+2014-09-14 10:20 UTC | Race | Winner: Esteve Rabat | Team: Kalex
 
 Round 14 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Movistar de Aragón | Class: Moto2
-2014-09-26 TBD | Free Practice 1
-2014-09-26 TBD | Free Practice 2
-2014-09-27 TBD | Free Practice 3
-2014-09-27 TBD | Qualifying
-2014-09-28 TBD | Warm Up
-2014-09-28 TBD | Race | Winner: Maverick Viñales | Team: Kalex
+2014-09-26 08:55 UTC | Free Practice 1
+2014-09-26 13:05 UTC | Free Practice 2
+2014-09-27 08:55 UTC | Free Practice 3
+2014-09-27 13:05 UTC | Qualifying
+2014-09-28 07:10 UTC | Warm Up
+2014-09-28 10:20 UTC | Race | Winner: Maverick Viñales | Team: Kalex
 
 Round 15 | Japanese motorcycle Grand Prix | Twin Ring Motegi | Motegi | Country: JP | Official: Motul Grand Prix of Japan | Class: Moto2
 2014-10-10 TBD | Free Practice 1
 2014-10-10 TBD | Free Practice 2
 2014-10-11 TBD | Free Practice 3
-2014-10-11 TBD | Qualifying
+2014-10-11 06:10 UTC | Qualifying | Approx
 2014-10-12 TBD | Warm Up
-2014-10-12 TBD | Race | Winner: Thomas Lüthi | Team: Suter
+2014-10-12 03:20 UTC | Race | Winner: Thomas Lüthi | Team: Suter | Approx
 
 Round 16 | Australian motorcycle Grand Prix | Phillip Island Grand Prix Circuit | Ventnor | Country: AU | Official: Tissot Australian Grand Prix | Class: Moto2
-2014-10-17 TBD | Free Practice 1
-2014-10-17 TBD | Free Practice 2
-2014-10-18 TBD | Free Practice 3
-2014-10-18 TBD | Qualifying
-2014-10-19 TBD | Warm Up
-2014-10-19 TBD | Race | Winner: Maverick Viñales | Team: Kalex
+2014-10-17 00:55 UTC | Free Practice 1
+2014-10-17 05:05 UTC | Free Practice 2
+2014-10-18 00:55 UTC | Free Practice 3
+2014-10-18 05:05 UTC | Qualifying
+2014-10-19 00:10 UTC | Warm Up
+2014-10-19 03:20 UTC | Race | Winner: Maverick Viñales | Team: Kalex
 
 Round 17 | Malaysian motorcycle Grand Prix | Sepang International Circuit | Sepang | Country: MY | Official: Shell Advance Malaysian Motorcycle Grand Prix | Class: Moto2
-2014-10-24 TBD | Free Practice 1
-2014-10-24 TBD | Free Practice 2
-2014-10-25 TBD | Free Practice 3
-2014-10-25 TBD | Qualifying
-2014-10-26 TBD | Warm Up
-2014-10-26 TBD | Race | Winner: Maverick Viñales | Team: Kalex
+2014-10-24 02:55 UTC | Free Practice 1
+2014-10-24 07:05 UTC | Free Practice 2
+2014-10-25 02:55 UTC | Free Practice 3
+2014-10-25 07:05 UTC | Qualifying
+2014-10-26 03:10 UTC | Warm Up
+2014-10-26 06:20 UTC | Race | Winner: Maverick Viñales | Team: Kalex
 
 Round 18 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Generali de la Comunitat Valenciana | Class: Moto2
-2014-11-07 TBD | Free Practice 1
-2014-11-07 TBD | Free Practice 2
-2014-11-08 TBD | Free Practice 3
-2014-11-08 TBD | Qualifying
-2014-11-09 TBD | Warm Up
-2014-11-09 TBD | Race | Winner: Thomas Lüthi | Team: Suter
+2014-11-07 09:55 UTC | Free Practice 1
+2014-11-07 14:05 UTC | Free Practice 2
+2014-11-08 09:55 UTC | Free Practice 3
+2014-11-08 14:05 UTC | Qualifying
+2014-11-09 08:10 UTC | Warm Up
+2014-11-09 11:20 UTC | Race | Winner: Thomas Lüthi | Team: Suter

@@ -22,13 +22,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-04-17",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-04-18",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -60,13 +61,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-05-01",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-05-02",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Roberto Rolfo",
             "team": "Fortuna Honda"
@@ -98,13 +100,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-05-15",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-05-16",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -136,13 +139,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-06-05",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-06-06",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Sebastián Porto",
             "team": "Repsol – Aspar Team 250cc"
@@ -174,13 +178,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-06-12",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-06-13",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Randy de Puniet",
             "team": "Safilo Carrera – LCR"
@@ -212,13 +217,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-06-25",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-06-26",
-          "time": null,
+          "time": "11:30",
           "result": {
             "winner": "Sebastián Porto",
             "team": "Repsol – Aspar Team 250cc"
@@ -250,13 +256,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-07-03",
-          "time": null
+          "time": "18:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-07-04",
-          "time": null,
+          "time": "17:15",
           "result": {
             "winner": "Manuel Poggiali",
             "team": "MS Aprilia Team"
@@ -288,13 +295,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-07-17",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-07-18",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -326,13 +334,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-07-24",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-07-25",
-          "time": null,
+          "time": "13:00",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -364,13 +373,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-08-21",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-08-22",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Sebastián Porto",
             "team": "Repsol – Aspar Team 250cc"
@@ -402,13 +412,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-09-04",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-09-05",
-          "time": null,
+          "time": "11:30",
           "result": {
             "winner": "Toni Elías",
             "team": "Fortuna Honda"
@@ -440,13 +451,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-09-18",
-          "time": null
+          "time": "06:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-09-19",
-          "time": null,
+          "time": "03:55",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -478,13 +490,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-10-01",
-          "time": null
+          "time": "12:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-10-02",
-          "time": null,
+          "time": "10:30",
           "result": {
             "winner": "Sebastián Porto",
             "team": "Repsol – Aspar Team 250cc"
@@ -516,13 +529,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-10-09",
-          "time": null
+          "time": "07:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-10-10",
-          "time": null,
+          "time": "06:00",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"
@@ -554,13 +568,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-10-16",
-          "time": null
+          "time": "05:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-10-17",
-          "time": null,
+          "time": "03:30",
           "result": {
             "winner": "Sebastián Porto",
             "team": "Repsol – Aspar Team 250cc"
@@ -592,13 +607,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2004-10-30",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2004-10-31",
-          "time": null,
+          "time": "11:30",
           "result": {
             "winner": "Daniel Pedrosa",
             "team": "Telefónica Movistar Honda 250cc"

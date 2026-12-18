@@ -16,13 +16,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-04-09",
-          "time": null
+          "time": "18:15"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-04-09",
-          "time": null
+          "date": "2010-04-10",
+          "time": "17:10"
         },
         {
           "session": "FP3",
@@ -34,19 +34,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-04-10",
-          "time": null
+          "time": "21:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-04-11",
-          "time": null
+          "time": "15:30"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-04-11",
-          "time": null,
+          "time": "18:15",
           "result": {
             "winner": "Shoya Tomizawa",
             "team": "Suter"
@@ -72,13 +72,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-04-30",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-04-30",
-          "time": null
+          "date": "2010-05-01",
+          "time": "09:10"
         },
         {
           "session": "FP3",
@@ -90,19 +90,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-05-01",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-05-02",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-05-02",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -128,13 +128,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-05-21",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-05-21",
-          "time": null
+          "date": "2010-05-22",
+          "time": "09:10"
         },
         {
           "session": "FP3",
@@ -146,19 +146,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-05-22",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-05-23",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-05-23",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -184,13 +184,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-06-04",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-06-04",
-          "time": null
+          "date": "2010-06-05",
+          "time": "09:10"
         },
         {
           "session": "FP3",
@@ -202,19 +202,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-06-05",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-06-06",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-06-06",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Speed Up"
@@ -240,13 +240,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-06-18",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-06-18",
-          "time": null
+          "date": "2010-06-19",
+          "time": "10:10"
         },
         {
           "session": "FP3",
@@ -258,19 +258,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-06-19",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-06-20",
-          "time": null
+          "time": "08:00"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-06-20",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Jules Cluzel",
             "team": "Suter"
@@ -314,7 +314,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-06-25",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
@@ -326,7 +326,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2010-06-26",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Speed Up"
@@ -352,13 +352,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-07-02",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-07-02",
-          "time": null
+          "date": "2010-07-03",
+          "time": "09:10"
         },
         {
           "session": "FP3",
@@ -370,19 +370,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-07-03",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-07-04",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-07-04",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Yuki Takahashi",
             "team": "Tech 3"
@@ -426,7 +426,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-07-17",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
@@ -438,7 +438,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2010-07-18",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -482,7 +482,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-08-14",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
@@ -494,7 +494,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2010-08-15",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -520,13 +520,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-08-27",
-          "time": null
+          "time": "19:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-08-27",
-          "time": null
+          "date": "2010-08-28",
+          "time": "15:10"
         },
         {
           "session": "FP3",
@@ -538,19 +538,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-08-28",
-          "time": null
+          "time": "19:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-08-29",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-08-29",
-          "time": null,
+          "time": "17:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -594,7 +594,7 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-09-04",
-          "time": null
+          "time": "13:10"
         },
         {
           "session": "WUP",
@@ -606,7 +606,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2010-09-05",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -632,37 +632,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-09-17",
-          "time": null
+          "time": "07:05"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2010-09-17",
-          "time": null
+          "time": "11:05"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2010-09-18",
-          "time": null
+          "time": "07:05"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-09-18",
-          "time": null
+          "time": "11:00"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-09-19",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-09-19",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Andrea Iannone",
             "team": "Speed Up"
@@ -688,13 +688,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-10-01",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-10-01",
-          "time": null
+          "date": "2010-10-02",
+          "time": "02:10"
         },
         {
           "session": "FP3",
@@ -706,19 +706,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-02",
-          "time": null
+          "time": "06:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-10-03",
-          "time": null
+          "time": "00:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-03",
-          "time": null,
+          "time": "04:15",
           "result": {
             "winner": "Toni Elías",
             "team": "Moriwaki"
@@ -744,13 +744,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-10-08",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-10-08",
-          "time": null
+          "date": "2010-10-09",
+          "time": "03:10"
         },
         {
           "session": "FP3",
@@ -762,19 +762,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-09",
-          "time": null
+          "time": "07:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-10-10",
-          "time": null
+          "time": "03:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-10",
-          "time": null,
+          "time": "06:15",
           "result": {
             "winner": "Roberto Rolfo",
             "team": "Suter"
@@ -800,13 +800,13 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-10-15",
-          "time": null
+          "time": "04:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
-          "date": "2010-10-15",
-          "time": null
+          "date": "2010-10-16",
+          "time": "00:10"
         },
         {
           "session": "FP3",
@@ -818,19 +818,19 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-16",
-          "time": null
+          "time": "04:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
-          "date": "2010-10-17",
-          "time": null
+          "date": "2010-10-16",
+          "time": "23:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-17",
-          "time": null,
+          "time": "03:15",
           "result": {
             "winner": "Alex de Angelis",
             "team": "Motobi"
@@ -874,7 +874,8 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-10-30",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "WUP",
@@ -886,7 +887,7 @@
           "session": "RACE",
           "display": "Race",
           "date": "2010-10-31",
-          "time": null,
+          "time": "11:15",
           "result": {
             "winner": "Stefan Bradl",
             "team": "Suter"
@@ -912,37 +913,37 @@
           "session": "FP1",
           "display": "Free Practice 1",
           "date": "2010-11-05",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "FP2",
           "display": "Free Practice 2",
           "date": "2010-11-05",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "FP3",
           "display": "Free Practice 3",
           "date": "2010-11-06",
-          "time": null
+          "time": "10:10"
         },
         {
           "session": "Q",
           "display": "Qualifying",
           "date": "2010-11-06",
-          "time": null
+          "time": "14:10"
         },
         {
           "session": "WUP",
           "display": "Warm Up",
           "date": "2010-11-07",
-          "time": null
+          "time": "08:10"
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2010-11-07",
-          "time": null,
+          "time": "11:15",
           "result": {
             "winner": "Karel Abraham",
             "team": "FTR"

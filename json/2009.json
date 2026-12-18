@@ -22,13 +22,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-04-12",
-          "time": null
+          "time": "12:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
-          "date": "2009-04-13",
-          "time": null,
+          "date": "2009-04-12",
+          "time": "18:55",
           "result": {
             "winner": "Héctor Barberá",
             "team": "Pepe World Team"
@@ -60,13 +61,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-04-25",
-          "time": null
+          "time": "06:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-04-26",
-          "time": null,
+          "time": "03:15",
           "result": {
             "winner": "Álvaro Bautista",
             "team": "Mapfre Aspar Team 250cc"
@@ -98,13 +100,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-05-02",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-05-03",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Hiroshi Aoyama",
             "team": "Scot Racing Team 250cc"
@@ -136,13 +139,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-05-16",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-05-17",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Metis Gilera"
@@ -174,13 +178,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-05-30",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-05-31",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Mattia Pasini",
             "team": "Team Toth Aprilia"
@@ -212,13 +217,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-06-13",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-06-14",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Álvaro Bautista",
             "team": "Mapfre Aspar Team 250cc"
@@ -250,13 +256,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-06-26",
-          "time": null
+          "time": "13:05",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-06-27",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Hiroshi Aoyama",
             "team": "Scot Racing Team 250cc"
@@ -288,13 +295,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-07-18",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-07-19",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Metis Gilera"
@@ -326,13 +334,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-07-25",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-07-26",
-          "time": null,
+          "time": "13:00",
           "result": {
             "winner": "Hiroshi Aoyama",
             "team": "Scot Racing Team 250cc"
@@ -364,13 +373,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-08-15",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-08-16",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Metis Gilera"
@@ -402,13 +412,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-08-29",
-          "time": null
+          "time": "19:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-08-30",
-          "time": null,
+          "time": "17:15",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Metis Gilera"
@@ -440,13 +451,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-09-05",
-          "time": null
+          "time": "13:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-09-06",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Héctor Barberá",
             "team": "Pepe World Team"
@@ -478,13 +490,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-10-03",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-10-04",
-          "time": null,
+          "time": "10:15",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Metis Gilera"
@@ -516,13 +529,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-10-17",
-          "time": null
+          "time": "04:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-10-18",
-          "time": null,
+          "time": "03:15",
           "result": {
             "winner": "Marco Simoncelli",
             "team": "Metis Gilera"
@@ -554,13 +568,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-10-24",
-          "time": null
+          "time": "07:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-10-25",
-          "time": null,
+          "time": "05:30",
           "result": {
             "winner": "Hiroshi Aoyama",
             "team": "Scot Racing Team 250cc"
@@ -592,13 +607,14 @@
           "session": "Q",
           "display": "Qualifying",
           "date": "2009-11-07",
-          "time": null
+          "time": "14:10",
+          "approx": true
         },
         {
           "session": "RACE",
           "display": "Race",
           "date": "2009-11-08",
-          "time": null,
+          "time": "11:15",
           "result": {
             "winner": "Héctor Barberá",
             "team": "Pepe World Team"

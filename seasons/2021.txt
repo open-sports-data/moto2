@@ -4,163 +4,163 @@
 # Coverage: championship rounds with the race winner; session dates follow the era's standard weekend format, session times are TBD unless an official timetable was compiled.
 
 Round 1 | Qatar motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Barwa Grand Prix of Qatar | Class: Moto2
-2021-03-26 TBD | Free Practice 1
-2021-03-26 TBD | Free Practice 2
-2021-03-27 TBD | Free Practice 3
-2021-03-27 TBD | Qualifying 1
-2021-03-27 TBD | Qualifying 2
-2021-03-28 TBD | Warm Up
-2021-03-28 TBD | Race | Winner: Sam Lowes | Team: Elf Marc VDS Racing Team
+2021-03-26 11:45 UTC | Free Practice 1
+2021-03-26 16:05 UTC | Free Practice 2
+2021-03-27 11:20 UTC | Free Practice 3
+2021-03-27 15:25 UTC | Qualifying 1
+2021-03-27 15:50 UTC | Qualifying 2
+2021-03-28 12:10 UTC | Warm Up
+2021-03-28 15:20 UTC | Race | Winner: Sam Lowes | Team: Elf Marc VDS Racing Team
 
 Round 2 | Doha motorcycle Grand Prix | Lusail International Circuit | Lusail | Country: QA | Official: Tissot Grand Prix of Doha | Class: Moto2
-2021-04-02 TBD | Free Practice 1
-2021-04-02 TBD | Free Practice 2
-2021-04-03 TBD | Free Practice 3
-2021-04-03 TBD | Qualifying 1
-2021-04-03 TBD | Qualifying 2
-2021-04-04 TBD | Warm Up
-2021-04-04 TBD | Race | Winner: Sam Lowes | Team: Elf Marc VDS Racing Team
+2021-04-02 11:45 UTC | Free Practice 1
+2021-04-02 16:05 UTC | Free Practice 2
+2021-04-03 11:20 UTC | Free Practice 3
+2021-04-03 15:25 UTC | Qualifying 1
+2021-04-03 15:50 UTC | Qualifying 2
+2021-04-04 12:10 UTC | Warm Up
+2021-04-04 15:20 UTC | Race | Winner: Sam Lowes | Team: Elf Marc VDS Racing Team
 
 Round 3 | Portuguese motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio 888 de Portugal | Class: Moto2
-2021-04-16 TBD | Free Practice 1
-2021-04-16 TBD | Free Practice 2
-2021-04-17 TBD | Free Practice 3
-2021-04-17 TBD | Qualifying 1
-2021-04-17 TBD | Qualifying 2
-2021-04-18 TBD | Warm Up
-2021-04-18 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-04-16 09:55 UTC | Free Practice 1
+2021-04-16 14:10 UTC | Free Practice 2
+2021-04-17 09:55 UTC | Free Practice 3
+2021-04-17 14:10 UTC | Qualifying 1
+2021-04-17 14:35 UTC | Qualifying 2
+2021-04-18 09:00 UTC | Warm Up
+2021-04-18 13:30 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 4 | Spanish motorcycle Grand Prix | Circuito de Jerez | Jerez de la Frontera | Country: ES | Official: Gran Premio Red Bull de España | Class: Moto2
-2021-04-30 TBD | Free Practice 1
-2021-04-30 TBD | Free Practice 2
-2021-05-01 TBD | Free Practice 3
-2021-05-01 TBD | Qualifying 1
-2021-05-01 TBD | Qualifying 2
-2021-05-02 TBD | Warm Up
-2021-05-02 TBD | Race | Winner: Fabio Di Giannantonio | Team: Federal Oil Gresini Moto2
+2021-04-30 08:55 UTC | Free Practice 1
+2021-04-30 13:10 UTC | Free Practice 2
+2021-05-01 08:55 UTC | Free Practice 3
+2021-05-01 13:10 UTC | Qualifying 1
+2021-05-01 13:35 UTC | Qualifying 2
+2021-05-02 06:50 UTC | Warm Up
+2021-05-02 10:20 UTC | Race | Winner: Fabio Di Giannantonio | Team: Federal Oil Gresini Moto2
 
 Round 5 | French motorcycle Grand Prix | Bugatti Circuit | Le Mans | Country: FR | Official: Shark Grand Prix de France | Class: Moto2
-2021-05-14 TBD | Free Practice 1
-2021-05-14 TBD | Free Practice 2
-2021-05-15 TBD | Free Practice 3
-2021-05-15 TBD | Qualifying 1
-2021-05-15 TBD | Qualifying 2
-2021-05-16 TBD | Warm Up
-2021-05-16 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-05-14 08:55 UTC | Free Practice 1
+2021-05-14 13:10 UTC | Free Practice 2
+2021-05-15 08:55 UTC | Free Practice 3
+2021-05-15 13:10 UTC | Qualifying 1
+2021-05-15 13:35 UTC | Qualifying 2
+2021-05-16 07:30 UTC | Warm Up
+2021-05-16 10:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 6 | Italian motorcycle Grand Prix | Mugello Circuit | Scarperia | Country: IT | Official: Gran Premio d'Italia Oakley | Class: Moto2
-2021-05-28 TBD | Free Practice 1
-2021-05-28 TBD | Free Practice 2
-2021-05-29 TBD | Free Practice 3
-2021-05-29 TBD | Qualifying 1
-2021-05-29 TBD | Qualifying 2
-2021-05-30 TBD | Warm Up
-2021-05-30 TBD | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
+2021-05-28 08:55 UTC | Free Practice 1
+2021-05-28 13:10 UTC | Free Practice 2
+2021-05-29 08:55 UTC | Free Practice 3
+2021-05-29 13:10 UTC | Qualifying 1
+2021-05-29 13:35 UTC | Qualifying 2
+2021-05-30 07:10 UTC | Warm Up
+2021-05-30 10:20 UTC | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
 
 Round 7 | Catalan motorcycle Grand Prix | Circuit de Barcelona-Catalunya | Montmeló | Country: ES | Official: Gran Premi Monster Energy de Catalunya | Class: Moto2
-2021-06-04 TBD | Free Practice 1
-2021-06-04 TBD | Free Practice 2
-2021-06-05 TBD | Free Practice 3
-2021-06-05 TBD | Qualifying 1
-2021-06-05 TBD | Qualifying 2
-2021-06-06 TBD | Warm Up
-2021-06-06 TBD | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
+2021-06-04 08:55 UTC | Free Practice 1
+2021-06-04 13:10 UTC | Free Practice 2
+2021-06-05 08:55 UTC | Free Practice 3
+2021-06-05 13:10 UTC | Qualifying 1
+2021-06-05 13:35 UTC | Qualifying 2
+2021-06-06 08:00 UTC | Warm Up
+2021-06-06 12:30 UTC | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
 
 Round 8 | German motorcycle Grand Prix | Sachsenring | Hohenstein-Ernstthal | Country: DE | Official: Liqui Moly Motorrad Grand Prix Deutschland | Class: Moto2
-2021-06-18 TBD | Free Practice 1
-2021-06-18 TBD | Free Practice 2
-2021-06-19 TBD | Free Practice 3
-2021-06-19 TBD | Qualifying 1
-2021-06-19 TBD | Qualifying 2
-2021-06-20 TBD | Warm Up
-2021-06-20 TBD | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
+2021-06-18 08:55 UTC | Free Practice 1
+2021-06-18 13:10 UTC | Free Practice 2
+2021-06-19 08:55 UTC | Free Practice 3
+2021-06-19 13:10 UTC | Qualifying 1
+2021-06-19 13:35 UTC | Qualifying 2
+2021-06-20 07:10 UTC | Warm Up
+2021-06-20 10:20 UTC | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
 
 Round 9 | Dutch TT | TT Circuit Assen | Assen | Country: NL | Official: Motul TT Assen | Class: Moto2
-2021-06-25 TBD | Free Practice 1
-2021-06-25 TBD | Free Practice 2
-2021-06-26 TBD | Free Practice 3
-2021-06-26 TBD | Qualifying 1
-2021-06-26 TBD | Qualifying 2
-2021-06-27 TBD | Warm Up
-2021-06-27 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-06-25 08:55 UTC | Free Practice 1
+2021-06-25 13:10 UTC | Free Practice 2
+2021-06-26 08:55 UTC | Free Practice 3
+2021-06-26 13:10 UTC | Qualifying 1
+2021-06-26 13:35 UTC | Qualifying 2
+2021-06-27 07:10 UTC | Warm Up
+2021-06-27 10:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 10 | Styrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Michelin Grand Prix of Styria | Class: Moto2
-2021-08-06 TBD | Free Practice 1
-2021-08-06 TBD | Free Practice 2
-2021-08-07 TBD | Free Practice 3
-2021-08-07 TBD | Qualifying 1
-2021-08-07 TBD | Qualifying 2
-2021-08-08 TBD | Warm Up
-2021-08-08 TBD | Race | Winner: Marco Bezzecchi | Team: Sky Racing Team VR46
+2021-08-06 08:55 UTC | Free Practice 1
+2021-08-06 13:10 UTC | Free Practice 2
+2021-08-07 08:55 UTC | Free Practice 3
+2021-08-07 13:10 UTC | Qualifying 1
+2021-08-07 13:35 UTC | Qualifying 2
+2021-08-08 07:10 UTC | Warm Up
+2021-08-08 10:20 UTC | Race | Winner: Marco Bezzecchi | Team: Sky Racing Team VR46
 
 Round 11 | Austrian motorcycle Grand Prix | Red Bull Ring | Spielberg | Country: AT | Official: Bitci Motorrad Grand Prix von Österreich | Class: Moto2
-2021-08-13 TBD | Free Practice 1
-2021-08-13 TBD | Free Practice 2
-2021-08-14 TBD | Free Practice 3
-2021-08-14 TBD | Qualifying 1
-2021-08-14 TBD | Qualifying 2
-2021-08-15 TBD | Warm Up
-2021-08-15 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-08-13 08:55 UTC | Free Practice 1
+2021-08-13 13:10 UTC | Free Practice 2
+2021-08-14 08:55 UTC | Free Practice 3
+2021-08-14 13:10 UTC | Qualifying 1
+2021-08-14 13:35 UTC | Qualifying 2
+2021-08-15 06:50 UTC | Warm Up
+2021-08-15 10:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 12 | British motorcycle Grand Prix | Silverstone Circuit | Silverstone | Country: GB | Official: Monster Energy British Grand Prix | Class: Moto2
-2021-08-27 TBD | Free Practice 1
-2021-08-27 TBD | Free Practice 2
-2021-08-28 TBD | Free Practice 3
-2021-08-28 TBD | Qualifying 1
-2021-08-28 TBD | Qualifying 2
-2021-08-29 TBD | Warm Up
-2021-08-29 TBD | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
+2021-08-27 09:55 UTC | Free Practice 1
+2021-08-27 14:10 UTC | Free Practice 2
+2021-08-28 09:55 UTC | Free Practice 3
+2021-08-28 14:10 UTC | Qualifying 1
+2021-08-28 14:35 UTC | Qualifying 2
+2021-08-29 09:00 UTC | Warm Up
+2021-08-29 13:30 UTC | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
 
 Round 13 | Aragon motorcycle Grand Prix | MotorLand Aragón | Alcañiz | Country: ES | Official: Gran Premio Tissot de Aragón | Class: Moto2
-2021-09-10 TBD | Free Practice 1
-2021-09-10 TBD | Free Practice 2
-2021-09-11 TBD | Free Practice 3
-2021-09-11 TBD | Qualifying 1
-2021-09-11 TBD | Qualifying 2
-2021-09-12 TBD | Warm Up
-2021-09-12 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-09-10 08:55 UTC | Free Practice 1
+2021-09-10 13:10 UTC | Free Practice 2
+2021-09-11 08:55 UTC | Free Practice 3
+2021-09-11 13:10 UTC | Qualifying 1
+2021-09-11 13:35 UTC | Qualifying 2
+2021-09-12 07:10 UTC | Warm Up
+2021-09-12 10:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 14 | San Marino and Rimini Riviera motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Octo di San Marino e della Riviera di Rimini | Class: Moto2
-2021-09-17 TBD | Free Practice 1
-2021-09-17 TBD | Free Practice 2
-2021-09-18 TBD | Free Practice 3
-2021-09-18 TBD | Qualifying 1
-2021-09-18 TBD | Qualifying 2
-2021-09-19 TBD | Warm Up
-2021-09-19 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-09-17 08:55 UTC | Free Practice 1
+2021-09-17 13:10 UTC | Free Practice 2
+2021-09-18 08:55 UTC | Free Practice 3
+2021-09-18 13:10 UTC | Qualifying 1
+2021-09-18 13:35 UTC | Qualifying 2
+2021-09-19 07:10 UTC | Warm Up
+2021-09-19 10:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 15 | Motorcycle Grand Prix of the Americas | Circuit of the Americas | Austin | Country: US | Official: Red Bull Grand Prix of the Americas | Class: Moto2
-2021-10-01 TBD | Free Practice 1
-2021-10-01 TBD | Free Practice 2
-2021-10-02 TBD | Free Practice 3
-2021-10-02 TBD | Qualifying 1
-2021-10-02 TBD | Qualifying 2
-2021-10-03 TBD | Warm Up
-2021-10-03 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-10-01 15:55 UTC | Free Practice 1
+2021-10-01 20:10 UTC | Free Practice 2
+2021-10-02 15:55 UTC | Free Practice 3
+2021-10-02 20:10 UTC | Qualifying 1
+2021-10-02 20:35 UTC | Qualifying 2
+2021-10-03 14:10 UTC | Warm Up
+2021-10-03 17:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
 
 Round 16 | Emilia Romagna motorcycle Grand Prix | Misano World Circuit | Misano Adriatico | Country: IT | Official: Gran Premio Nolan del Made in Italy e dell'Emilia-Romagna | Class: Moto2
-2021-10-22 TBD | Free Practice 1
-2021-10-22 TBD | Free Practice 2
-2021-10-23 TBD | Free Practice 3
-2021-10-23 TBD | Qualifying 1
-2021-10-23 TBD | Qualifying 2
-2021-10-24 TBD | Warm Up
-2021-10-24 TBD | Race | Winner: Sam Lowes | Team: Elf Marc VDS Racing Team
+2021-10-22 08:55 UTC | Free Practice 1
+2021-10-22 13:10 UTC | Free Practice 2
+2021-10-23 08:55 UTC | Free Practice 3
+2021-10-23 13:10 UTC | Qualifying 1
+2021-10-23 13:35 UTC | Qualifying 2
+2021-10-24 07:30 UTC | Warm Up
+2021-10-24 10:20 UTC | Race | Winner: Sam Lowes | Team: Elf Marc VDS Racing Team
 
 Round 17 | Algarve motorcycle Grand Prix | Autódromo Internacional do Algarve | Portimão | Country: PT | Official: Grande Prémio Brembo do Algarve | Class: Moto2
-2021-11-05 TBD | Free Practice 1
-2021-11-05 TBD | Free Practice 2
-2021-11-06 TBD | Free Practice 3
-2021-11-06 TBD | Qualifying 1
-2021-11-06 TBD | Qualifying 2
-2021-11-07 TBD | Warm Up
-2021-11-07 TBD | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
+2021-11-05 10:55 UTC | Free Practice 1
+2021-11-05 15:10 UTC | Free Practice 2
+2021-11-06 10:55 UTC | Free Practice 3
+2021-11-06 15:10 UTC | Qualifying 1
+2021-11-06 15:35 UTC | Qualifying 2
+2021-11-07 10:00 UTC | Warm Up
+2021-11-07 14:30 UTC | Race | Winner: Remy Gardner | Team: Red Bull KTM Ajo
 
 Round 18 | Valencian Community motorcycle Grand Prix | Circuit Ricardo Tormo | Cheste | Country: ES | Official: Gran Premio Motul de la Comunitat Valenciana | Class: Moto2
-2021-11-12 TBD | Free Practice 1
-2021-11-12 TBD | Free Practice 2
-2021-11-13 TBD | Free Practice 3
-2021-11-13 TBD | Qualifying 1
-2021-11-13 TBD | Qualifying 2
-2021-11-14 TBD | Warm Up
-2021-11-14 TBD | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
+2021-11-12 09:55 UTC | Free Practice 1
+2021-11-12 14:10 UTC | Free Practice 2
+2021-11-13 09:55 UTC | Free Practice 3
+2021-11-13 14:10 UTC | Qualifying 1
+2021-11-13 14:35 UTC | Qualifying 2
+2021-11-14 08:10 UTC | Warm Up
+2021-11-14 11:20 UTC | Race | Winner: Raúl Fernández | Team: Red Bull KTM Ajo
